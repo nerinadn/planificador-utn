@@ -1,9 +1,32 @@
 import { plan } from './domain/plan';
+import { desbloquea } from './domain/correlatividades';
 import type { Correlativas, Materia, Modalidad, Requisitos } from './domain/types';
 
 // Etapa 1: vista de revisión del JSON del plan contra las fuentes.
 
 const porId = new Map(plan.materias.map((m) => [m.id, m]));
+const nombreCorto = (id: string) =>
+  porId.get(id)?.numero?.toString() ?? plan.espaciosElectivos.find((s) => s.id === id)?.nombre ?? id;
+
+function Desbloquea({ id }: { id: string }) {
+  const d = desbloquea(plan, id);
+  if (d.length === 0) return <span className="muted">—</span>;
+  return (
+    <>
+      {d.map((x) => (
+        <span
+          key={x.id}
+          className="chip"
+          title={`${porId.get(x.id)?.nombre ?? x.id}: la necesita ${x.requerido} para ${x.para}`}
+        >
+          {nombreCorto(x.id)}
+          {x.requerido === 'aprobada' ? ' (A)' : ''}
+          {x.para === 'rendir' ? ' rendir' : ''}
+        </span>
+      ))}
+    </>
+  );
+}
 
 const DURACION: Record<Modalidad['duracion'], string> = {
   anual: 'Anual',
@@ -80,6 +103,9 @@ function FilaMateria({ m }: { m: Materia }) {
           </div>
         )}
       </td>
+      <td>
+        <Desbloquea id={m.id} />
+      </td>
     </tr>
   );
 }
@@ -93,7 +119,8 @@ export default function App() {
         <p className="muted">
           Revisión de <code>src/data/plan-2023.json</code> · Ordenanza {plan.meta.ordenanza} · revisado{' '}
           {plan.meta.revisado}. Correlativas: <b>C</b> = cursadas (regularizadas), <b>A</b> = aprobadas. Horas = horas
-          cátedra semanales mientras se cursa.
+          cátedra semanales mientras se cursa. Desbloquea: (A) = la pide aprobada. Para rendir se exigen
+          aprobadas todas las correlativas (salvo PPS).
         </p>
       </header>
 
@@ -110,6 +137,7 @@ export default function App() {
                   <th>Nivel</th>
                   <th>Duración</th>
                   <th>Correlativas (cursar y rendir)</th>
+                  <th>Desbloquea</th>
                 </tr>
               </thead>
               <tbody>
@@ -129,6 +157,9 @@ export default function App() {
                       <td>Cuatrimestral · 6 h</td>
                       <td>
                         <Reqs r={plan.categoriasElectivas[e.categoria].correlativas.cursar} />
+                      </td>
+                      <td>
+                        <span className="muted">—</span>
                       </td>
                     </tr>
                   ))}

@@ -26,8 +26,16 @@ export interface Requisitos {
   cursadas: string[];
   /** Deben tener el final aprobado. */
   aprobadas: string[];
-  /** Si es true, se requieren aprobadas todas las demás asignaturas del plan (Proyecto Final). */
+  /**
+   * Si es true, se requieren aprobadas todas las demás asignaturas y espacios electivos del plan,
+   * salvo la PPS (Proyecto Final: "aprobar todas las asignaturas previas").
+   */
   todasLasPrevias?: boolean;
+  /**
+   * Solo en `rendir`: se evalúa tal como está escrito (cursadas = regularizadas).
+   * Sin este flag, para rendir se exigen aprobadas todas las correlativas.
+   */
+  literal?: boolean;
 }
 
 export interface Correlativas {

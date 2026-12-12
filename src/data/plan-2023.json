@@ -14,7 +14,7 @@
     "convenciones": {
       "horas": "horasSemanales = horas cátedra por semana mientras se cursa; horasTotales = horas cátedra totales. Anual = 32 semanas, cuatrimestral = 16.",
       "duracion": "anual | 1C | 2C | C (cuatrimestral, se dicta en cualquiera de los dos cuatrimestres). El primer elemento de 'modalidades' es la modalidad por defecto.",
-      "correlativas": "Transcriptas tal como figuran en el PDF de correlativas ('Para cursar y rendir'): cursadas = regularizadas, aprobadas = final aprobado."
+      "correlativas": "Transcriptas del PDF de correlativas. 'cursar': cursadas = regularizadas (o aprobadas), aprobadas = final aprobado. 'rendir': para rendir el final se requieren APROBADAS todas las correlativas (cursadas y aprobadas), salvo que el bloque tenga literal: true (se evalúa como está escrito; PPS: se inicia y acredita con los requisitos de inscripción a Proyecto Final). todasLasPrevias: true exige aprobadas todas las asignaturas y espacios electivos del plan salvo la propia y la PPS."
     },
     "electivasRequeridas": [
       {
@@ -1309,7 +1309,8 @@
             "ing2",
             "ds",
             "dsi"
-          ]
+          ],
+          "literal": true
         }
       },
       "condicionesEspeciales": [

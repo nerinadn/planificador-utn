@@ -20,6 +20,12 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 - Horas = horas cátedra. `horasSemanales` es la carga semanal mientras se cursa (anual = 32 semanas, cuatrimestral = 16) y debe cumplir `horasSemanales × semanas = horasTotales` (lo chequea `validarPlan`).
 - `duracion`: `anual | 1C | 2C | C`, donde `C` = cuatrimestral que puede ir en cualquiera de los dos cuatrimestres. La primera entrada de `modalidades` es la modalidad por defecto; las básicas tienen dos (cuatrimestral y anual).
 - Correlativas "cursadas" = regularizadas (o aprobadas); "aprobadas" = final aprobado.
+- **Para rendir** un final se exigen aprobadas *todas* las correlativas (ambas columnas), salvo bloques `rendir.literal: true` (PPS: se acredita con los requisitos de inscripción a PF).
+- Proyecto Final (`todasLasPrevias`): exige aprobadas todas las obligatorias y espacios electivos, excepto la PPS.
+- La regularidad **no vence** (Ord. 1549, ap. 7.1.2). Se guarda `fechaFirma` sin calcular vencimientos.
+- Estados: `pendiente < cursando < regular < aprobada | aprobacionDirecta` (niveles 0–3 en `domain/estado.ts`).
+- Espacios electivos: la electiva que ocupa cada espacio sale de `electivasAsignadas` y, si está vacío, se completa automáticamente (`asignacionElectivas`).
+- Las funciones de `domain/` reciben `(plan, estadoUsuario, ...)` y no mutan nada: el planificador las reusa con estados proyectados.
 - No inventar materias, horas ni correlatividades. Si falta un dato, marcarlo en `aConfirmar` y preguntar.
 - Cambios en el JSON: correr `npm test` (incluye `validarPlan`).
 
