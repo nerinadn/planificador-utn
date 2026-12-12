@@ -1,0 +1,18 @@
+# Material fuente local (programas en PDF): no se versiona
+docs/materias/
+
+# Dependencias y build
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Entorno / editor
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log

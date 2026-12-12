@@ -1,0 +1,3086 @@
+{
+  "meta": {
+    "carrera": "Ingeniería en Sistemas de Información",
+    "plan": "2023",
+    "ordenanza": "1877",
+    "facultad": "UTN FRBA",
+    "revisado": "2026-12-12",
+    "fuentes": {
+      "planFRBA": "https://frba.utn.edu.ar/sistemas/plan-de-estudios-2023/",
+      "correlativas": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/11/Correlativas-plan-2023.pdf",
+      "ordenanza": "https://frba.utn.edu.ar/wp-content/uploads/2022/12/Ordenanza-1877-Plan-ISI2023.pdf",
+      "programas": "docs/materias/ (local, no versionado) y links de la página FRBA"
+    },
+    "convenciones": {
+      "horas": "horasSemanales = horas cátedra por semana mientras se cursa; horasTotales = horas cátedra totales. Anual = 32 semanas, cuatrimestral = 16.",
+      "duracion": "anual | 1C | 2C | C (cuatrimestral, se dicta en cualquiera de los dos cuatrimestres). El primer elemento de 'modalidades' es la modalidad por defecto.",
+      "correlativas": "Transcriptas tal como figuran en el PDF de correlativas ('Para cursar y rendir'): cursadas = regularizadas, aprobadas = final aprobado."
+    },
+    "electivasRequeridas": [
+      {
+        "anioFRBA": 3,
+        "categoria": "3-4",
+        "cantidad": 1,
+        "horasPlan": 3
+      },
+      {
+        "anioFRBA": 4,
+        "categoria": "3-4",
+        "cantidad": 2,
+        "horasPlan": 3
+      },
+      {
+        "anioFRBA": 5,
+        "categoria": "5",
+        "cantidad": 4,
+        "horasPlan": 3
+      }
+    ]
+  },
+  "materias": [
+    {
+      "id": "am1",
+      "numero": 1,
+      "nombre": "Análisis Matemático I",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 10,
+          "horasTotales": 160
+        },
+        {
+          "duracion": "anual",
+          "horasSemanales": 5,
+          "horasTotales": 160
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Analisis-Matematico-I.pdf"
+    },
+    {
+      "id": "aga",
+      "numero": 2,
+      "nombre": "Álgebra y Geometría Analítica",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 10,
+          "horasTotales": 160
+        },
+        {
+          "duracion": "anual",
+          "horasSemanales": 5,
+          "horasTotales": 160
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Algebra-y-Geometria-Analitica.pdf"
+    },
+    {
+      "id": "fis1",
+      "numero": 3,
+      "nombre": "Física I",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 10,
+          "horasTotales": 160
+        },
+        {
+          "duracion": "anual",
+          "horasSemanales": 5,
+          "horasTotales": 160
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2017/06/Programa_Fisica_I_2010.pdf"
+    },
+    {
+      "id": "ing1",
+      "numero": 4,
+      "nombre": "Inglés I",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 4,
+          "horasTotales": 64
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/03/Ingles-I-Marzo-2023.pdf"
+    },
+    {
+      "id": "led",
+      "numero": 5,
+      "nombre": "Lógica y Estructuras Discretas",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 3,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Logica-y-Estructuras-Discretas.pdf"
+    },
+    {
+      "id": "aed",
+      "numero": 6,
+      "nombre": "Algoritmos y Estructuras de Datos",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 5,
+          "horasTotales": 160
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Algoritmos-y-Estructuras-de-Datos_23.pdf"
+    },
+    {
+      "id": "ac",
+      "numero": 7,
+      "nombre": "Arquitectura de Computadoras",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 4,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Arquitectura-de-Computadoras_23.pdf"
+    },
+    {
+      "id": "spn",
+      "numero": 8,
+      "nombre": "Sistemas y Procesos de Negocio",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 1,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 3,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Sistemas-y-Procesos-de-Negocio_23.pdf"
+    },
+    {
+      "id": "am2",
+      "numero": 9,
+      "nombre": "Análisis Matemático II",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 2,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 10,
+          "horasTotales": 160
+        },
+        {
+          "duracion": "anual",
+          "horasSemanales": 5,
+          "horasTotales": 160
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "am1",
+            "aga"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "am1",
+            "aga"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Analisis-Matematico-II.pdf"
+    },
+    {
+      "id": "fis2",
+      "numero": 10,
+      "nombre": "Física II",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 2,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 10,
+          "horasTotales": 160
+        },
+        {
+          "duracion": "anual",
+          "horasSemanales": 5,
+          "horasTotales": 160
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "am1",
+            "fis1"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "am1",
+            "fis1"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2017/06/Programa_Fisica_II_2010.pdf"
+    },
+    {
+      "id": "iys",
+      "numero": 11,
+      "nombre": "Ingeniería y Sociedad",
+      "anioFRBA": 1,
+      "nivelOrdenanza": 2,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 4,
+          "horasTotales": 64
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/04/2023-PROGRAMA-ANALITICO-INGENIERIA-Y-SOCIEDAD-CATEDRAS-II-y-III.pdf"
+    },
+    {
+      "id": "ing2",
+      "numero": 12,
+      "nombre": "Inglés II",
+      "anioFRBA": 3,
+      "nivelOrdenanza": 2,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 4,
+          "horasTotales": 64
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "ing1"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "ing1"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/03/Ingles-II-Marzo-2023.pdf"
+    },
+    {
+      "id": "ssl",
+      "numero": 13,
+      "nombre": "Sintaxis y Semántica de los Lenguajes",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 2,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "led",
+            "aed"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "led",
+            "aed"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Sintaxis-y-Semantica-de-los-Lenguajes_23.pdf"
+    },
+    {
+      "id": "pdp",
+      "numero": 14,
+      "nombre": "Paradigmas de Programación",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 2,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "led",
+            "aed"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "led",
+            "aed"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Paradigmas-de-Programacion_23.pdf"
+    },
+    {
+      "id": "so",
+      "numero": 15,
+      "nombre": "Sistemas Operativos",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 2,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "ac"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "ac"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Sistemas-Operativos_23.pdf"
+    },
+    {
+      "id": "asi",
+      "numero": 16,
+      "nombre": "Análisis de Sistemas de Información",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 2,
+      "tipo": "integradora",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 6,
+          "horasTotales": 192
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "aed",
+            "spn"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "aed",
+            "spn"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Analisis-de-Sistemas-de-Informacion_23.pdf"
+    },
+    {
+      "id": "pye",
+      "numero": 17,
+      "nombre": "Probabilidad y Estadística",
+      "anioFRBA": 2,
+      "nivelOrdenanza": 3,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        },
+        {
+          "duracion": "anual",
+          "horasSemanales": 3,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "am1",
+            "aga"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "am1",
+            "aga"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Probabilidad-y-Estadistica.pdf"
+    },
+    {
+      "id": "eco",
+      "numero": 18,
+      "nombre": "Economía",
+      "anioFRBA": 3,
+      "nivelOrdenanza": 3,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": [
+            "am1",
+            "aga"
+          ]
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": [
+            "am1",
+            "aga"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2017/06/ProgramaEconomia.pdf",
+      "aConfirmar": [
+        "duracion: el programa no indica modalidad; se asume cuatrimestral (3 h anuales de la Ordenanza 1877 → 6 h/sem)"
+      ]
+    },
+    {
+      "id": "bd",
+      "numero": 19,
+      "nombre": "Bases de Datos",
+      "anioFRBA": 3,
+      "nivelOrdenanza": 3,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "ssl",
+            "asi"
+          ],
+          "aprobadas": [
+            "led",
+            "aed"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "ssl",
+            "asi"
+          ],
+          "aprobadas": [
+            "led",
+            "aed"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Bases-de-Datos_23.pdf"
+    },
+    {
+      "id": "ds",
+      "numero": 20,
+      "nombre": "Desarrollo de Software",
+      "anioFRBA": 3,
+      "nivelOrdenanza": 3,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "pdp",
+            "asi"
+          ],
+          "aprobadas": [
+            "led",
+            "aed"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "pdp",
+            "asi"
+          ],
+          "aprobadas": [
+            "led",
+            "aed"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Desarrollo-de-Software_23.pdf"
+    },
+    {
+      "id": "cdd",
+      "numero": 21,
+      "nombre": "Comunicación de Datos",
+      "anioFRBA": 3,
+      "nivelOrdenanza": 3,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [],
+          "aprobadas": [
+            "fis1",
+            "ac"
+          ]
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": [
+            "fis1",
+            "ac"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Comunicacion-de-Datos_23.pdf"
+    },
+    {
+      "id": "an",
+      "numero": 22,
+      "nombre": "Análisis Numérico",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 3,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "am2"
+          ],
+          "aprobadas": [
+            "am1",
+            "aga"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "am2"
+          ],
+          "aprobadas": [
+            "am1",
+            "aga"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Analisis-Numerico_23.pdf"
+    },
+    {
+      "id": "dsi",
+      "numero": 23,
+      "nombre": "Diseño de Sistemas de Información",
+      "anioFRBA": 3,
+      "nivelOrdenanza": 3,
+      "tipo": "integradora",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 6,
+          "horasTotales": 192
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "pdp",
+            "asi"
+          ],
+          "aprobadas": [
+            "ing1",
+            "aed",
+            "spn"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "pdp",
+            "asi"
+          ],
+          "aprobadas": [
+            "ing1",
+            "aed",
+            "spn"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Diseno-de-Sistemas-de-Informacion_23.pdf"
+    },
+    {
+      "id": "leg",
+      "numero": 24,
+      "nombre": "Legislación",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 4,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 4,
+          "horasTotales": 64
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "iys"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "iys"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/12/UTN_-Programa-de-LEGISLACIÓN_2024.pdf",
+      "aConfirmar": [
+        "duracion: el programa no indica modalidad; se asume cuatrimestral (2 h anuales de la Ordenanza 1877 → 4 h/sem)"
+      ]
+    },
+    {
+      "id": "ics",
+      "numero": 25,
+      "nombre": "Ingeniería y Calidad de Software",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 4,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "bd",
+            "ds",
+            "dsi"
+          ],
+          "aprobadas": [
+            "ssl",
+            "pdp"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "bd",
+            "ds",
+            "dsi"
+          ],
+          "aprobadas": [
+            "ssl",
+            "pdp"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Ingenieria-y-Calidad-De-Software_23.pdf"
+    },
+    {
+      "id": "rd",
+      "numero": 26,
+      "nombre": "Redes de Datos",
+      "anioFRBA": 3,
+      "nivelOrdenanza": 4,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "so",
+            "cdd"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "so",
+            "cdd"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Redes-de-Datos_23.pdf"
+    },
+    {
+      "id": "io",
+      "numero": 27,
+      "nombre": "Investigación Operativa",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 4,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "pye",
+            "an"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "pye",
+            "an"
+          ],
+          "aprobadas": []
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Investigacion-Operativa_23.pdf"
+    },
+    {
+      "id": "sim",
+      "numero": 28,
+      "nombre": "Simulación",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 4,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "pye"
+          ],
+          "aprobadas": [
+            "am2"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "pye"
+          ],
+          "aprobadas": [
+            "am2"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Simulacion_23.pdf"
+    },
+    {
+      "id": "tpa",
+      "numero": 29,
+      "nombre": "Tecnologías para la Automatización",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 4,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "fis2",
+            "an"
+          ],
+          "aprobadas": [
+            "am2"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "fis2",
+            "an"
+          ],
+          "aprobadas": [
+            "am2"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Tecnologias-para-la-automatizacion_23.pdf"
+    },
+    {
+      "id": "adsi",
+      "numero": 30,
+      "nombre": "Administración de Sistemas de Información",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 4,
+      "tipo": "integradora",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 6,
+          "horasTotales": 192
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "eco",
+            "dsi"
+          ],
+          "aprobadas": [
+            "asi"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "eco",
+            "dsi"
+          ],
+          "aprobadas": [
+            "asi"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Administracion-de-Sistemas-de-Informacion_23.pdf"
+    },
+    {
+      "id": "ia",
+      "numero": 31,
+      "nombre": "Inteligencia Artificial",
+      "anioFRBA": 5,
+      "nivelOrdenanza": 5,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "sim"
+          ],
+          "aprobadas": [
+            "pye",
+            "an"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "sim"
+          ],
+          "aprobadas": [
+            "pye",
+            "an"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Inteligencia-Artificial_23.pdf"
+    },
+    {
+      "id": "cdatos",
+      "numero": 32,
+      "nombre": "Ciencia de Datos",
+      "anioFRBA": 4,
+      "nivelOrdenanza": 5,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "sim"
+          ],
+          "aprobadas": [
+            "pye",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "sim"
+          ],
+          "aprobadas": [
+            "pye",
+            "bd"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Ciencia-de-Datos_23.pdf"
+    },
+    {
+      "id": "sg",
+      "numero": 33,
+      "nombre": "Sistemas de Gestión",
+      "anioFRBA": 5,
+      "nivelOrdenanza": 5,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 8,
+          "horasTotales": 128
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "eco",
+            "io"
+          ],
+          "aprobadas": [
+            "dsi"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "eco",
+            "io"
+          ],
+          "aprobadas": [
+            "dsi"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Sistemas-de-Gestion_23.pdf"
+    },
+    {
+      "id": "gg",
+      "numero": 34,
+      "nombre": "Gestión Gerencial",
+      "anioFRBA": 5,
+      "nivelOrdenanza": 5,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "leg",
+            "adsi"
+          ],
+          "aprobadas": [
+            "eco"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "leg",
+            "adsi"
+          ],
+          "aprobadas": [
+            "eco"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Gestion-Gerencial_23.pdf"
+    },
+    {
+      "id": "ssi",
+      "numero": 35,
+      "nombre": "Seguridad en los Sistemas de Información",
+      "anioFRBA": 5,
+      "nivelOrdenanza": 5,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi"
+          ],
+          "aprobadas": [
+            "ds",
+            "cdd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi"
+          ],
+          "aprobadas": [
+            "ds",
+            "cdd"
+          ]
+        }
+      },
+      "condicionesEspeciales": [],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Seguridad-en-los-Sistemas-de-Informacion_23.pdf"
+    },
+    {
+      "id": "pf",
+      "numero": 36,
+      "nombre": "Proyecto Final",
+      "anioFRBA": 5,
+      "nivelOrdenanza": 5,
+      "tipo": "integradora",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": 6,
+          "horasTotales": 192
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "ics",
+            "rd",
+            "adsi"
+          ],
+          "aprobadas": [
+            "ing2",
+            "ds",
+            "dsi"
+          ]
+        },
+        "rendir": {
+          "cursadas": [],
+          "aprobadas": [],
+          "todasLasPrevias": true
+        }
+      },
+      "condicionesEspeciales": [
+        "Es condición para rendir Proyecto Final, probar todas las asignaturas previas del Plan de Estudios"
+      ],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Proyecto-Final_23.pdf"
+    },
+    {
+      "id": "pps",
+      "numero": null,
+      "nombre": "Práctica Profesional Supervisada",
+      "anioFRBA": 5,
+      "nivelOrdenanza": 5,
+      "tipo": "obligatoria",
+      "modalidades": [
+        {
+          "duracion": "anual",
+          "horasSemanales": null,
+          "horasTotales": null
+        }
+      ],
+      "horasRelojTotales": 200,
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "ics",
+            "rd",
+            "adsi"
+          ],
+          "aprobadas": [
+            "ing2",
+            "ds",
+            "dsi"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "ics",
+            "rd",
+            "adsi"
+          ],
+          "aprobadas": [
+            "ing2",
+            "ds",
+            "dsi"
+          ]
+        }
+      },
+      "condicionesEspeciales": [
+        "Es condición previa para iniciar y acreditar la Práctica Profesional Supervisada el cumplimiento de los requisitos académicos exigidos para la inscripción a Proyecto Final"
+      ],
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/03/Practica-Supervisada_23.pdf"
+    }
+  ],
+  "espaciosElectivos": [
+    {
+      "id": "electiva-3-1",
+      "nombre": "Electiva 3° nivel",
+      "anioFRBA": 3,
+      "categoria": "3-4",
+      "horasPlan": 3
+    },
+    {
+      "id": "electiva-4-1",
+      "nombre": "Electiva 4° nivel (1)",
+      "anioFRBA": 4,
+      "categoria": "3-4",
+      "horasPlan": 3
+    },
+    {
+      "id": "electiva-4-2",
+      "nombre": "Electiva 4° nivel (2)",
+      "anioFRBA": 4,
+      "categoria": "3-4",
+      "horasPlan": 3
+    },
+    {
+      "id": "electiva-5-1",
+      "nombre": "Electiva 5° nivel (1)",
+      "anioFRBA": 5,
+      "categoria": "5",
+      "horasPlan": 3
+    },
+    {
+      "id": "electiva-5-2",
+      "nombre": "Electiva 5° nivel (2)",
+      "anioFRBA": 5,
+      "categoria": "5",
+      "horasPlan": 3
+    },
+    {
+      "id": "electiva-5-3",
+      "nombre": "Electiva 5° nivel (3)",
+      "anioFRBA": 5,
+      "categoria": "5",
+      "horasPlan": 3
+    },
+    {
+      "id": "electiva-5-4",
+      "nombre": "Electiva 5° nivel (4)",
+      "anioFRBA": 5,
+      "categoria": "5",
+      "horasPlan": 3
+    }
+  ],
+  "categoriasElectivas": {
+    "3-4": {
+      "nombre": "Electivas 3° y 4° nivel",
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      }
+    },
+    "5": {
+      "nombre": "Electivas 5° nivel",
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      }
+    }
+  },
+  "electivas": [
+    {
+      "id": "el-administracion-estrategica-del-capital-humano",
+      "nombre": "Administración Estratégica del Capital Humano",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Administracion_Estrategica_del_Capital_Humano_23_1.pdf"
+    },
+    {
+      "id": "el-ciberseguridad",
+      "nombre": "Ciberseguridad",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Ciberseguridad_23_1.pdf"
+    },
+    {
+      "id": "el-comunicacion-grafica-y-visual",
+      "nombre": "Comunicación Gráfica y Visual",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Comunicacion_grafica_y_visual_23_1.pdf"
+    },
+    {
+      "id": "el-creatividad-e-innovacion",
+      "nombre": "Creatividad e Innovación",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Creatividad_e_Innovacion_23_1.pdf"
+    },
+    {
+      "id": "el-criptografia",
+      "nombre": "Criptografía",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Criptografia_23_1.pdf"
+    },
+    {
+      "id": "el-experiencia-de-usuario-y-accesibilidad",
+      "nombre": "Experiencia de Usuario y Accesibilidad",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Experiencia_de_Usuario_y_Accesibilidad_23_1.pdf"
+    },
+    {
+      "id": "el-gerenciamiento-de-proyectos-de-sistemas-de-informacion",
+      "nombre": "Gerenciamiento de Proyectos de Sistemas de Información",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Gerenciamiento_de_Proyectos_de_Sistemas_de_Informacion_23_1.pdf"
+    },
+    {
+      "id": "el-gestion-del-talento-humano",
+      "nombre": "Gestión del Talento Humano",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Gestion_del_Talento_Humano_23_1.pdf"
+    },
+    {
+      "id": "el-ingenieria-de-requisitos",
+      "nombre": "Ingeniería de Requisitos",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Ingenieria_de_Requisitos_23_1.pdf"
+    },
+    {
+      "id": "el-metodologia-de-investigacion-cientifico-tecnologica",
+      "nombre": "Metodología de Investigación Científico-Tecnológica",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Metodologia_de_Investigacion_Cientifico-Tecnologica_23_1.pdf"
+    },
+    {
+      "id": "el-metodologia-de-la-conduccion-de-equipos-de-trabajo",
+      "nombre": "Metodología de la Conducción de Equipos de Trabajo",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Metodologia_de_la_Conduccion_de_Equipos_de_Trabajo_23_1.pdf"
+    },
+    {
+      "id": "el-patrones-algoritmicos",
+      "nombre": "Patrones Algorítmicos",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Patrones_Algoritmicos_23_1.pdf"
+    },
+    {
+      "id": "el-procesamiento-del-lenguaje-natural",
+      "nombre": "Procesamiento del Lenguaje Natural",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Procesamiento_del_lenguaje_natural_23_1.pdf"
+    },
+    {
+      "id": "el-quimica-ambiental",
+      "nombre": "Química Ambiental",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Quimica_ambiental_23_1.pdf"
+    },
+    {
+      "id": "el-tecnicas-avanzadas-de-programacion",
+      "nombre": "Técnicas Avanzadas de Programación",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Tecnicas_Avanzadas_de_Programacion_23_1.pdf"
+    },
+    {
+      "id": "el-tecnicas-de-graficos-por-computadora",
+      "nombre": "Técnicas de Gráficos por Computadora",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Tecnicas_de_Graficos_por_Computadora_23_1.pdf"
+    },
+    {
+      "id": "el-tecnologias-avanzadas-en-la-construccion-de-software",
+      "nombre": "Tecnologías Avanzadas en la Construcción de Software",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Tecnologias_Avanzadas_en_la_Construccion_de_Software_23_1.pdf"
+    },
+    {
+      "id": "el-tendencias-y-escenarios-tecnologicos",
+      "nombre": "Tendencias y Escenarios Tecnológicos",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Tendencias_y_Escenarios_Tecnologicos_23_1.pdf"
+    },
+    {
+      "id": "el-transformacion-digital",
+      "nombre": "Transformación Digital",
+      "categoria": "3-4",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        },
+        "rendir": {
+          "cursadas": [
+            "asi",
+            "ssl",
+            "pdp"
+          ],
+          "aprobadas": []
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2025/02/Transformacion_digital_23_1.pdf"
+    },
+    {
+      "id": "el-arquitecturas-de-software-concurrente",
+      "nombre": "Arquitecturas de Software Concurrente",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Arquitecturas-de-Software-Concurrente.pdf"
+    },
+    {
+      "id": "el-bases-de-datos-nosql",
+      "nombre": "Bases de Datos NoSQL",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Bases-de-Datos-noSQL.pdf"
+    },
+    {
+      "id": "el-bioinformatica",
+      "nombre": "Bioinformática",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Bioinformatica.pdf"
+    },
+    {
+      "id": "el-ciberseguridad-industrial",
+      "nombre": "Ciberseguridad Industrial",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Ciberseguridad-Industrial.pdf"
+    },
+    {
+      "id": "el-ciudades-digitales-y-gobierno-electronico",
+      "nombre": "Ciudades Digitales y Gobierno Electrónico",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Ciudades-digitales-y-gobierno-electronico.pdf"
+    },
+    {
+      "id": "el-desarrollo-de-aplicaciones-para-dispositivos-moviles",
+      "nombre": "Desarrollo de Aplicaciones para Dispositivos Móviles",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Desarrollo-de-Aplicaciones-para-Dispositivos-Moviles.pdf"
+    },
+    {
+      "id": "el-desarrollo-de-modelos-analiticos",
+      "nombre": "Desarrollo de Modelos Analíticos",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Desarrollo-de-Modelos-Analiticos.pdf"
+    },
+    {
+      "id": "el-direccion-estrategica",
+      "nombre": "Dirección Estratégica",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Direccion-Estrategica.pdf"
+    },
+    {
+      "id": "el-economia-del-conocimiento",
+      "nombre": "Economía del Conocimiento",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Economia-del-conocimiento.pdf"
+    },
+    {
+      "id": "el-gestion-comercial-de-soluciones-de-tecnologias-de-la-informacion",
+      "nombre": "Gestión Comercial de Soluciones de Tecnologías de la Información",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Gestion-Comercial-de-Soluciones-de-Tecnologias-de-la-Informacion.pdf"
+    },
+    {
+      "id": "el-gestion-de-empresas-digitales",
+      "nombre": "Gestión de Empresas Digitales",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Gestion-de-Empresas-Digitales.pdf"
+    },
+    {
+      "id": "el-gestion-de-la-transformacion-organizacional",
+      "nombre": "Gestión de la Transformación Organizacional",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Gestion-de-la-transformacion-organizacional.pdf"
+    },
+    {
+      "id": "el-inteligencia-artificial-avanzada",
+      "nombre": "Inteligencia Artificial Avanzada",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Inteligencia-artificial-avanzada.pdf"
+    },
+    {
+      "id": "el-inteligencia-de-negocios",
+      "nombre": "Inteligencia de Negocios",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Inteligencia-de-Negocios.pdf"
+    },
+    {
+      "id": "el-marcos-de-referencia-de-calidad-en-ti",
+      "nombre": "Marcos de Referencia de Calidad en TI",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Marcos-de-referencia-de-Calidad-en-TI.pdf"
+    },
+    {
+      "id": "el-modelos-organizacionales",
+      "nombre": "Modelos Organizacionales",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Modelos-Organizacionales.pdf"
+    },
+    {
+      "id": "el-neurociencia-aplicada",
+      "nombre": "Neurociencia Aplicada",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Neurociencia-Aplicada.pdf"
+    },
+    {
+      "id": "el-pericias-informaticas",
+      "nombre": "Pericias Informáticas",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Pericias-informaticas.pdf"
+    },
+    {
+      "id": "el-plataformas-de-virtualizacion",
+      "nombre": "Plataformas de Virtualización",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Plataformas-de-Virtualizacion.pdf"
+    },
+    {
+      "id": "el-procesamiento-de-imagenes-y-senales",
+      "nombre": "Procesamiento de Imágenes y Señales",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Procesamiento-de-Imagenes-y-Senales.pdf"
+    },
+    {
+      "id": "el-seguridad-en-aplicaciones-web",
+      "nombre": "Seguridad en Aplicaciones Web",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Seguridad-en-aplicaciones-web.pdf"
+    },
+    {
+      "id": "el-sistemas-avanzados-de-servicios-tecnologicos-y-telecomunicaciones",
+      "nombre": "Sistemas Avanzados de Servicios Tecnológicos y Telecomunicaciones",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Sistemas-Avanzados-de-Servicios-Tecnologicos-y-Telecomunicaciones.pdf"
+    },
+    {
+      "id": "el-sistemas-de-costos-y-presupuestos",
+      "nombre": "Sistemas de Costos y Presupuestos",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Sistemas-de-Costos-y-Presupuestos.pdf"
+    },
+    {
+      "id": "el-tecnologias-aplicadas-a-soluciones-de-datos",
+      "nombre": "Tecnologías Aplicadas a Soluciones de Datos",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Tecnologias-aplicadas-a-soluciones-de-datos.pdf"
+    },
+    {
+      "id": "el-tecnologias-avanzadas-en-redes",
+      "nombre": "Tecnologías Avanzadas en Redes",
+      "categoria": "5",
+      "tipo": "electiva",
+      "modalidades": [
+        {
+          "duracion": "C",
+          "horasSemanales": 6,
+          "horasTotales": 96
+        }
+      ],
+      "correlativas": {
+        "cursar": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        },
+        "rendir": {
+          "cursadas": [
+            "rd",
+            "adsi",
+            "sim",
+            "ics"
+          ],
+          "aprobadas": [
+            "dsi",
+            "so",
+            "bd"
+          ]
+        }
+      },
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2026/09/Tecnologias-avanzadas-en-redes.pdf"
+    }
+  ]
+}
