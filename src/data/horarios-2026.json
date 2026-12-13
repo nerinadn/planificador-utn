@@ -3,6 +3,7 @@
   "1C/Anual 2026: HORARIOS SISTEMAS 2026 FMT.pdf",
   "1C/Anual 2026: UDB MATEMATICA 2026 FMT.pdf",
   "1C/Anual 2026: UDB LyE 2026 FMT.pdf",
+  "1C/Anual 2026: UDB FISICA 2026 FMT.pdf",
   "1C 2026: INGLES 2026 FMT.pdf"
  ],
  "nota": "Horarios FRBA de referencia (sede, turno y días). dias: módulos marcados por día; el PDF no dice la hora de cada módulo. En los PDF sin números de módulo en la cabecera (Matemática, Legislación y Economía) el número se infiere por la posición del casillero (0 = el primero del día). plan2008: la sección del PDF es del plan 2008 (mismo nombre).",
@@ -3511,6 +3512,900 @@
      ]
     },
     "nombrePdf": "TRANSFORMACIÓN DIGITAL"
+   }
+  ],
+  "fis1": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1003",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1004",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1005",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1011",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1012",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1013",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1014",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1015",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1041",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1042",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1043",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1031",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1032",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1033",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1053",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1062",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1063",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1064",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1065",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1066",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA I"
+   }
+  ],
+  "fis2": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2003",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2004",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2012",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2013",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2014",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2041",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2042",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2031",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2032",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2055",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2056",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2061",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2062",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2063",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2064",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "FISICA II"
    }
   ],
   "ia": [

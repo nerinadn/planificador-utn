@@ -183,6 +183,9 @@ def procesar(pdf_path, etiqueta):
             g0 = cols[0][0] if cols else 0
             g1 = cols[-1][1] if cols else -1
             nota = ' '.join(w['text'] for w in ws if g0 <= w['x0'] and w['x1'] <= g1 + 1 and not re.fullmatch(r'[nNmM]+', w['text']))
+            # Letras sueltas que quedan debajo de los casilleros (n, N, b...): no son una aclaración.
+            if re.fullmatch(r'[A-Za-z](?: [A-Za-z])*', nota):
+                nota = ''
             codigo = next((w['text'] for w in ws if COD_RE.match(w['text']) and w['x1'] < div['x0']), None)
             if codigo and re.fullmatch(r'\d{5}', codigo):
                 codigo = '0' + codigo

@@ -15,7 +15,7 @@ Organizador de horarios y planificador de cursada para **Ingeniería en Sistemas
   4. Opciones: sin superposición, hasta N minutos o sin límite; un día libre de lunes a viernes; qué turnos y qué sedes aceptás (sin marcar = todos).
   5. Recorré las combinaciones, ordenadas por menos días, menos huecos y menos cambios de sede en el mismo día. Podés fijar una comisión (📌), descartar combinaciones y guardar favoritas.
 
-  **Horarios de referencia:** cada materia muestra en qué sede (Medrano, Campus, Medrano/Campus o virtual), turno y días se dicta según los horarios 2026 de FRBA (1C/Anual; Inglés, 1° cuatrimestre). Las que no figuran en 2026 (Física I y II, Ingeniería y Sociedad) muestran los de 2023. Está en la pestaña Horarios y en el detalle de cada materia. Los días salen de la grilla de módulos del PDF. Las horas, de la tabla «Horas cátedra» del Ciclo Lectivo 2026 que FRBA publica en las páginas de horarios de sus departamentos (por ejemplo, [Mecánica](https://frba.utn.edu.ar/mecanica/horarios/)): módulo 0 a las 7:45, 13:30 o 18:15 según el turno, módulos de 45 min y 15 min de recreo entre el 2 y el 3; los sábados se usa el horario que aclara la nota del PDF, si lo hay. Conviene confirmarlas en el SIU Guaraní. Materias del plan 2008 con otro nombre no se asignan; las electivas de 5° nivel figuran en una sección del plan 2008 con el mismo nombre y quedan marcadas «plan 2008».
+  **Horarios de referencia:** cada materia muestra en qué sede (Medrano, Campus, Medrano/Campus o virtual), turno y días se dicta según los horarios 2026 de FRBA (1C/Anual; Inglés, 1° cuatrimestre). Ingeniería y Sociedad, que no figura en 2026, muestra los de 2023. Está en la pestaña Horarios y en el detalle de cada materia. Los días salen de la grilla de módulos del PDF. Las horas, de la tabla «Horas cátedra» del Ciclo Lectivo 2026 que FRBA publica en las páginas de horarios de sus departamentos (por ejemplo, [Mecánica](https://frba.utn.edu.ar/mecanica/horarios/)): módulo 0 a las 7:45, 13:30 o 18:15 según el turno, módulos de 45 min y 15 min de recreo entre el 2 y el 3; los sábados se usa el horario que aclara la nota del PDF, si lo hay. Conviene confirmarlas en el SIU Guaraní. Materias del plan 2008 con otro nombre no se asignan; las electivas de 5° nivel figuran en una sección del plan 2008 con el mismo nombre y quedan marcadas «plan 2008».
 
   No hay importador de PDF: el PDF de horarios de FRBA marca los módulos con letras en columnas por día que no se pueden leer de forma confiable (al extraer el texto se corren de columna) y no dice a qué hora corresponde cada módulo.
 - **Planificar**: línea de tiempo hasta recibirte, año por año: turno de febrero, 1° cuatrimestre, turno de julio, 2° cuatrimestre, turno de diciembre.
@@ -78,10 +78,11 @@ python scripts/horarios_frba.py src/data/plan-2023.json src/data/horarios-2026.j
   "1C/Anual 2026=docs/horarios 2026/HORARIOS SISTEMAS 2026 FMT.pdf" \
   "1C/Anual 2026=docs/horarios 2026/UDB MATEMATICA 2026 FMT.pdf" \
   "1C/Anual 2026=docs/horarios 2026/UDB LyE 2026 FMT.pdf" \
+  "1C/Anual 2026=docs/horarios 2026/UDB FISICA 2026 FMT.pdf" \
   "1C 2026=docs/horarios 2026/INGLES 2026 FMT.pdf"
 ```
 
-Lee los casilleros pintados de la grilla de cada día (las letras n/N que traen debajo no siempre están). En los PDF sin números de módulo en la cabecera (Matemática, Legislación y Economía) el módulo se infiere por la posición del casillero. Para un año nuevo, guardá los PDF y corré el mismo comando con otro nombre de salida.
+Lee los casilleros pintados de la grilla de cada día (las letras n/N que traen debajo no siempre están). En los PDF sin números de módulo en la cabecera (Matemática, Física, Legislación y Economía) el módulo se infiere por la posición del casillero. Para un año nuevo, guardá los PDF y corré el mismo comando con otro nombre de salida.
 
 `src/data/horarios-2023.json` se genera con `scripts/horarios_2023.py` (necesita `pip install pdfplumber`) a partir de los PDF [horarios_sistemas_2023.pdf](https://www.frba.utn.edu.ar/static/horarios_sistemas_2023.pdf) y [HORARIOS2C2023.pdf](https://www.frba.utn.edu.ar/static/HORARIOS2C2023.pdf). Lee las coordenadas de cada carácter porque, como texto, las letras de los módulos se corren de columna. Las equivalencias de nombres están al principio de la sección `EQUIVALENCIAS` del script.
 

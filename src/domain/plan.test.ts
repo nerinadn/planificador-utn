@@ -94,6 +94,9 @@ describe('horarios 2026 (referencia)', () => {
     expect(c('so', 'K3013').dias).toEqual({ sa: [0, 1, 2, 3, 4, 5, 6] });
     expect(c('aga', 'Z1001')).toMatchObject({ sede: 'Virtual', dias: { vi: [1, 2, 3, 4, 5] } });
     expect(c('ing1', 'V2022')).toMatchObject({ sede: 'Medrano', dias: { mi: [5, 6] } });
+    expect(c('fis1', 'Z1001')).toMatchObject({ sede: 'Virtual', turno: 'mañana', dias: { lu: [1, 2, 3, 4, 5] } });
+    expect(c('fis1', 'Z1064').dias).toEqual({ ma: [1, 2, 3, 4, 5], vi: [1, 2, 3, 4, 5] });
+    expect(c('fis2', 'Z2056')).toMatchObject({ sede: 'Campus', turno: 'noche', dias: { vi: [1, 2, 3, 4, 5] } });
     // "BASES DE DATOS" es la obligatoria, no la electiva "Bases de Datos NoSQL"
     expect(ref.materias['bd'].length).toBeGreaterThan(0);
     expect(ref.materias['el-bases-de-datos-nosql'].every((x) => x.comision.startsWith('K5'))).toBe(true);
