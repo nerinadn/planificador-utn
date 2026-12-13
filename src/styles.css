@@ -559,3 +559,18 @@ tr.electiva td { font-style: italic; }
 }
 .lista-comisiones .acciones-fila { flex-wrap: nowrap; flex: none; }
 .sem-clase strong { overflow-wrap: anywhere; }
+
+/* Referencia: horarios 2023 */
+.ref2023 { margin: 0.4rem 0 0.6rem; border: 1px solid var(--line); border-radius: 10px; padding: 0.35rem 0.6rem; }
+.ref2023 summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; font-size: 0.88rem; }
+.ref2023 summary > span:first-child { font-weight: 600; }
+.ref2023[open] summary { margin-bottom: 0.3rem; }
+.ref-sedes { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; }
+.pill.sede-medrano { color: var(--y2); border-color: var(--y2); }
+.pill.sede-campus { color: var(--y3); border-color: var(--y3); }
+.pill.sede-virtual { color: var(--muted); }
+.tabla-scroll { overflow-x: auto; }
+.ref-tabla { border-collapse: collapse; font-size: 0.8rem; width: 100%; }
+.ref-tabla th, .ref-tabla td { text-align: left; padding: 0.25rem 0.4rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.ref-tabla th { color: var(--muted); font-weight: 600; }
+.ref-vacia { margin: 0.2rem 0 0.4rem; }

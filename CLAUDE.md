@@ -13,6 +13,7 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 - `src/ui/`: componentes React. `AppContext.tsx` tiene el estado del usuario, la selección y los derivados (memo). La UI llama a `domain/`, nunca al revés.
 - `src/lib/storage.ts`: `localStorage`, exportar/importar JSON (valida con `validarEstado`) y tema.
 - URL: `#pestana/idSeleccionado`.
+- `src/data/horarios-2023.json`: referencia de sedes/turnos/días 2023, generado por `scripts/horarios_2023.py` (no editar a mano). Solo se asignan materias con el mismo nombre (o abreviatura evidente); no inventar equivalencias plan 2008 → 2023.
 - Combinador (`domain/horarios.ts`): horas en minutos desde 00:00, días `lu…sa`. Lo que carga el usuario (materias, comisiones, bloqueos, opciones, favoritas) va en `EstadoUsuario.horarios` y se valida con `validarHorarios`; así entra en el export/import. Sedes: `Medrano | Campus | Virtual`.
 - `docs/materias/`: PDFs fuente locales. **No se versionan** (están en `.gitignore`).
 

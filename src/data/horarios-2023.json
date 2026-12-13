@@ -1,0 +1,4599 @@
+{
+ "fuentes": [
+  "https://www.frba.utn.edu.ar/static/horarios_sistemas_2023.pdf",
+  "https://www.frba.utn.edu.ar/static/HORARIOS2C2023.pdf"
+ ],
+ "nota": "Horarios 2023 publicados por FRBA, solo como referencia (sede, turno y días). dias: módulos 0–6 marcados por día; el PDF no dice la hora de cada módulo. dias = null: la página del PDF no trae la grilla de módulos.",
+ "materias": {
+  "ac": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1031",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1053",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1054",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   }
+  ],
+  "aed": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1031",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1053",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   }
+  ],
+  "aga": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1522",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1523",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1524",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1545",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1546",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1547",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1572",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1573",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   }
+  ],
+  "am1": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1521",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1522",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1523",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1524",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1545",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1546",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1571",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1572",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1573",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1574",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   }
+  ],
+  "am2": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2521",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2522",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2525",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2523",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2526",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2527",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2545",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2546",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2548",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2547",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2571",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2573",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2576",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2574",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2575",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   }
+  ],
+  "asi": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2004",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2005",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2031",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS"
+   }
+  ],
+  "dsi": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS"
+   }
+  ],
+  "eco": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3521",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": null,
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3522",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3541",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3571",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": null,
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3573",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3574",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3575",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "ECONOMIA"
+   }
+  ],
+  "el-administracion-estrategica-del-capital-humano": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ADMINISTRACIÓN ESTRATÉGICA DEL CAPITAL HUMANO"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4551",
+    "turno": null,
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ADMINISTRACIÓN ESTRATÉGICA DEL"
+   }
+  ],
+  "el-arquitecturas-de-software-concurrente": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ARQUITECTURA DE SOFTWARE CONCURRENTE"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": null,
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ARQUITECTURA DE SOFTWARE"
+   }
+  ],
+  "el-bases-de-datos-nosql": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "BASES DE DATOS NO SQL"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "BASES DE DATOS NO SQL"
+   }
+  ],
+  "el-bioinformatica": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "BIOINFORMATICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "BIOINFORMATICA"
+   }
+  ],
+  "el-ciberseguridad": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "sa": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3511",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "sa": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3552",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   }
+  ],
+  "el-ciberseguridad-industrial": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD INDUSTRIAL"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD INDUSTRIAL"
+   }
+  ],
+  "el-ciudades-digitales-y-gobierno-electronico": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIUDADES DIGITALES Y GOBIERNO ELECTRÓNICO"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": null,
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIUDADES DIGITALES Y GOBIERNO"
+   }
+  ],
+  "el-creatividad-e-innovacion": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "CREATIVIDAD E INNOVACIÓN"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "CREATIVIDAD E INNOVACIÓN"
+   }
+  ],
+  "el-criptografia": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CRIPTOGRAFIA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4551",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CRIPTOGRAFIA"
+   }
+  ],
+  "el-desarrollo-de-aplicaciones-para-dispositivos-moviles": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DESARROLLO DE APLICACIONES PARA DISPOSITIVOS MÓVILES"
+   }
+  ],
+  "el-desarrollo-de-modelos-analiticos": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": null,
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DESARROLLO DE MODELOS ANALÍTICOS (MACHINE LEARNING) - DICTADA EN"
+   }
+  ],
+  "el-direccion-estrategica": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DIRECCIÓN ESTRATÉGICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DIRECCIÓN ESTRATÉGICA"
+   }
+  ],
+  "el-economia-del-conocimiento": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMÍA DEL CONOCIMIENTO"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5552",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMÍA DEL CONOCIMIENTO"
+   }
+  ],
+  "el-experiencia-de-usuario-y-accesibilidad": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "EXPERIENCIA DE USUARIO Y ACCESIBILIDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "EXPERIENCIA DE USUARIO Y"
+   }
+  ],
+  "el-gerenciamiento-de-proyectos-de-sistemas-de-informacion": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GERENCIAMIENTO DE PROYECTOS DE SISTEMAS DE INFORMACIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GERENCIAMIENTO DE PROYECTOS DE SISTEMAS DE INFORMACIÓN"
+   }
+  ],
+  "el-gestion-comercial-de-soluciones-de-tecnologias-de-la-informacion": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GESTIÓN COMERCIAL DE SOLUCIONES DE TECNOLOGÍAS DE LA"
+   }
+  ],
+  "el-gestion-de-empresas-digitales": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GESTIÓN DE EMPRESAS DIGITALES"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GESTIÓN DE EMPRESAS DIGITALES"
+   }
+  ],
+  "el-gestion-de-la-transformacion-organizacional": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GESTIÓN DE LA TRANSFORMACIÒN ORGANIZACIONAL"
+   }
+  ],
+  "el-gestion-del-talento-humano": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "GESTION DEL TALENTO HUMANO"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3012",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "GESTION DEL TALENTO HUMANO"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3511",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "GESTION DEL TALENTO HUMANO"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3512",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "GESTION DEL TALENTO HUMANO"
+   }
+  ],
+  "el-ingenieria-de-requisitos": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERÍA DE REQUISITOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERÍA DE REQUISITOS"
+   }
+  ],
+  "el-inteligencia-artificial-avanzada": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL AVANZADA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL AVANZADA"
+   }
+  ],
+  "el-inteligencia-de-negocios": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA DE NEGOCIOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA DE NEGOCIOS"
+   }
+  ],
+  "el-marcos-de-referencia-de-calidad-en-ti": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "MARCOS DE REFERENCIA DE CALIDAD EN TI"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "MARCOS DE REFERENCIA DE CALIDAD"
+   }
+  ],
+  "el-metodologia-de-investigacion-cientifico-tecnologica": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "METODOLOGÍA DE LA INVESTIGACIÓN CIENTÍFICO - TECNOLÓGICA"
+   }
+  ],
+  "el-metodologia-de-la-conduccion-de-equipos-de-trabajo": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "METODOLOGÍA DE LA CONDUCCIÓN DE EQUIPOS DE TRABAJO"
+   }
+  ],
+  "el-modelos-organizacionales": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "MODELOS ORGANIZACIONALES"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "MODELOS ORGANIZACIONALES"
+   }
+  ],
+  "el-neurociencia-aplicada": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "NEUROCIENCIA APLICADA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "NEUROCIENCIA APLICADA"
+   }
+  ],
+  "el-patrones-algoritmicos": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PATRONES ALGORITMICOS PARA ESTRUCTURAS AVANZADAS"
+   }
+  ],
+  "el-pericias-informaticas": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PERICIAS INFORMATICAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PERICIAS INFORMATICAS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PERICIAS INFORMATICAS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5552",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PERICIAS INFORMATICAS"
+   }
+  ],
+  "el-plataformas-de-virtualizacion": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PLATAFORMAS DE VIRTUALIZACIÓN"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PLATAFORMAS DE VIRTUALIZACIÓN"
+   }
+  ],
+  "el-procesamiento-de-imagenes-y-senales": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROCESAMIENTO DE IMÁGENES Y SEÑALES"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROCESAMIENTO DE IMÁGENES Y"
+   }
+  ],
+  "el-procesamiento-del-lenguaje-natural": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PROCESAMIENTO DEL LENGUAJE NATURAL"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PROCESAMIENTO DEL LENGUAJE"
+   }
+  ],
+  "el-seguridad-en-aplicaciones-web": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SEGURIDAD EN APLICACIONES WEB"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SEGURIDAD EN APLICACIONES WEB"
+   }
+  ],
+  "el-sistemas-de-costos-y-presupuestos": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "SISTEMAS DE COSTOS Y PRESUPUESTOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "SISTEMAS DE COSTOS Y"
+   }
+  ],
+  "el-tecnicas-avanzadas-de-programacion": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TÉCNICAS AVANZADAS DE PROGRAMACIÒN"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3511",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TÉCNICAS AVANZADAS DE"
+   }
+  ],
+  "el-tecnicas-de-graficos-por-computadora": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "TECNICAS GRAFICAS POR COMPUTADORA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "TECNICAS GRAFICAS POR"
+   }
+  ],
+  "el-tecnologias-aplicadas-a-soluciones-de-datos": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNOLOGÍAS APLIC.A SOLUCIONES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNOLOGÍAS APLIC.A SOLUCIONES DE DATOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": null,
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNOLOGÍAS APLIC.A SOLUCIONES"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5552",
+    "turno": null,
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNOLOGÍAS APLIC.A SOLUCIONES"
+   }
+  ],
+  "el-tecnologias-avanzadas-en-la-construccion-de-software": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNOLOGÍAS AVANZADAS EN LA CONSTRUCCIÓN DE SOFTWARE"
+   }
+  ],
+  "el-tecnologias-avanzadas-en-redes": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNOLOGIAS AVANZADAS EN REDES"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNOLOGIAS AVANZADAS EN REDES"
+   }
+  ],
+  "el-tendencias-y-escenarios-tecnologicos": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "TENDENCIAS Y ESCENARIOS TECNOLOGICOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3511",
+    "turno": null,
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "TENDENCIAS Y ESCENARIOS"
+   }
+  ],
+  "el-transformacion-digital": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "TRANSFORMACIÓN DIGITAL"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3551",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "TRANSFORMACIÓN DIGITAL"
+   }
+  ],
+  "fis1": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1521",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1522",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1523",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1524",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1541",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1542",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1543",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1571",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1572",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z1573",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA I"
+   }
+  ],
+  "fis2": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2521",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2522",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2523",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2524",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2541",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2542",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2599",
+    "turno": "tarde",
+    "sede": null,
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2571",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2572",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2573",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2574",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2575",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "FISICA II"
+   }
+  ],
+  "ia": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5571",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5572",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL"
+   }
+  ],
+  "ing1": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2523",
+    "turno": null,
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2525",
+    "turno": null,
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2526",
+    "turno": null,
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2546",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2547",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2548",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2550",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2551",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2571",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2572",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2573",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 1"
+   }
+  ],
+  "ing2": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3542",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3543",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3544",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3545",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3546",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3571",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3572",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z3573",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "INGLES 2"
+   }
+  ],
+  "io": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4521",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INVESTIGACIÓN OPERATIVA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4571",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INVESTIGACIÓN OPERATIVA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4572",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INVESTIGACIÓN OPERATIVA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4573",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "desde 7:45 a 14 hs",
+    "nombrePdf": "INVESTIGACIÓN OPERATIVA"
+   }
+  ],
+  "iys": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERÍA Y SOCIEDAD"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1061",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERÍA Y SOCIEDAD"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1062",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERÍA Y SOCIEDAD"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1063",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERÍA Y SOCIEDAD"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1064",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERÍA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1521",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1522",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1523",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1524",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1525",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1526",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1541",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1542",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1543",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1544",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1546",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nota": "Sábados 14,15 hs a 17,30 hs",
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1571",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1572",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1573",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1574",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K1575",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGENIERIA Y SOCIEDAD"
+   }
+  ],
+  "led": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1003",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1004",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1053",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1054",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1055",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1056",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1057",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   }
+  ],
+  "leg": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4521",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4522",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4523",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4541",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4571",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4572",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4573",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z4574",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   }
+  ],
+  "pdp": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2004",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2005",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2006",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2031",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2032",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2033",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2055",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   }
+  ],
+  "pye": [
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2521",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2522",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2523",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2524",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2525",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2527",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2526",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2544",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2545",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2546",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2547",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2571",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2575",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2572",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2576",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2573",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2577",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "Z2574",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": null,
+    "nombrePdf": "PROBA Y ESTADISTICA"
+   }
+  ],
+  "sg": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SISTEMAS DE GESTIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K5052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SISTEMAS DE GESTIÓN"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5571",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SISTEMAS DE GESTION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K5572",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SISTEMAS DE GESTION"
+   }
+  ],
+  "sim": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      4,
+      5,
+      6
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SIMULACIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K4053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4521",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4571",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4572",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K4573",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   }
+  ],
+  "so": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3013",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "SABADOS MAÑANA DE 7,45HS A 14,00HS",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3014",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "vi": [
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K3055",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "SABADOS 12,45 a 18,15 HS",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3521",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3523",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "SABADOS DE 7:45 A 14 HS",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3524",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3525",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3571",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3572",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3573",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3574",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "2C 2023",
+    "comision": "K3575",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "SABADOS 11:45 A 18 HS",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   }
+  ],
+  "spn": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K1052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   }
+  ],
+  "ssl": [
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2005",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2006",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2032",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2023",
+    "comision": "K2055",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   }
+  ]
+ }
+}

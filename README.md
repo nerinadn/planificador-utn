@@ -15,6 +15,8 @@ Organizador de horarios y planificador de cursada para **Ingeniería en Sistemas
   4. Opciones: sin superposición, hasta N minutos o sin límite; un día libre de lunes a viernes; turno preferido.
   5. Recorré las combinaciones, ordenadas por menos días, menos huecos y menos cambios de sede en el mismo día. Podés fijar una comisión (📌), descartar combinaciones y guardar favoritas.
 
+  **Horarios 2023 (referencia):** cada materia muestra en qué sede (Medrano, Campus o virtual), turno y días se dictó en 2023, que son los últimos horarios que publicó FRBA para Sistemas. Está en la pestaña Horarios y en el detalle de cada materia. Los días salen de la grilla de módulos del PDF; el PDF no dice a qué hora corresponde cada módulo, así que no se muestran horas. Las materias del plan 2008 con otro nombre (Gestión de Datos, Redes de Información, etc.) no se asignan a materias del plan 2023.
+
   No hay importador de PDF: el PDF de horarios de FRBA marca los módulos con letras en columnas por día que no se pueden leer de forma confiable (al extraer el texto se corren de columna) y no dice a qué hora corresponde cada módulo.
 - **Datos**: la tabla del JSON del plan, para revisarla contra las fuentes.
 - Menú ☰: tema claro/oscuro, exportar e importar tu estado en JSON, borrar todo. El estado se guarda solo en `localStorage`.
@@ -48,6 +50,9 @@ Todo el plan está en [`src/data/plan-2023.json`](src/data/plan-2023.json). Fuen
 - Correlativas: <https://www.frba.utn.edu.ar/wp-content/uploads/2023/11/Correlativas-plan-2023.pdf>
 - Ordenanza 1877 (cargas horarias): <https://frba.utn.edu.ar/wp-content/uploads/2022/12/Ordenanza-1877-Plan-ISI2023.pdf>
 - Programas analíticos de cada materia (links en la página de FRBA).
+
+### Horarios 2023 de referencia
+`src/data/horarios-2023.json` se genera con `scripts/horarios_2023.py` (necesita `pip install pdfplumber`) a partir de los PDF [horarios_sistemas_2023.pdf](https://www.frba.utn.edu.ar/static/horarios_sistemas_2023.pdf) y [HORARIOS2C2023.pdf](https://www.frba.utn.edu.ar/static/HORARIOS2C2023.pdf). Lee las coordenadas de cada carácter porque, como texto, las letras de los módulos se corren de columna. Las equivalencias de nombres están al principio de la sección `EQUIVALENCIAS` del script.
 
 ### Cómo actualizar el JSON
 1. Editá `src/data/plan-2023.json`. Cada materia tiene:

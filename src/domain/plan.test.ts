@@ -45,3 +45,21 @@ describe('plan-2023.json', () => {
     expect([iys.anioFRBA, iys.nivelOrdenanza]).toEqual([1, 2]);
   });
 });
+
+describe('horarios 2023 (referencia)', () => {
+  it('usan ids del plan, sedes y días válidos', async () => {
+    const ref = (await import('../data/horarios-2023.json')).default as { materias: Record<string, { comision: string; sede: string | null; dias: Record<string, number[]> | null }[]> };
+    const ids = new Set([...plan.materias.map((m) => m.id), ...plan.electivas.map((e) => e.id)]);
+    for (const [id, filas] of Object.entries(ref.materias)) {
+      expect(ids.has(id), id).toBe(true);
+      for (const f of filas) {
+        expect(f.comision).toMatch(/^[KZ]\d{4}$/);
+        expect([null, 'Medrano', 'Campus', 'Virtual']).toContain(f.sede);
+        for (const [d, ms] of Object.entries(f.dias ?? {})) {
+          expect(['lu', 'ma', 'mi', 'ju', 'vi', 'sa']).toContain(d);
+          expect(ms.every((m) => m >= 0 && m <= 6)).toBe(true);
+        }
+      }
+    }
+  });
+});
