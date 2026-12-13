@@ -113,6 +113,9 @@ export function sinFinal(plan: Plan, id: string): boolean {
   return !!m && m.modalidades.every((x) => x.horasSemanales == null);
 }
 
+/** Si el programa de la materia prevé aprobación directa (promoción, sin final). */
+export const promocionable = (plan: Plan, id: string) => !!plan.materias.find((m) => m.id === id)?.aprobacionDirecta;
+
 /** Lo que hay que cursar y aprobar para recibirse: obligatorias (con PPS y PF) y espacios electivos. */
 export const requisitosEgreso = (plan: Plan) => [...plan.materias.map((m) => m.id), ...plan.espaciosElectivos.map((s) => s.id)];
 
@@ -202,6 +205,7 @@ export function validarEscenario(plan: Plan, u: EstadoUsuario, esc: Escenario): 
     if (inicioCursada(c) < inicio) add('cursada', c.id, 'antesDelInicio', 'Está antes del inicio del escenario.');
     const mod = modalidadDe(plan, c);
     if (!mod) add('cursada', c.id, 'modalidad', c.modalidad === 'anual' ? 'No se puede cursar anual.' : 'Solo se puede cursar anual.');
+    if (c.promocion && !promocionable(plan, c.id)) add('cursada', c.id, 'noPromocionable', 'Su programa no prevé aprobación directa: lleva final.');
     if (c.modalidad === 'anual' && c.c !== 1) add('cursada', c.id, 'anualEn2C', 'Las anuales empiezan en el 1° cuatrimestre.');
     if (mod?.duracion === '1C' && c.c !== 1) add('cursada', c.id, 'soloEn1C', 'Solo se dicta en el 1° cuatrimestre.');
     if (mod?.duracion === '2C' && c.c !== 2) add('cursada', c.id, 'soloEn2C', 'Solo se dicta en el 2° cuatrimestre.');
@@ -241,6 +245,64 @@ export const problemasNuevos = (antes: Problema[], despues: Problema[]) => {
   const k = new Set(antes.map((p) => p.clave));
   return despues.filter((p) => !k.has(p.clave));
 };
+
+// ---------- dónde se puede ubicar cada cosa ----------
+
+export interface Ubicacion {
+  ok: boolean;
+  /** Por qué no se puede (aparte de las correlativas). */
+  motivo?: string;
+  faltan: Faltante[];
+}
+
+/** Modalidad con la que queda una cursada al ubicarla en `c` (una flexible anual pasa a cuatrimestral en 2C). */
+export function modalidadAlUbicar(plan: Plan, esc: Pick<Escenario, 'cursadas'>, id: string, c: Cuatri): ModalidadCursada {
+  const previa = esc.cursadas.find((x) => x.id === id);
+  const m = previa?.modalidad ?? modalidadPorDefecto(plan, id);
+  return m === 'anual' && c === 2 && modalidadesDe(plan, id).length > 1 ? 'C' : m;
+}
+
+/** ¿Se puede cursar `id` empezando en el cuatrimestre `o`, con el resto del escenario como está? */
+export function ubicacionCursada(plan: Plan, u: EstadoUsuario, esc: Escenario, id: string, o: number): Ubicacion {
+  if (!esCuatri(o)) return { ok: false, motivo: 'Las cursadas van en un cuatrimestre.', faltan: [] };
+  if (o < ordenInicio(esc)) return { ok: false, motivo: 'Está antes del inicio del escenario.', faltan: [] };
+  const { c } = momentoDeOrden(o);
+  const modalidad = modalidadAlUbicar(plan, esc, id, c);
+  const mod = modalidadDe(plan, { id, modalidad });
+  if (modalidad === 'anual' && c === 2) return { ok: false, motivo: 'Las anuales empiezan en el 1° cuatrimestre.', faltan: [] };
+  if (mod?.duracion === '1C' && c !== 1) return { ok: false, motivo: 'Solo se dicta en el 1° cuatrimestre.', faltan: [] };
+  if (mod?.duracion === '2C' && c !== 2) return { ok: false, motivo: 'Solo se dicta en el 2° cuatrimestre.', faltan: [] };
+  const resto = { cursadas: esc.cursadas.filter((x) => x.id !== id), finales: esc.finales };
+  const r = puedeCursar(plan, proyectar(plan, u, resto, o), id);
+  return { ok: r.faltan.length === 0, faltan: r.faltan };
+}
+
+/** ¿Se puede rendir el final de `id` en el turno `o`? */
+export function ubicacionFinal(plan: Plan, u: EstadoUsuario, esc: Escenario, id: string, o: number): Ubicacion {
+  if (esCuatri(o)) return { ok: false, motivo: 'Los finales van en un turno de examen.', faltan: [] };
+  if (o < ordenDesde(esc)) return { ok: false, motivo: 'Está antes del inicio del escenario.', faltan: [] };
+  if (sinFinal(plan, id)) return { ok: false, motivo: 'Se acredita sin final.', faltan: [] };
+  if (esc.cursadas.find((c) => c.id === id)?.promocion) return { ok: false, motivo: 'Está planificada con promoción: no lleva final.', faltan: [] };
+  const resto = { cursadas: esc.cursadas, finales: esc.finales.filter((f) => f.id !== id) };
+  const p = proyectar(plan, u, resto, o);
+  if (nivelId(plan, p, id) < 2) return { ok: false, motivo: 'Para ese turno todavía no la tenés regularizada.', faltan: [] };
+  const r = puedeRendir(plan, p, id);
+  return { ok: r.faltan.length === 0, faltan: r.faltan };
+}
+
+/** Primer cuatrimestre del escenario en que se puede empezar a cursar `id` (null si no se habilita). */
+export function primerCuatriPosible(plan: Plan, u: EstadoUsuario, esc: Escenario, id: string, anios = 15): number | null {
+  const ini = ordenInicio(esc);
+  for (let o = ini; o < ini + anios * 5; o++) if (esCuatri(o) && ubicacionCursada(plan, u, esc, id, o).ok) return o;
+  return null;
+}
+
+/** Primer turno en que se puede rendir el final de `id` (null si no se habilita). */
+export function primerTurnoPosible(plan: Plan, u: EstadoUsuario, esc: Escenario, id: string, anios = 15): number | null {
+  const ini = ordenDesde(esc);
+  for (let o = ini; o < ini + anios * 5; o++) if (!esCuatri(o) && ubicacionFinal(plan, u, esc, id, o).ok) return o;
+  return null;
+}
 
 // ---------- carga, egreso y resumen ----------
 
@@ -330,6 +392,8 @@ export interface OpcionesSugerir {
   /** Cómo cursar las materias que pueden ser cuatrimestrales o anuales. */
   modalidadFlexibles: ModalidadCursada;
   maxFinalesPorTurno: number | null;
+  /** Planificar con promoción (sin final) las materias cuyo programa prevé aprobación directa. */
+  promocionar?: boolean;
   /** Corte de seguridad. */
   maxAnios?: number;
 }
@@ -441,7 +505,7 @@ export function sugerirPlan(plan: Plan, u: EstadoUsuario, op: OpcionesSugerir): 
           if (op.maxMaterias != null && en2.reduce((a, c) => a + cuentaMateria(c), 0) + cuenta > op.maxMaterias) continue;
           if (op.maxHoras != null && en2.reduce((a, c) => a + horasDe(plan, c), 0) + horas > op.maxHoras && cuenta) continue;
         }
-        esc.cursadas.push({ id, anio: m.anio, c: m.c, modalidad });
+        esc.cursadas.push({ id, anio: m.anio, c: m.c, modalidad, ...(op.promocionar && promocionable(plan, id) ? { promocion: true } : {}) });
         porCursar.delete(id);
         n += cuenta;
         h += horas;

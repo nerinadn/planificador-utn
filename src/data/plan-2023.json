@@ -69,7 +69,8 @@
         }
       },
       "condicionesEspeciales": [],
-      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Analisis-Matematico-I.pdf"
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Analisis-Matematico-I.pdf",
+      "aprobacionDirecta": "Programa: \"cuenta con el régimen de promoción directa\" (Ord. 1549); parciales con 8 o más."
     },
     {
       "id": "aga",
@@ -102,7 +103,8 @@
         }
       },
       "condicionesEspeciales": [],
-      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Algebra-y-Geometria-Analitica.pdf"
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Algebra-y-Geometria-Analitica.pdf",
+      "aprobacionDirecta": "Programa: \"cuenta con el régimen de aprobación directa\" (Ord. 1549); parciales con 8 o más."
     },
     {
       "id": "fis1",
@@ -163,7 +165,8 @@
         }
       },
       "condicionesEspeciales": [],
-      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/03/Ingles-I-Marzo-2023.pdf"
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/03/Ingles-I-Marzo-2023.pdf",
+      "aprobacionDirecta": "Programa: \"Requisitos de aprobación directa\": 75% de asistencia y calificación final de 8 o más."
     },
     {
       "id": "led",
@@ -314,7 +317,8 @@
         }
       },
       "condicionesEspeciales": [],
-      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Analisis-Matematico-II.pdf"
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Analisis-Matematico-II.pdf",
+      "aprobacionDirecta": "Programa: \"la alternativa de cursado para aprobación directa es optativa\"; dos evaluaciones con 8 o más."
     },
     {
       "id": "fis2",
@@ -381,7 +385,8 @@
         }
       },
       "condicionesEspeciales": [],
-      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/04/2023-PROGRAMA-ANALITICO-INGENIERIA-Y-SOCIEDAD-CATEDRAS-II-y-III.pdf"
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/04/2023-PROGRAMA-ANALITICO-INGENIERIA-Y-SOCIEDAD-CATEDRAS-II-y-III.pdf",
+      "aprobacionDirecta": "Programa de las cátedras II y III: promoción directa con 8 en las dos evaluaciones."
     },
     {
       "id": "ing2",
@@ -413,7 +418,8 @@
         }
       },
       "condicionesEspeciales": [],
-      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/03/Ingles-II-Marzo-2023.pdf"
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/03/Ingles-II-Marzo-2023.pdf",
+      "aprobacionDirecta": "Programa: \"Requisitos de aprobación directa\": 75% de asistencia y calificación final de 8 o más."
     },
     {
       "id": "ssl",
@@ -586,7 +592,8 @@
         }
       },
       "condicionesEspeciales": [],
-      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Probabilidad-y-Estadistica.pdf"
+      "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2023/10/Programa-Probabilidad-y-Estadistica.pdf",
+      "aprobacionDirecta": "Programa: \"cuenta con el régimen de promoción directa\" (Ord. 1549); parciales con 8 o más."
     },
     {
       "id": "eco",
@@ -621,6 +628,7 @@
       },
       "condicionesEspeciales": [],
       "programaUrl": "https://www.frba.utn.edu.ar/wp-content/uploads/2017/06/ProgramaEconomia.pdf",
+      "aprobacionDirecta": "Programa: \"Régimen por promoción sin examen final\": parciales que sumen 13 o más (mínimo 6) y carpeta de trabajos.",
       "aConfirmar": [
         "duracion: el programa no indica modalidad; se asume cuatrimestral (3 h anuales de la Ordenanza 1877 → 6 h/sem)"
       ]

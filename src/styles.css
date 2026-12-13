@@ -667,3 +667,12 @@ tr.electiva td { font-style: italic; }
   .slot.turno { min-height: 2.4rem; }
   .slot { min-height: 3rem; }
 }
+
+.slot.posible { border-color: var(--ok, #2e9d5b); border-style: solid; background: color-mix(in srgb, var(--ok, #2e9d5b) 10%, transparent); }
+.slot.no-posible { opacity: 0.4; }
+.colocando-activo .slot.no-posible { border-color: var(--line); border-style: dashed; cursor: not-allowed; }
+.planificador .chip-plan.bloqueada { opacity: 0.55; cursor: not-allowed; }
+.bloqueadas { margin-bottom: 0.6rem; }
+.bloqueadas summary { cursor: pointer; margin-bottom: 0.35rem; }
+.planificador .chips-bandeja .chip-plan { flex-direction: column; }
+.planificador label.check { flex-direction: row; align-items: center; gap: 0.4rem; }

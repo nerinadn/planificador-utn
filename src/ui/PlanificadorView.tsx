@@ -9,7 +9,6 @@ import {
   finCursada,
   inicioCursada,
   inicioSugerido,
-  modalidadPorDefecto,
   modalidadesDe,
   momentoDeOrden,
   ordenCuatri,
@@ -17,7 +16,14 @@ import {
   ordenInicio,
   ordenTurno,
   pendientes,
+  primerCuatriPosible,
+  primerTurnoPosible,
   problemasNuevos,
+  promocionable,
+  modalidadAlUbicar,
+  ubicacionCursada,
+  ubicacionFinal,
+  type Ubicacion,
   resumir,
   sinFinal,
   sugerirPlan,
@@ -46,8 +52,10 @@ function nombreItem(id: string, asignacion: Record<string, string | null>) {
   return { corto: el ? info(el).nombre : i.nombreCorto, sub: el ? i.nombreCorto : null, largo: i.nombre };
 }
 
-const textoFaltan = (p: Problema) =>
+const textoFaltan = (p: Pick<Problema, 'faltan'>) =>
   p.faltan?.length ? ` Falta: ${p.faltan.map((f) => `${info(f.id).nombreCorto} (${f.requerido})`).join(', ')}.` : '';
+const textoUbicacion = (u: Ubicacion) => (u.motivo ?? 'No cumple las correlativas.') + textoFaltan(u);
+const esTurno = (o: number) => o % 5 === 0 || o % 5 === 2 || o % 5 === 4;
 
 export function PlanificadorView() {
   const { estado, planificador, setPlanificador, asignacion, seleccionar } = useApp();
@@ -56,6 +64,7 @@ export function PlanificadorView() {
 
   const [editando, setEditando] = useState<Ref | null>(null);
   const [colocando, setColocando] = useState<Ref | null>(null);
+  const [arrastrando, setArrastrando] = useState<Ref | null>(null);
   const [aviso, setAviso] = useState<{ cambio: string; nuevos: Problema[] } | null>(null);
   const [panel, setPanel] = useState<'sugerir' | 'comparar' | null>(null);
   const [verProblemas, setVerProblemas] = useState(false);
@@ -69,18 +78,35 @@ export function PlanificadorView() {
   const resumen = useMemo(() => (esc ? resumir(plan, estado, esc) : null), [esc, estado]);
   const carga = useMemo(() => (esc ? cargaPorCuatri(plan, esc) : new Map()), [esc]);
   const pend = useMemo(() => (esc ? pendientes(plan, estado, esc) : { cursar: [], rendir: [] }), [esc, estado]);
+  /** Desde cuándo se puede ubicar cada pendiente, con el escenario como está. */
+  const desdeCuando = useMemo(() => {
+    const m = new Map<string, number | null>();
+    if (!esc) return m;
+    for (const id of pend.cursar) m.set(`cursada:${id}`, primerCuatriPosible(plan, estado, esc, id));
+    for (const id of pend.rendir) m.set(`final:${id}`, primerTurnoPosible(plan, estado, esc, id));
+    return m;
+  }, [esc, estado, pend]);
+  const activo = arrastrando ?? colocando;
 
   const guardarEscenarios = (f: (es: Escenario[]) => Escenario[], activo?: string | null) =>
     setPlanificador((p) => ({ escenarios: f(p.escenarios), activo: activo === undefined ? p.activo : activo }));
 
-  /** Aplica un cambio al escenario activo y avisa qué problemas nuevos aparecen. */
+  /**
+   * Aplica un cambio al escenario activo. Si rompe algo (otra materia deja de cumplir sus
+   * correlativas), pide confirmación y, si se hace igual, deja el aviso de qué se rompió.
+   */
   const cambiar = (descripcion: string, f: (e: Escenario) => Escenario) => {
     if (!esc) return;
     const nuevo = f(esc);
     const nuevos = problemasNuevos(validarEscenario(plan, estado, esc), validarEscenario(plan, estado, nuevo));
+    if (nuevos.length) {
+      const lista = nuevos.map((p) => `• ${p.tipo === 'final' ? 'Final de ' : ''}${info(p.id).nombreCorto}: ${p.mensaje}${textoFaltan(p)}`).join('\n');
+      if (!confirm(`Al ${descripcion} se rompe:\n${lista}\n\n¿Hacerlo igual?`)) return;
+    }
     setAviso(nuevos.length ? { cambio: descripcion, nuevos } : null);
     guardarEscenarios((es) => es.map((e) => (e.id === esc.id ? nuevo : e)));
   };
+  const [rechazo, setRechazo] = useState<string | null>(null);
 
   const crear = (base: Partial<Escenario> & Pick<Escenario, 'nombre'>) => {
     const nuevo: Escenario = { id: nuevoId(), inicio: esc?.inicio ?? inicioSugerido(new Date()), cursadas: [], finales: [], ...base };
@@ -91,11 +117,11 @@ export function PlanificadorView() {
   // ---------- colocar / mover ----------
 
   const colocarCursada = (id: string, o: number) => {
+    if (!esc) return;
     const { anio, c } = momentoDeOrden(o);
-    const previa = esc?.cursadas.find((x) => x.id === id);
-    let modalidad: ModalidadCursada = previa?.modalidad ?? modalidadPorDefecto(plan, id);
+    const previa = esc.cursadas.find((x) => x.id === id);
     // Una "cuatrimestral o anual" que se suelta en 2C pasa a cuatrimestral.
-    if (modalidad === 'anual' && c === 2 && modalidadesDe(plan, id).length > 1) modalidad = 'C';
+    const modalidad: ModalidadCursada = modalidadAlUbicar(plan, esc, id, c);
     const nueva: Cursada = { id, anio, c, modalidad, ...(previa?.promocion ? { promocion: true } : {}) };
     cambiar(`${previa ? 'mover' : 'agregar'} ${info(id).nombreCorto} a ${etiquetaCorta(o)}`, (e) => ({
       ...e,
@@ -112,11 +138,25 @@ export function PlanificadorView() {
     }));
   };
 
+  /** Dónde se puede ubicar un item (una cursada soltada en un turno = planificar su final). */
+  const ubicacion = (ref: Ref, o: number): Ubicacion => {
+    if (!esc) return { ok: false, faltan: [] };
+    if (esTurno(o)) return ubicacionFinal(plan, estado, esc, ref.id, o);
+    if (ref.tipo === 'final') return { ok: false, motivo: 'Los finales van en un turno de examen.', faltan: [] };
+    return ubicacionCursada(plan, estado, esc, ref.id, o);
+  };
+
   const soltar = (ref: Ref, o: number) => {
-    if (o % 5 === 1 || o % 5 === 3) {
-      if (ref.tipo === 'cursada') colocarCursada(ref.id, o);
-    } else colocarFinal(ref.id, o); // una cursada soltada en un turno = planificar su final
     setColocando(null);
+    setArrastrando(null);
+    const u = ubicacion(ref, o);
+    if (!u.ok) {
+      setRechazo(`No se puede ubicar ${esTurno(o) ? 'el final de ' : ''}${info(ref.id).nombreCorto} en ${etiquetaCorta(o)}: ${textoUbicacion(u)}`);
+      return;
+    }
+    setRechazo(null);
+    if (esTurno(o)) colocarFinal(ref.id, o);
+    else colocarCursada(ref.id, o);
   };
 
   const quitar = (ref: Ref) => {
@@ -129,7 +169,9 @@ export function PlanificadorView() {
   const arrastrar = (ref: Ref) => (ev: DragEvent) => {
     ev.dataTransfer.setData('text/plain', JSON.stringify(ref));
     ev.dataTransfer.effectAllowed = 'move';
+    setArrastrando(ref);
   };
+  const finArrastre = () => setArrastrando(null);
   const recibir = (o: number) => ({
     onDragOver: (ev: DragEvent) => {
       ev.preventDefault();
@@ -165,7 +207,15 @@ export function PlanificadorView() {
             </button>
           </div>
         </section>
-        {panel === 'sugerir' && <PanelSugerir inicio={inicioSugerido(new Date())} onCrear={(s) => crear({ nombre: 'Plan A', ...s })} />}
+        {panel === 'sugerir' && (
+          <PanelSugerir
+            inicio={inicioSugerido(new Date())}
+            onCrear={(s) => {
+              crear({ nombre: 'Plan A', ...s });
+              setPanel(null);
+            }}
+          />
+        )}
       </div>
     );
   }
@@ -344,9 +394,18 @@ export function PlanificadorView() {
         </div>
       )}
 
+      {rechazo && (
+        <div className="aviso" role="alert">
+          <strong>{rechazo}</strong>{' '}
+          <button type="button" className="link" onClick={() => setRechazo(null)}>
+            Entendido
+          </button>
+        </div>
+      )}
+
       {colocando && (
         <div className="colocando" role="status">
-          Tocá {colocando.tipo === 'final' ? 'un turno de examen' : 'un cuatrimestre (o un turno, para planificar el final)'} para ubicar{' '}
+          Tocá {colocando.tipo === 'final' ? 'un turno de examen' : 'un cuatrimestre'} en verde para ubicar{' '}
           <strong>
             {colocando.tipo === 'final' ? 'el final de ' : ''}
             {info(colocando.id).nombreCorto}
@@ -367,7 +426,15 @@ export function PlanificadorView() {
           onCerrar={() => setEditando(null)}
           onQuitar={() => quitar(editando)}
           onVerDetalle={() => seleccionar(editando.id)}
-          onCursada={(cambio, desc) => cambiar(desc, (e) => ({ ...e, cursadas: e.cursadas.map((c) => (c.id === editando.id ? { ...c, ...cambio } : c)) }))}
+          onCursada={(cambio, desc) =>
+            cambiar(desc, (e) => ({
+              ...e,
+              cursadas: e.cursadas.map((c) => (c.id === editando.id ? { ...c, ...cambio } : c)),
+              // Con promoción no lleva final.
+              finales: cambio.promocion ? e.finales.filter((f) => f.id !== editando.id) : e.finales,
+            }))
+          }
+          ubicacion={(o) => ubicacion(editando, o)}
           onMover={(o) => soltar(editando, o)}
           onAgregarFinal={(o) => colocarFinal(editando.id, o)}
         />
@@ -387,10 +454,12 @@ export function PlanificadorView() {
                 const siguen = esc.cursadas.filter((c) => inicioCursada(c) < o && finCursada(c) >= o);
                 const finales = esc.finales.filter((f) => ordenTurno(f.anio, f.turno) === o);
                 const antesInicio = esCuat && o < ordenInicio(esc);
+                const ub = activo ? ubicacion(activo, o) : null;
                 return (
                   <div
                     key={k}
-                    className={`slot ${esCuat ? 'cuatri' : 'turno'} ${antesInicio ? 'deshabilitado' : ''}`}
+                    className={`slot ${esCuat ? 'cuatri' : 'turno'} ${antesInicio ? 'deshabilitado' : ''} ${ub ? (ub.ok ? 'posible' : 'no-posible') : ''}`}
+                    title={ub && !ub.ok ? textoUbicacion(ub) : undefined}
                     {...(antesInicio ? {} : recibir(o))}
                     onClick={() => colocando && !antesInicio && soltar(colocando, o)}
                   >
@@ -411,12 +480,15 @@ export function PlanificadorView() {
                         detalle={
                           sinFinal(plan, c.id)
                             ? 'sin carga horaria · sin final'
-                            : `${horasDe(plan, c)} h${c.modalidad === 'anual' ? ' · anual' : ''}${c.promocion ? ' · promo' : ''}`
+                            : `${horasDe(plan, c)} h${c.modalidad === 'anual' ? ' · anual' : ''}${
+                                c.promocion ? ' · promoción, sin final' : promocionable(plan, c.id) ? ' · promocionable' : ''
+                              }`
                         }
                         problemas={porItem.get(`cursada:${c.id}`)}
                         activo={editando?.tipo === 'cursada' && editando.id === c.id}
                         onClick={() => setEditando({ tipo: 'cursada', id: c.id })}
                         onDragStart={arrastrar({ tipo: 'cursada', id: c.id })}
+                        onDragEnd={finArrastre}
                         anio={anioDe(c.id)}
                       />
                     ))}
@@ -435,6 +507,7 @@ export function PlanificadorView() {
                         activo={editando?.tipo === 'final' && editando.id === f.id}
                         onClick={() => setEditando({ tipo: 'final', id: f.id })}
                         onDragStart={arrastrar({ tipo: 'final', id: f.id })}
+                        onDragEnd={finArrastre}
                         anio={anioDe(f.id)}
                         final
                       />
@@ -449,43 +522,96 @@ export function PlanificadorView() {
 
       <section className="paso bandeja">
         <h3>Sin planificar ({pend.cursar.length})</h3>
-        <p className="muted chico">Arrastrá a un cuatrimestre, o tocá una y después el cuatrimestre.</p>
-        <div className="chips-bandeja">
-          {pend.cursar
-            .slice()
-            .sort((a, b) => anioDe(a) - anioDe(b))
-            .map((id) => (
-              <button
-                key={id}
-                type="button"
-                draggable
-                onDragStart={arrastrar({ tipo: 'cursada', id })}
-                className={`chip-plan a${anioDe(id)} ${colocando?.id === id && colocando.tipo === 'cursada' ? 'elegido' : ''}`}
-                onClick={() => setColocando(colocando?.id === id ? null : { tipo: 'cursada', id })}
-              >
-                {nombreItem(id, asignacion).corto}
-              </button>
-            ))}
-          {pend.cursar.length === 0 && <span className="muted chico">Todo lo que falta cursar está planificado.</span>}
-        </div>
+        <p className="muted chico">
+          Arrastrá a un cuatrimestre, o tocá una y después el cuatrimestre. Se marcan en verde los cuatrimestres donde ya cumple las correlativas con lo
+          que planificaste antes; las bloqueadas se habilitan cuando planificás sus correlativas.
+        </p>
+        <Bandeja
+          ids={pend.cursar}
+          tipo="cursada"
+          desde={desdeCuando}
+          asignacion={asignacion}
+          elegido={colocando}
+          onElegir={(r) => setColocando(r)}
+          onDragStart={(r) => arrastrar(r)}
+          onDragEnd={finArrastre}
+          vacio="Todo lo que falta cursar está planificado."
+        />
         <h3>Finales sin planificar ({pend.rendir.length})</h3>
-        <div className="chips-bandeja">
-          {pend.rendir.map((id) => (
-            <button
-              key={id}
-              type="button"
-              draggable
-              onDragStart={arrastrar({ tipo: 'final', id })}
-              className={`chip-plan final a${anioDe(id)} ${colocando?.id === id && colocando.tipo === 'final' ? 'elegido' : ''}`}
-              onClick={() => setColocando(colocando?.id === id ? null : { tipo: 'final', id })}
-            >
-              {nombreItem(id, asignacion).corto}
-            </button>
-          ))}
-          {pend.rendir.length === 0 && <span className="muted chico">No hay finales pendientes sin turno.</span>}
-        </div>
+        <Bandeja
+          ids={pend.rendir}
+          tipo="final"
+          desde={desdeCuando}
+          asignacion={asignacion}
+          elegido={colocando}
+          onElegir={(r) => setColocando(r)}
+          onDragStart={(r) => arrastrar(r)}
+          onDragEnd={finArrastre}
+          vacio="No hay finales pendientes sin turno."
+        />
       </section>
     </div>
+  );
+}
+
+function Bandeja({
+  ids,
+  tipo,
+  desde,
+  asignacion,
+  elegido,
+  onElegir,
+  onDragStart,
+  onDragEnd,
+  vacio,
+}: {
+  ids: string[];
+  tipo: Tipo;
+  desde: Map<string, number | null>;
+  asignacion: Record<string, string | null>;
+  elegido: Ref | null;
+  onElegir: (r: Ref | null) => void;
+  onDragStart: (r: Ref) => (e: DragEvent) => void;
+  onDragEnd: () => void;
+  vacio: string;
+}) {
+  if (ids.length === 0) return <div className="chips-bandeja"><span className="muted chico">{vacio}</span></div>;
+  const orden = (id: string) => desde.get(`${tipo}:${id}`) ?? Infinity;
+  const habilitadas = ids.filter((id) => orden(id) !== Infinity).sort((a, b) => orden(a) - orden(b) || anioDe(a) - anioDe(b));
+  const bloqueadas = ids.filter((id) => orden(id) === Infinity).sort((a, b) => anioDe(a) - anioDe(b));
+  const chip = (id: string, bloqueada: boolean) => {
+    const o = desde.get(`${tipo}:${id}`);
+    const sel = elegido?.id === id && elegido.tipo === tipo;
+    return (
+      <button
+        key={id}
+        type="button"
+        draggable={!bloqueada}
+        onDragStart={bloqueada ? undefined : onDragStart({ tipo, id })}
+        onDragEnd={onDragEnd}
+        disabled={bloqueada}
+        className={`chip-plan a${anioDe(id)} ${tipo === 'final' ? 'final' : ''} ${sel ? 'elegido' : ''} ${bloqueada ? 'bloqueada' : ''}`}
+        onClick={() => onElegir(sel ? null : { tipo, id })}
+        title={bloqueada ? 'Todavía no se habilita: planificá antes sus correlativas.' : info(id).nombre}
+      >
+        <span className="chip-nombre">{nombreItem(id, asignacion).corto}</span>
+        <span className="chip-det">
+          {bloqueada ? '🔒 bloqueada' : `desde ${etiquetaCorta(o!)}`}
+          {tipo === 'cursada' && promocionable(plan, id) ? ' · promocionable' : ''}
+        </span>
+      </button>
+    );
+  };
+  return (
+    <>
+      <div className="chips-bandeja">{habilitadas.map((id) => chip(id, false))}</div>
+      {bloqueadas.length > 0 && (
+        <details className="bloqueadas">
+          <summary className="muted chico">Bloqueadas por correlativas sin planificar ({bloqueadas.length})</summary>
+          <div className="chips-bandeja">{bloqueadas.map((id) => chip(id, true))}</div>
+        </details>
+      )}
+    </>
   );
 }
 
@@ -497,6 +623,7 @@ function Chip({
   activo,
   onClick,
   onDragStart,
+  onDragEnd,
   anio,
   final,
 }: {
@@ -507,6 +634,7 @@ function Chip({
   activo: boolean;
   onClick: () => void;
   onDragStart: (e: DragEvent) => void;
+  onDragEnd: () => void;
   anio: number;
   final?: boolean;
 }) {
@@ -515,6 +643,7 @@ function Chip({
       type="button"
       draggable
       onDragStart={onDragStart}
+      onDragEnd={onDragEnd}
       onClick={(e) => {
         e.stopPropagation();
         onClick();
@@ -544,6 +673,7 @@ function EditorItem({
   onCursada,
   onMover,
   onAgregarFinal,
+  ubicacion,
 }: {
   refItem: Ref;
   item: Cursada | FinalPlan;
@@ -555,6 +685,7 @@ function EditorItem({
   onCursada: (c: Partial<Cursada>, desc: string) => void;
   onMover: (o: number) => void;
   onAgregarFinal: (o: number) => void;
+  ubicacion: (o: number) => Ubicacion;
 }) {
   const id = refItem.id;
   const desde = ordenDesde(esc);
@@ -588,11 +719,15 @@ function EditorItem({
         <label>
           {refItem.tipo === 'cursada' ? 'Cuatrimestre' : 'Turno'}
           <select value={actual} onChange={(e) => onMover(Number(e.target.value))}>
-            {opciones.map((o) => (
-              <option key={o} value={o}>
-                {etiquetaOrden(o)}
-              </option>
-            ))}
+            {opciones.map((o) => {
+              const u = o === actual ? null : ubicacion(o);
+              return (
+                <option key={o} value={o} disabled={!!u && !u.ok}>
+                  {etiquetaOrden(o)}
+                  {u && !u.ok ? ` — ${u.faltan.length ? `falta ${u.faltan.map((f) => info(f.id).nombreCorto).join(', ')}` : u.motivo}` : ''}
+                </option>
+              );
+            })}
           </select>
         </label>
         {cursada && mods.length > 1 && (
@@ -607,19 +742,26 @@ function EditorItem({
             </select>
           </label>
         )}
-        {cursada && !sinFinal(plan, id) && (
+        {cursada && !sinFinal(plan, id) && promocionable(plan, id) && (
           <label className="check">
             <input
               type="checkbox"
               checked={!!cursada.promocion}
               onChange={(e) => onCursada({ promocion: e.target.checked || undefined }, `cambiar la promoción de ${info(id).nombreCorto}`)}
             />
-            Aprobación directa (promoción): no necesita final
+            Promocionarla (aprobación directa, sin final)
           </label>
         )}
       </div>
+      {cursada && !sinFinal(plan, id) && (
+        <p className="muted chico">
+          {promocionable(plan, id)
+            ? `Se puede promocionar. ${plan.materias.find((m) => m.id === id)?.aprobacionDirecta}`
+            : 'Su programa no menciona aprobación directa: se planifica con final.'}
+        </p>
+      )}
       <div className="acciones">
-        {cursada && !cursada.promocion && !sinFinal(plan, id) && !tieneFinal && turnoSiguiente != null && (
+        {cursada && !cursada.promocion && !sinFinal(plan, id) && !tieneFinal && turnoSiguiente != null && ubicacion(turnoSiguiente).ok && (
           <button type="button" onClick={() => onAgregarFinal(turnoSiguiente)}>
             Planificar el final en {etiquetaCorta(turnoSiguiente)}
           </button>
@@ -649,6 +791,7 @@ function PanelSugerir({
   const [valor, setValor] = useState(5);
   const [modalidad, setModalidad] = useState<ModalidadCursada>('C');
   const [maxFinales, setMaxFinales] = useState<string>('4');
+  const [promocionar, setPromocionar] = useState(true);
   const generar = () =>
     sugerirPlan(plan, estado, {
       inicio,
@@ -656,6 +799,7 @@ function PanelSugerir({
       maxHoras: limite === 'horas' ? valor : null,
       modalidadFlexibles: modalidad,
       maxFinalesPorTurno: maxFinales.trim() === '' ? null : Math.max(1, Number(maxFinales) || 1),
+      promocionar,
     });
 
   return (
@@ -686,6 +830,10 @@ function PanelSugerir({
         <label>
           Máx. finales por turno
           <input type="number" min={1} max={10} placeholder="sin límite" value={maxFinales} onChange={(e) => setMaxFinales(e.target.value)} />
+        </label>
+        <label className="check">
+          <input type="checkbox" checked={promocionar} onChange={(e) => setPromocionar(e.target.checked)} />
+          Promocionar las que se pueden ({plan.materias.filter((m) => m.aprobacionDirecta).map((m) => m.nombreCorto).join(', ')}): sin final
         </label>
       </div>
       <div className="acciones">

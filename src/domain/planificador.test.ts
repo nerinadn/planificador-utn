@@ -10,6 +10,11 @@ import {
   ordenCuatri,
   ordenTurno,
   pendientes,
+  primerCuatriPosible,
+  primerTurnoPosible,
+  promocionable,
+  ubicacionCursada,
+  ubicacionFinal,
   problemasNuevos,
   proyectar,
   requisitosEgreso,
@@ -224,5 +229,61 @@ describe('validarPlanificador', () => {
     const ids = new Set(requisitosEgreso(plan));
     expect(validarPlanificador({ escenarios: [esc({ cursadas: [{ id: 'am1', anio: 2027, c: 1, modalidad: 'C' }] })], activo: 'a' }, ids)).toEqual([]);
     expect(validarPlanificador({ escenarios: [esc({ cursadas: [{ id: 'xx', anio: 2027, c: 3 as never, modalidad: 'C' }] })] }, ids)).toHaveLength(2);
+  });
+});
+
+describe('promoción', () => {
+  it('solo las materias cuyo programa prevé aprobación directa', () => {
+    expect(['am1', 'aga', 'am2', 'pye', 'iys', 'ing1', 'ing2', 'eco'].every((id) => promocionable(plan, id))).toBe(true);
+    expect(promocionable(plan, 'aed')).toBe(false);
+    const u = con(PRIMERO);
+    const e = esc({
+      cursadas: [
+        { id: 'am2', anio: 2027, c: 1, modalidad: 'C', promocion: true },
+        { id: 'pdp', anio: 2027, c: 1, modalidad: 'C', promocion: true },
+      ],
+    });
+    expect(validarEscenario(plan, u, e).map((p) => p.clave)).toEqual(['cursada:pdp:noPromocionable']);
+    // Promocionada no queda como final pendiente
+    expect(pendientes(plan, u, e).rendir).not.toContain('am2');
+  });
+
+  it('el plan sugerido puede promocionar las promocionables (sin final)', () => {
+    const op = { inicio: { anio: 2027, c: 1 as const }, maxMaterias: 5, maxHoras: null, modalidadFlexibles: 'C' as const, maxFinalesPorTurno: null, promocionar: true };
+    const e = esc(sugerirPlan(plan, estadoVacio(), op));
+    expect(validarEscenario(plan, estadoVacio(), e)).toEqual([]);
+    expect(e.cursadas.filter((c) => c.promocion).map((c) => c.id).sort()).toEqual(['aga', 'am1', 'am2', 'eco', 'ing1', 'ing2', 'iys', 'pye']);
+    expect(e.finales.some((f) => f.id === 'am1')).toBe(false);
+    expect(egreso(plan, estadoVacio(), e).completo).toBe(true);
+  });
+});
+
+describe('dónde se puede ubicar', () => {
+  it('una materia no puede ir junto con su correlativa: se desbloquea en el cuatrimestre siguiente', () => {
+    const u = con(['am1', 'aga']);
+    const e = esc({ cursadas: [{ id: 'fis1', anio: 2027, c: 1, modalidad: 'C' }] });
+    const mismo = ubicacionCursada(plan, u, e, 'fis2', ordenCuatri(2027, 1));
+    expect(mismo.ok).toBe(false);
+    expect(mismo.faltan).toEqual([{ id: 'fis1', requerido: 'cursada' }]);
+    expect(ubicacionCursada(plan, u, e, 'fis2', ordenCuatri(2027, 2)).ok).toBe(true);
+    expect(primerCuatriPosible(plan, u, e, 'fis2')).toBe(ordenCuatri(2027, 2));
+    // Sin Física I planificada, Física II no se habilita nunca.
+    expect(primerCuatriPosible(plan, u, esc({}), 'fis2')).toBeNull();
+  });
+
+  it('anuales solo en 1C; al mover una cursada no cuenta su propia ubicación anterior', () => {
+    const u = con(PRIMERO);
+    expect(ubicacionCursada(plan, u, esc({}), 'asi', ordenCuatri(2027, 2)).motivo).toMatch(/anuales/);
+    const e = esc({ cursadas: [{ id: 'pdp', anio: 2027, c: 1, modalidad: 'C' }] });
+    expect(ubicacionCursada(plan, u, e, 'pdp', ordenCuatri(2027, 2)).ok).toBe(true);
+  });
+
+  it('finales: después de regularizar y con las correlativas aprobadas', () => {
+    const u = con(PRIMERO);
+    const e = esc({ cursadas: [{ id: 'am2', anio: 2027, c: 1, modalidad: 'C' }] });
+    expect(ubicacionFinal(plan, u, e, 'am2', ordenTurno(2027, 'feb')).ok).toBe(false);
+    expect(primerTurnoPosible(plan, u, e, 'am2')).toBe(ordenTurno(2027, 'jul'));
+    const promo = esc({ cursadas: [{ id: 'am2', anio: 2027, c: 1, modalidad: 'C', promocion: true }] });
+    expect(ubicacionFinal(plan, u, promo, 'am2', ordenTurno(2027, 'jul')).motivo).toMatch(/promoción/);
   });
 });

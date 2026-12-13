@@ -63,6 +63,11 @@ export interface Materia {
   /** Texto literal del PDF de correlativas (Proyecto Final, PPS). */
   condicionesEspeciales: string[];
   programaUrl: string;
+  /**
+   * Si el programa prevé aprobación directa (promoción, sin final): la cita del programa.
+   * Ausente = el programa no la menciona.
+   */
+  aprobacionDirecta?: string;
   /** Campos supuestos que hay que confirmar. */
   aConfirmar?: string[];
 }
