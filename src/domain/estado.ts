@@ -1,5 +1,7 @@
 import type { CategoriaElectiva, Correlativas, Plan } from './types';
 import { validarHorarios, type EstadoHorarios } from './horarios';
+import { validarPlanificador } from './planificador-validacion';
+import type { EstadoPlanificador } from './planificador';
 
 /**
  * Estado de una materia (obligatoria o electiva concreta) para el usuario.
@@ -22,6 +24,8 @@ export interface EstadoUsuario {
   electivasAsignadas: Record<string, string>;
   /** Combinador de horarios: materias elegidas, comisiones, bloqueos, opciones y favoritas. */
   horarios?: EstadoHorarios;
+  /** Planificador a futuro: escenarios (Plan A, Plan B…) y el activo. */
+  planificador?: EstadoPlanificador;
 }
 
 export const estadoVacio = (): EstadoUsuario => ({ version: 1, materias: {}, electivasAsignadas: {} });
@@ -82,6 +86,10 @@ export function validarEstado(plan: Plan, u: unknown): string[] {
     usadas.add(el);
   }
   if (x.horarios !== undefined) errores.push(...validarHorarios(x.horarios, ids));
+  if (x.planificador !== undefined) {
+    const cursables = new Set([...plan.materias.map((m) => m.id), ...plan.espaciosElectivos.map((s) => s.id)]);
+    errores.push(...validarPlanificador(x.planificador, cursables));
+  }
   return errores;
 }
 

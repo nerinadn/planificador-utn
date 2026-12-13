@@ -18,6 +18,14 @@ Organizador de horarios y planificador de cursada para **Ingeniería en Sistemas
   **Horarios 2023 (referencia):** cada materia muestra en qué sede (Medrano, Campus o virtual), turno y días se dictó en 2023, que son los últimos horarios que publicó FRBA para Sistemas. Está en la pestaña Horarios y en el detalle de cada materia. Los días salen de la grilla de módulos del PDF; el PDF no dice a qué hora corresponde cada módulo, así que no se muestran horas. Las materias del plan 2008 con otro nombre (Gestión de Datos, Redes de Información, etc.) no se asignan a materias del plan 2023.
 
   No hay importador de PDF: el PDF de horarios de FRBA marca los módulos con letras en columnas por día que no se pueden leer de forma confiable (al extraer el texto se corren de columna) y no dice a qué hora corresponde cada módulo.
+- **Planificar**: línea de tiempo hasta recibirte, año por año: turno de febrero, 1° cuatrimestre, turno de julio, 2° cuatrimestre, turno de diciembre.
+  - Arrastrá materias (o tocá una y después el cuatrimestre, en el celular) desde "Sin planificar". Soltar una cursada en un turno planifica su final.
+  - Al tocar un item elegís el cuatrimestre o turno, la modalidad (cuatrimestral o anual, para las básicas que admiten ambas) y si la promocionás.
+  - Valida contra el estado proyectado: lo cursado antes cuenta como regularizado, los finales anteriores como aprobados y lo que cursás hoy como regularizado. Un final solo cuenta si para ese turno la materia ya está regularizada.
+  - Si un cambio rompe algo, avisa qué. Los items con problemas quedan en rojo.
+  - Escenarios (Plan A, Plan B…): nuevo, duplicar, renombrar, borrar y comparar (egreso, cuatrimestres, carga máxima y promedio, problemas).
+  - **Sugerir plan**: con un límite de materias u horas por cuatrimestre arma el camino más corto. Prioriza la cadena de correlativas más larga, respeta las anuales (empiezan en 1C y ocupan el año) y rinde cada final en el primer turno posible (con un máximo por turno opcional). Lo podés crear como escenario nuevo o reemplazar el actual.
+  - Los espacios electivos se planifican como espacio. Para validar se usa la electiva asignada o, si no hay, una de su categoría (tienen las mismas correlativas).
 - **Datos**: la tabla del JSON del plan, para revisarla contra las fuentes.
 - Menú ☰: tema claro/oscuro, exportar e importar tu estado en JSON, borrar todo. El estado se guarda solo en `localStorage`.
 - Links directos: `#mapa/bd` abre el mapa con Bases de Datos seleccionada.

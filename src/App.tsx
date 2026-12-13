@@ -8,6 +8,7 @@ import { QueSigue } from './ui/QueSigue';
 import { Detalle } from './ui/Detalle';
 import { RevisionPlan } from './ui/RevisionPlan';
 import { HorariosView } from './ui/HorariosView';
+import { PlanificadorView } from './ui/PlanificadorView';
 import { aplicarTema, cargarTema, descargarJSON, interpretarImportacion, type Tema } from './lib/storage';
 
 const PESTANAS = [
@@ -15,6 +16,7 @@ const PESTANAS = [
   { id: 'mapa', nombre: 'Mapa' },
   { id: 'sigue', nombre: 'Qué sigue' },
   { id: 'horarios', nombre: 'Horarios' },
+  { id: 'planificar', nombre: 'Planificar' },
   { id: 'datos', nombre: 'Datos' },
 ] as const;
 type Pestana = (typeof PESTANAS)[number]['id'];
@@ -121,6 +123,7 @@ function Layout() {
           {pestana === 'mapa' && <MapaView />}
           {pestana === 'sigue' && <QueSigue />}
           {pestana === 'horarios' && <HorariosView />}
+          {pestana === 'planificar' && <PlanificadorView />}
           {pestana === 'datos' && <RevisionPlan />}
         </main>
         <Detalle />

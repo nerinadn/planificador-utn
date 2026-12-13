@@ -15,6 +15,7 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 - URL: `#pestana/idSeleccionado`.
 - `src/data/horarios-2023.json`: referencia de sedes/turnos/días 2023, generado por `scripts/horarios_2023.py` (no editar a mano). Solo se asignan materias con el mismo nombre (o abreviatura evidente); no inventar equivalencias plan 2008 → 2023.
 - Combinador (`domain/horarios.ts`): horas en minutos desde 00:00, días `lu…sa`. Lo que carga el usuario (materias, comisiones, bloqueos, opciones, favoritas) va en `EstadoUsuario.horarios` y se valida con `validarHorarios`; así entra en el export/import. Sedes: `Medrano | Campus | Virtual`.
+- Planificador (`domain/planificador.ts`): línea de tiempo con `orden = año × 5 + k` (k: 0 feb, 1 1C, 2 jul, 3 2C, 4 dic). Escenarios en `EstadoUsuario.planificador`, validados con `planificador-validacion.ts` (separado para evitar el ciclo con `estado.ts`). `proyectar` aplica cursadas y finales en orden cronológico; un final sin regularidad previa no aprueba nada. Las anuales empiezan en 1C. La PPS no suma carga ni final.
 - `docs/materias/`: PDFs fuente locales. **No se versionan** (están en `.gitignore`).
 
 ## Convenciones de datos

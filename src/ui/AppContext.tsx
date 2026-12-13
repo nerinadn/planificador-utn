@@ -4,6 +4,7 @@ import { asignacionElectivas, type EstadoMateria, type EstadoUsuario } from '../
 import { disponiblesParaCursar, finalesDisponibles, nivelId } from '../domain/correlatividades';
 import { calcularProgreso, type Progreso } from '../domain/progreso';
 import { normalizarHorarios, type EstadoHorarios } from '../domain/horarios';
+import { planificadorVacio, type EstadoPlanificador } from '../domain/planificador';
 import type { Nivel } from '../domain/estado';
 import { cargarEstado, guardarEstado } from '../lib/storage';
 import { info } from './catalogo';
@@ -25,6 +26,8 @@ interface Ctx extends Derivados {
   asignarElectiva: (espacioId: string, electivaId: string | null) => void;
   horarios: EstadoHorarios;
   setHorarios: (f: (h: EstadoHorarios) => EstadoHorarios) => void;
+  planificador: EstadoPlanificador;
+  setPlanificador: (f: (p: EstadoPlanificador) => EstadoPlanificador) => void;
   seleccion: string | null;
   seleccionar: (id: string | null) => void;
 }
@@ -61,6 +64,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [estado]);
 
   const horarios = useMemo(() => normalizarHorarios(estado.horarios), [estado.horarios]);
+  const planificador = useMemo(() => estado.planificador ?? planificadorVacio(), [estado.planificador]);
 
   const value: Ctx = {
     ...derivados,
@@ -81,6 +85,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       }),
     horarios,
     setHorarios: (f) => setEstado((u) => ({ ...u, horarios: f(normalizarHorarios(u.horarios)) })),
+    planificador,
+    setPlanificador: (f) => setEstado((u) => ({ ...u, planificador: f(u.planificador ?? planificadorVacio()) })),
     seleccion,
     seleccionar,
   };
