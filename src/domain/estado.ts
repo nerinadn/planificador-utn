@@ -19,11 +19,6 @@ export interface EstadoUsuario {
   materias: Record<string, EstadoMateria>;
   /** espacioElectivo.id → electiva.id */
   electivasAsignadas: Record<string, string>;
-  /**
-   * Cuatrimestre fijado a mano para materias/espacios cuatrimestrales (si falta, se ubica automáticamente).
-   * Las materias que pueden ser cuatrimestrales o anuales no se ubican acá: se decide al planificar.
-   */
-  cuatrimestres?: Record<string, '1C' | '2C'>;
 }
 
 export const estadoVacio = (): EstadoUsuario => ({ version: 1, materias: {}, electivasAsignadas: {} });
@@ -82,10 +77,6 @@ export function validarEstado(plan: Plan, u: unknown): string[] {
     if (s && e && s.categoria !== e.categoria) errores.push(`${el} no es de la categoría de ${esp}`);
     if (usadas.has(el)) errores.push(`${el} asignada a más de un espacio`);
     usadas.add(el);
-  }
-  for (const [id, c] of Object.entries(x.cuatrimestres ?? {})) {
-    if (!ids.has(id) && !espacios.has(id)) errores.push(`cuatrimestre para id desconocido: ${id}`);
-    if (c !== '1C' && c !== '2C') errores.push(`${id}: cuatrimestre inválido`);
   }
   return errores;
 }

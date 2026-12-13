@@ -3,6 +3,7 @@ import { plan } from './plan';
 import { asignacionElectivas, estadoVacio, validarEstado, type EstadoMateria, type EstadoUsuario } from './estado';
 import {
   bloqueosTransitivos,
+  correlativasTransitivas,
   desbloquea,
   desbloqueaTransitivo,
   disponiblesParaCursar,
@@ -146,6 +147,11 @@ describe('bloqueos y desbloqueos', () => {
       ['ds', 'dsi', 'electiva-3-1', 'electiva-4-1', 'electiva-4-2', 'ics'].sort(),
     );
     expect(desbloqueaTransitivo(plan, 'am1')).toContain('ia');
+  });
+
+  it('correlativasTransitivas: toda la cadena hacia atrás', () => {
+    expect(sorted(correlativasTransitivas(plan, 'an'))).toEqual(['aga', 'am1', 'am2']);
+    expect(sorted(correlativasTransitivas(plan, 'electiva-3-1'))).toEqual(['aed', 'asi', 'led', 'pdp', 'spn', 'ssl']);
   });
 
   it('nuevasHabilitadas: qué se habilita al aprobar una materia', () => {

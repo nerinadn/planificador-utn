@@ -21,7 +21,7 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 - `numero` = número de orden del PDF de correlativas / Ordenanza 1877. Las correlativas se guardan como ids, no números.
 - Horas = horas cátedra. `horasSemanales` es la carga semanal mientras se cursa (anual = 32 semanas, cuatrimestral = 16) y debe cumplir `horasSemanales × semanas = horasTotales` (lo chequea `validarPlan`).
 - `duracion`: `anual | 1C | 2C | C`, donde `C` = cuatrimestral que puede ir en cualquiera de los dos cuatrimestres. La primera entrada de `modalidades` es la modalidad por defecto; las básicas tienen dos (cuatrimestral y anual).
-- Materias con más de una modalidad (básicas: cuatrimestral o anual) son **flexibles**: no se ubican en 1C/2C ni se elige su modalidad en el plan; la modalidad se elige al planificar (etapa 5, por escenario).
+- Las vistas Plan y Mapa agrupan **por año**, sin dividir en cuatrimestres. La modalidad (cuatrimestral o anual, para las básicas que admiten ambas) y el cuatrimestre se eligen **al planificar** (etapa 5, por escenario); no se guardan en el estado del usuario.
 - Correlativas "cursadas" = regularizadas (o aprobadas); "aprobadas" = final aprobado.
 - **Para rendir** un final se exigen aprobadas *todas* las correlativas (ambas columnas), salvo bloques `rendir.literal: true` (PPS: se acredita con los requisitos de inscripción a PF).
 - Proyecto Final (`todasLasPrevias`): exige aprobadas todas las obligatorias y espacios electivos, excepto la PPS.

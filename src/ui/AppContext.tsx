@@ -3,7 +3,6 @@ import { plan } from '../domain/plan';
 import { asignacionElectivas, type EstadoMateria, type EstadoUsuario } from '../domain/estado';
 import { disponiblesParaCursar, finalesDisponibles, nivelId } from '../domain/correlatividades';
 import { calcularProgreso, type Progreso } from '../domain/progreso';
-import { ubicarPlan, type UbicacionAnio } from '../domain/ubicacion';
 import type { Nivel } from '../domain/estado';
 import { cargarEstado, guardarEstado } from '../lib/storage';
 import { info } from './catalogo';
@@ -15,7 +14,6 @@ interface Derivados {
   /** Ids con final disponible. */
   rendibles: Set<string>;
   progreso: Progreso;
-  ubicacion: UbicacionAnio[];
   nivel: (id: string) => Nivel;
 }
 
@@ -24,7 +22,6 @@ interface Ctx extends Derivados {
   reemplazarEstado: (u: EstadoUsuario) => void;
   setMateria: (id: string, e: EstadoMateria) => void;
   asignarElectiva: (espacioId: string, electivaId: string | null) => void;
-  setCuatrimestre: (id: string, c: '1C' | '2C' | null) => void;
   seleccion: string | null;
   seleccionar: (id: string | null) => void;
 }
@@ -56,7 +53,6 @@ export function AppProvider({ children }: { children: ReactNode }) {
       cursables: new Set([...d.materias, ...d.espacios, ...d.electivas]),
       rendibles: new Set(finalesDisponibles(plan, estado)),
       progreso: calcularProgreso(plan, estado),
-      ubicacion: ubicarPlan(plan, estado),
       nivel: (id: string) => nivelId(plan, estado, id, asignacion),
     };
   }, [estado]);
@@ -78,7 +74,6 @@ export function AppProvider({ children }: { children: ReactNode }) {
         const asig = Object.fromEntries(Object.entries(u.electivasAsignadas).filter(([, v]) => v !== el));
         return { ...u, electivasAsignadas: conClave(asig, esp, el) };
       }),
-    setCuatrimestre: (id, c) => setEstado((u) => ({ ...u, cuatrimestres: conClave(u.cuatrimestres, id, c) })),
     seleccion,
     seleccionar,
   };

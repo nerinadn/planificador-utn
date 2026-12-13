@@ -125,7 +125,7 @@ function EditorEstado({ id }: { id: string }) {
 
 export function Detalle() {
   const app = useApp();
-  const { seleccion: id, seleccionar, estado, asignacion, asignarElectiva, setCuatrimestre } = app;
+  const { seleccion: id, seleccionar, estado, asignacion, asignarElectiva } = app;
   if (!id) return null;
 
   const i = info(id);
@@ -141,7 +141,6 @@ export function Detalle() {
   const nuevas = app.nivel(id) < 3 && !esp ? nuevasHabilitadas(plan, estado, id) : [];
   const mods = m?.modalidades ?? el?.modalidades ?? [{ duracion: 'C' as const, horasSemanales: 6, horasTotales: 96 }];
   const flexible = mods.length > 1;
-  const esCuatrimestral = !!(m || esp) && !flexible && mods[0].duracion !== 'anual';
 
   return (
     <aside className="detalle" aria-label={`Detalle de ${i.nombre}`}>
@@ -204,17 +203,13 @@ export function Detalle() {
         <p className="muted">Elegí una electiva para cargar su estado.</p>
       )}
 
-      {flexible && <p className="muted">Se puede cursar cuatrimestral o anual: la modalidad se elige al planificar.</p>}
-      {esCuatrimestral && (
-        <label>
-          Ubicación en el plan
-          <select value={estado.cuatrimestres?.[id] ?? ''} onChange={(ev) => setCuatrimestre(id, (ev.target.value || null) as '1C' | '2C' | null)}>
-            <option value="">Automática</option>
-            <option value="1C">1° cuatrimestre</option>
-            <option value="2C">2° cuatrimestre</option>
-          </select>
-        </label>
-      )}
+      <p className="muted">
+        {flexible
+          ? 'Se puede cursar cuatrimestral o anual: la modalidad y el cuatrimestre se eligen al planificar.'
+          : mods[0].duracion === 'anual'
+            ? 'Anual: ocupa los dos cuatrimestres.'
+            : 'Cuatrimestral: el cuatrimestre se elige al planificar.'}
+      </p>
 
       {m?.aConfirmar?.map((t) => (
         <p key={t} className="warn">

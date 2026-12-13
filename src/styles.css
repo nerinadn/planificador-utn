@@ -223,13 +223,8 @@ main { flex: 1; min-width: 0; padding: 0.75rem 1rem 6rem; }
 
 /* ---------- Plan ---------- */
 .anio h2 { border-left: 4px solid var(--y); padding-left: 0.5rem; }
-.cuatris { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
-.anuales { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.5rem; }
-.col { display: flex; flex-direction: column; gap: 0.5rem; }
-.col h3 { margin: 0.4rem 0 0; font-size: 0.85rem; }
-@media (max-width: 560px) {
-  .cuatris { grid-template-columns: 1fr; }
-}
+.nota-plan { font-size: 0.8rem; margin: 0.75rem 0 0; }
+.grilla-anio { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.5rem; }
 
 .card {
   text-align: left;
@@ -244,10 +239,8 @@ main { flex: 1; min-width: 0; padding: 0.75rem 1rem 6rem; }
   box-shadow: var(--sombra);
   min-height: 3.5rem;
 }
-.card.flexible { border-left-style: dashed; }
-.flexibles { margin-top: 0.25rem; }
-.nota-flex { grid-column: 1 / -1; margin: 0; font-size: 0.8rem; }
-.card.anual { background: linear-gradient(90deg, color-mix(in srgb, var(--y) 10%, var(--card)), var(--card)); }
+.card.d-flexible { border-left-style: dashed; }
+.card.d-anual { background: linear-gradient(90deg, color-mix(in srgb, var(--y) 10%, var(--card)), var(--card)); }
 .card.sel { outline: 2px solid var(--accent); outline-offset: 1px; }
 .card.n3 { background: var(--apr-bg); }
 .card.n3 .card-nombre { text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--falta) 70%, transparent); }
@@ -342,9 +335,9 @@ main { flex: 1; min-width: 0; padding: 0.75rem 1rem 6rem; }
 @keyframes hormigas { to { stroke-dashoffset: -22; } }
 @media (prefers-reduced-motion: reduce) { .flecha.cursada { animation: none; } }
 
-.fila-mapa { display: flex; align-items: center; gap: 0.5rem; padding: 0.55rem 0; border-bottom: 1px dashed var(--line); }
-.fila-etq { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 0.7rem; color: var(--y); font-weight: 600; }
-.bloques { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 0.5rem; flex: 1; }
+.fila-mapa { display: flex; align-items: center; gap: 0.5rem; padding: 0.9rem 0; border-bottom: 1px dashed var(--line); }
+.fila-etq { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 0.75rem; color: var(--y); font-weight: 600; }
+.bloques { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 0.6rem 0.5rem; flex: 1; }
 
 .bloque {
   position: relative;

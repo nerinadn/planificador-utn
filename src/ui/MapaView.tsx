@@ -4,12 +4,12 @@ import { correlativasDe } from '../domain/estado';
 import { correlativasTransitivas, desbloquea } from '../domain/correlatividades';
 import type { CategoriaElectiva } from '../domain/types';
 import { useApp } from './AppContext';
-import { info } from './catalogo';
+import { ANIOS, info, porAnio, tipoDuracion } from './catalogo';
 
 /*
  * Mapa de correlativas. Estructura visual inspirada en correlativas-itba
- * (github.com/Secreto31126/correlativas-itba, MIT): una fila por cuatrimestre, bloques con el
- * color de su año, al enfocar una materia se rellena su cadena de correlativas, se resaltan
+ * (github.com/Secreto31126/correlativas-itba, MIT): filas apiladas (acá, una por año), bloques con
+ * el color de su fila, al enfocar una materia se rellena su cadena de correlativas, se resaltan
  * las que desbloquea y se atenúa el resto. Implementación propia (React + SVG).
  */
 
@@ -19,10 +19,8 @@ interface Flecha {
   sentido: 'entra' | 'sale';
 }
 
-function Bloque({ id, anual, flexible, activo, anc, dep, onHover }: {
+function Bloque({ id, activo, anc, dep, onHover }: {
   id: string;
-  anual?: boolean;
-  flexible?: boolean;
   activo: string | null;
   anc: Set<string>;
   dep: Set<string>;
@@ -32,6 +30,9 @@ function Bloque({ id, anual, flexible, activo, anc, dep, onHover }: {
   const i = info(id);
   const n = nivel(id);
   const el = i.tipo === 'espacio' ? asignacion[id] : null;
+  const dur = tipoDuracion(id);
+  const anual = dur === 'anual';
+  const flexible = dur === 'flexible';
   const clases = [
     'bloque',
     `n${n}`,
@@ -87,7 +88,7 @@ function curva(a: DOMRect, b: DOMRect, base: DOMRect): string {
 }
 
 export function MapaView() {
-  const { ubicacion, seleccion, estado } = useApp();
+  const { seleccion, estado } = useApp();
   const [hover, setHover] = useState<string | null>(null);
   const [abiertas, setAbiertas] = useState<Record<string, boolean>>({});
   const [flechas, setFlechas] = useState<Flecha[]>([]);
@@ -124,16 +125,21 @@ export function MapaView() {
       setFlechas(out);
     };
     medir();
+    // Re-medir cuando cambia el tamaño del contenedor o se reacomoda cualquier fila (wrap),
+    // y una vez más en el próximo frame, cuando el layout ya se asentó.
     const ro = new ResizeObserver(medir);
     ro.observe(el);
-    return () => ro.disconnect();
+    el.querySelectorAll('.bloques').forEach((b) => ro.observe(b));
+    const raf = requestAnimationFrame(() => requestAnimationFrame(medir));
+    window.addEventListener('resize', medir);
+    return () => {
+      ro.disconnect();
+      cancelAnimationFrame(raf);
+      window.removeEventListener('resize', medir);
+    };
   }, [activo, estado, abiertas]);
 
-  const filas = ubicacion.flatMap((a) => [
-    // Anuales y "cuatrimestral o anual" van en la primera fila del año, marcadas aparte.
-    { clave: `${a.anioFRBA}-1`, anio: a.anioFRBA, etiqueta: `${a.anioFRBA}° · 1C`, ids: a.c1, anuales: a.anuales, flexibles: a.flexibles },
-    { clave: `${a.anioFRBA}-2`, anio: a.anioFRBA, etiqueta: `${a.anioFRBA}° · 2C`, ids: a.c2, anuales: [] as string[], flexibles: [] as string[] },
-  ]);
+  const filas = ANIOS.map((a) => ({ clave: `${a}`, anio: a, etiqueta: `${a}° año`, ids: porAnio(a) }));
   const props = { activo, anc, dep, onHover: setHover };
 
   return (
@@ -161,12 +167,6 @@ export function MapaView() {
           <div key={f.clave} className={`fila-mapa a${f.anio}`}>
             <span className="fila-etq">{f.etiqueta}</span>
             <div className="bloques">
-              {f.anuales.map((id) => (
-                <Bloque key={id} id={id} anual {...props} />
-              ))}
-              {f.flexibles.map((id) => (
-                <Bloque key={id} id={id} flexible {...props} />
-              ))}
               {f.ids.map((id) => (
                 <Bloque key={id} id={id} {...props} />
               ))}
