@@ -51,6 +51,16 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => guardarEstado(estado), [estado]);
 
+  // Selección desde un # que cambia con la app abierta.
+  useEffect(() => {
+    const alCambiar = () => {
+      const sel = location.hash.slice(1).split('/')[1];
+      seleccionar(sel && info(sel).nombre !== sel ? sel : null);
+    };
+    window.addEventListener('hashchange', alCambiar);
+    return () => window.removeEventListener('hashchange', alCambiar);
+  }, []);
+
   const derivados = useMemo<Derivados>(() => {
     const asignacion = asignacionElectivas(plan, estado);
     const d = disponiblesParaCursar(plan, estado);

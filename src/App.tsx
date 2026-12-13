@@ -90,6 +90,17 @@ function Layout() {
     history.replaceState(null, '', `#${pestana}${seleccion ? `/${seleccion}` : ''}`);
   }, [pestana, seleccion]);
 
+  // Si el # cambia con la app abierta (link directo, atrás/adelante), seguirlo.
+  useEffect(() => {
+    const alCambiar = () => {
+      const h = location.hash.slice(1).split('/')[0];
+      const p = PESTANAS.find((x) => x.id === h);
+      if (p) setPestana(p.id as Pestana);
+    };
+    window.addEventListener('hashchange', alCambiar);
+    return () => window.removeEventListener('hashchange', alCambiar);
+  }, []);
+
   // En pantallas angostas la barra de pestañas se desplaza: mantener visible la activa.
   useEffect(() => {
     document.querySelector('.tabs .activa')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
