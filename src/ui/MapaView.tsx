@@ -19,9 +19,10 @@ interface Flecha {
   sentido: 'entra' | 'sale';
 }
 
-function Bloque({ id, anual, activo, anc, dep, onHover }: {
+function Bloque({ id, anual, flexible, activo, anc, dep, onHover }: {
   id: string;
   anual?: boolean;
+  flexible?: boolean;
   activo: string | null;
   anc: Set<string>;
   dep: Set<string>;
@@ -37,6 +38,7 @@ function Bloque({ id, anual, activo, anc, dep, onHover }: {
     n === 0 && cursables.has(id) ? 'disp' : '',
     rendibles.has(el ?? id) ? 'rend' : '',
     anual ? 'anual' : '',
+    flexible ? 'flexible' : '',
     activo === id ? 'foco' : '',
     anc.has(id) ? 'anc' : '',
     dep.has(id) ? 'dep' : '',
@@ -49,7 +51,7 @@ function Bloque({ id, anual, activo, anc, dep, onHover }: {
       type="button"
       data-id={id}
       className={clases}
-      title={i.nombre}
+      title={flexible ? `${i.nombre} (cuatrimestral o anual)` : anual ? `${i.nombre} (anual)` : i.nombre}
       onClick={() => seleccionar(seleccion === id ? null : id)}
       onPointerEnter={(e) => e.pointerType === 'mouse' && onHover(id)}
       onPointerLeave={(e) => e.pointerType === 'mouse' && onHover(null)}
@@ -128,8 +130,9 @@ export function MapaView() {
   }, [activo, estado, abiertas]);
 
   const filas = ubicacion.flatMap((a) => [
-    { clave: `${a.anioFRBA}-1`, anio: a.anioFRBA, etiqueta: `${a.anioFRBA}° · 1C`, ids: a.c1, anuales: a.anuales },
-    { clave: `${a.anioFRBA}-2`, anio: a.anioFRBA, etiqueta: `${a.anioFRBA}° · 2C`, ids: a.c2, anuales: [] as string[] },
+    // Anuales y "cuatrimestral o anual" van en la primera fila del año, marcadas aparte.
+    { clave: `${a.anioFRBA}-1`, anio: a.anioFRBA, etiqueta: `${a.anioFRBA}° · 1C`, ids: a.c1, anuales: a.anuales, flexibles: a.flexibles },
+    { clave: `${a.anioFRBA}-2`, anio: a.anioFRBA, etiqueta: `${a.anioFRBA}° · 2C`, ids: a.c2, anuales: [] as string[], flexibles: [] as string[] },
   ]);
   const props = { activo, anc, dep, onHover: setHover };
 
@@ -137,6 +140,7 @@ export function MapaView() {
     <div className="mapa-wrap">
       <p className="leyenda muted">
         Tocá una materia para ver su cadena de correlativas (relleno) y lo que desbloquea (borde).{' '}
+        <span className="ley-bloque anual" /> anual <span className="ley-bloque flexible" /> cuatr. o anual ·{' '}
         <span className="ley-linea cursada" /> cursada <span className="ley-linea aprobada" /> aprobada ·{' '}
         <span className="ley-bloque disp" /> podés cursar <span className="ley-bloque n3" /> aprobada
       </p>
@@ -159,6 +163,9 @@ export function MapaView() {
             <div className="bloques">
               {f.anuales.map((id) => (
                 <Bloque key={id} id={id} anual {...props} />
+              ))}
+              {f.flexibles.map((id) => (
+                <Bloque key={id} id={id} flexible {...props} />
               ))}
               {f.ids.map((id) => (
                 <Bloque key={id} id={id} {...props} />

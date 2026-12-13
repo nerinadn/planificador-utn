@@ -244,6 +244,9 @@ main { flex: 1; min-width: 0; padding: 0.75rem 1rem 6rem; }
   box-shadow: var(--sombra);
   min-height: 3.5rem;
 }
+.card.flexible { border-left-style: dashed; }
+.flexibles { margin-top: 0.25rem; }
+.nota-flex { grid-column: 1 / -1; margin: 0; font-size: 0.8rem; }
 .card.anual { background: linear-gradient(90deg, color-mix(in srgb, var(--y) 10%, var(--card)), var(--card)); }
 .card.sel { outline: 2px solid var(--accent); outline-offset: 1px; }
 .card.n3 { background: var(--apr-bg); }
@@ -325,6 +328,8 @@ main { flex: 1; min-width: 0; padding: 0.75rem 1rem 6rem; }
 .ley-bloque { display: inline-block; width: 14px; height: 10px; border: 2px solid var(--muted); border-radius: 3px; vertical-align: middle; margin: 0 0.2rem; }
 .ley-bloque.disp { border-color: var(--ok); box-shadow: 0 0 0 2px var(--ok-bg); }
 .ley-bloque.n3 { background: var(--apr-bg); }
+.ley-bloque.anual { border-style: double; border-width: 4px; }
+.ley-bloque.flexible { border-style: dashed; }
 
 .mapa { position: relative; overflow-x: auto; padding-bottom: 1rem; }
 .flechas { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 3; overflow: visible; }
@@ -360,6 +365,7 @@ main { flex: 1; min-width: 0; padding: 0.75rem 1rem 6rem; }
 }
 .bloque small { font-size: 0.68rem; color: var(--muted); }
 .bloque.anual { border-style: double; border-width: 5px; }
+.bloque.flexible { border-style: dashed; }
 .bloque.disp { box-shadow: 0 0 0 3px var(--ok-bg), 0 0 0 4px var(--ok); }
 .bloque.n1 { background: var(--cur-bg); }
 .bloque.n2 { background: var(--reg-bg); }

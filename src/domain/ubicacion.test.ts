@@ -8,7 +8,7 @@ const anio = (u = estadoVacio(), a: number) => ubicarPlan(plan, u).find((x) => x
 
 describe('ubicarPlan', () => {
   it('ubica cada materia y espacio exactamente una vez', () => {
-    const todos = ubicarPlan(plan, estadoVacio()).flatMap((a) => [...a.anuales, ...a.c1, ...a.c2]);
+    const todos = ubicarPlan(plan, estadoVacio()).flatMap((a) => [...a.anuales, ...a.flexibles, ...a.c1, ...a.c2]);
     expect(todos).toHaveLength(plan.materias.length + plan.espaciosElectivos.length);
     expect(new Set(todos).size).toBe(todos.length);
   });
@@ -27,11 +27,19 @@ describe('ubicarPlan', () => {
     expect(a4.c2).toEqual(expect.arrayContaining(['io', 'tpa', 'cdatos']));
   });
 
-  it('respeta el cuatrimestre y la modalidad que elige el usuario', () => {
-    const u = { ...estadoVacio(), cuatrimestres: { iys: '2C' as const }, modalidades: { am1: 'anual' as const } };
+  it('las que pueden ser cuatrimestrales o anuales no se ubican (se elige al planificar)', () => {
+    const flex = ubicarPlan(plan, estadoVacio()).flatMap((a) => a.flexibles).sort();
+    expect(flex).toEqual(['aga', 'am1', 'am2', 'fis1', 'fis2', 'pye']);
+    // aunque se pida un cuatrimestre, siguen flexibles
+    const u = { ...estadoVacio(), cuatrimestres: { am1: '2C' as const } };
+    expect(anio(u, 1).flexibles).toContain('am1');
+    expect(anio(u, 1).c2).not.toContain('am1');
+  });
+
+  it('respeta el cuatrimestre que elige el usuario', () => {
+    const u = { ...estadoVacio(), cuatrimestres: { iys: '2C' as const } };
     const a1 = anio(u, 1);
     expect(a1.c2).toContain('iys');
-    expect(a1.anuales).toContain('am1');
     expect(a1.automaticos).not.toContain('iys');
   });
 

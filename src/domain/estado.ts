@@ -19,10 +19,11 @@ export interface EstadoUsuario {
   materias: Record<string, EstadoMateria>;
   /** espacioElectivo.id → electiva.id */
   electivasAsignadas: Record<string, string>;
-  /** Cuatrimestre fijado a mano para materias/espacios cuatrimestrales (si falta, se ubica automáticamente). */
+  /**
+   * Cuatrimestre fijado a mano para materias/espacios cuatrimestrales (si falta, se ubica automáticamente).
+   * Las materias que pueden ser cuatrimestrales o anuales no se ubican acá: se decide al planificar.
+   */
   cuatrimestres?: Record<string, '1C' | '2C'>;
-  /** Modalidad elegida para materias con más de una (básicas: 'C' o 'anual'). */
-  modalidades?: Record<string, 'C' | 'anual'>;
 }
 
 export const estadoVacio = (): EstadoUsuario => ({ version: 1, materias: {}, electivasAsignadas: {} });
@@ -85,11 +86,6 @@ export function validarEstado(plan: Plan, u: unknown): string[] {
   for (const [id, c] of Object.entries(x.cuatrimestres ?? {})) {
     if (!ids.has(id) && !espacios.has(id)) errores.push(`cuatrimestre para id desconocido: ${id}`);
     if (c !== '1C' && c !== '2C') errores.push(`${id}: cuatrimestre inválido`);
-  }
-  for (const [id, mod] of Object.entries(x.modalidades ?? {})) {
-    const m = plan.materias.find((mm) => mm.id === id);
-    if (!m) errores.push(`modalidad para materia desconocida: ${id}`);
-    else if (!m.modalidades.some((mm) => mm.duracion === mod)) errores.push(`${id}: modalidad ${mod} no disponible`);
   }
   return errores;
 }

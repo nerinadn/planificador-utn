@@ -25,7 +25,6 @@ interface Ctx extends Derivados {
   setMateria: (id: string, e: EstadoMateria) => void;
   asignarElectiva: (espacioId: string, electivaId: string | null) => void;
   setCuatrimestre: (id: string, c: '1C' | '2C' | null) => void;
-  setModalidad: (id: string, m: 'C' | 'anual' | null) => void;
   seleccion: string | null;
   seleccionar: (id: string | null) => void;
 }
@@ -80,7 +79,6 @@ export function AppProvider({ children }: { children: ReactNode }) {
         return { ...u, electivasAsignadas: conClave(asig, esp, el) };
       }),
     setCuatrimestre: (id, c) => setEstado((u) => ({ ...u, cuatrimestres: conClave(u.cuatrimestres, id, c) })),
-    setModalidad: (id, m) => setEstado((u) => ({ ...u, modalidades: conClave(u.modalidades, id, m) })),
     seleccion,
     seleccionar,
   };

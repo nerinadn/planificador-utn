@@ -125,7 +125,7 @@ function EditorEstado({ id }: { id: string }) {
 
 export function Detalle() {
   const app = useApp();
-  const { seleccion: id, seleccionar, estado, asignacion, asignarElectiva, setCuatrimestre, setModalidad } = app;
+  const { seleccion: id, seleccionar, estado, asignacion, asignarElectiva, setCuatrimestre } = app;
   if (!id) return null;
 
   const i = info(id);
@@ -140,8 +140,8 @@ export function Detalle() {
   const deps = desbloquea(plan, id);
   const nuevas = app.nivel(id) < 3 && !esp ? nuevasHabilitadas(plan, estado, id) : [];
   const mods = m?.modalidades ?? el?.modalidades ?? [{ duracion: 'C' as const, horasSemanales: 6, horasTotales: 96 }];
-  const modElegida = (m && estado.modalidades?.[id]) ?? mods[0].duracion;
-  const esCuatrimestral = !!(m || esp) && modElegida !== 'anual';
+  const flexible = mods.length > 1;
+  const esCuatrimestral = !!(m || esp) && !flexible && mods[0].duracion !== 'anual';
 
   return (
     <aside className="detalle" aria-label={`Detalle de ${i.nombre}`}>
@@ -204,19 +204,7 @@ export function Detalle() {
         <p className="muted">Elegí una electiva para cargar su estado.</p>
       )}
 
-      {(m?.modalidades.length ?? 0) > 1 && (
-        <label>
-          Modalidad
-          <select value={estado.modalidades?.[id] ?? ''} onChange={(ev) => setModalidad(id, (ev.target.value || null) as 'C' | 'anual' | null)}>
-            <option value="">Por defecto ({DURACION[mods[0].duracion]})</option>
-            {mods.map((x) => (
-              <option key={x.duracion} value={x.duracion}>
-                {DURACION[x.duracion]} · {x.horasSemanales} h/sem
-              </option>
-            ))}
-          </select>
-        </label>
-      )}
+      {flexible && <p className="muted">Se puede cursar cuatrimestral o anual: la modalidad se elige al planificar.</p>}
       {esCuatrimestral && (
         <label>
           Ubicación en el plan

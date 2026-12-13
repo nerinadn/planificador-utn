@@ -5,7 +5,7 @@ Organizador de horarios y planificador de cursada para **Ingeniería en Sistemas
 > Estado: en desarrollo por etapas. Listas: datos del plan, lógica de correlatividades, UI del plan y mapa de correlativas.
 
 ## Cómo se usa
-- **Plan**: materias por año y cuatrimestre (las anuales ocupan los dos). Tocá una materia para cargar su estado (pendiente, cursando, regular con fecha de firma, aprobada o aprobación directa con nota y fecha), elegir la electiva de cada espacio, la modalidad de las básicas (cuatrimestral/anual) o en qué cuatrimestre ubicarla.
+- **Plan**: materias por año y cuatrimestre (las anuales ocupan los dos). Tocá una materia para cargar su estado (pendiente, cursando, regular con fecha de firma, aprobada o aprobación directa con nota y fecha), elegir la electiva de cada espacio o en qué cuatrimestre ubicarla. Las básicas que pueden ser cuatrimestrales o anuales aparecen aparte: su modalidad se elige al planificar.
 - **Mapa**: correlativas al estilo de [correlativas-itba](https://github.com/Secreto31126/correlativas-itba). Al pasar el mouse o tocar una materia se rellena toda su cadena de correlativas, se resaltan las que desbloquea y se dibujan flechas (punteada = cursada, sólida = aprobada).
 - **Qué sigue**: qué podés cursar el próximo cuatrimestre y qué finales podés rendir.
 - **Datos**: la tabla del JSON del plan, para revisarla contra las fuentes.
