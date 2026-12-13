@@ -10,7 +10,9 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 ## Estructura
 - `src/data/plan-2023.json`: datos del plan. **Única fuente de verdad** de materias, horas y correlativas.
 - `src/domain/`: lógica pura (tipos, plan, correlatividades, combinador de horarios, planificador). Sin React, sin DOM, sin `localStorage`. Cada módulo con su `*.test.ts` al lado.
-- `src/` (resto): UI en React. La UI llama a `domain/`, nunca al revés.
+- `src/ui/`: componentes React. `AppContext.tsx` tiene el estado del usuario, la selección y los derivados (memo). La UI llama a `domain/`, nunca al revés.
+- `src/lib/storage.ts`: `localStorage`, exportar/importar JSON (valida con `validarEstado`) y tema.
+- URL: `#pestana/idSeleccionado`.
 - `docs/materias/`: PDFs fuente locales. **No se versionan** (están en `.gitignore`).
 
 ## Convenciones de datos
@@ -31,6 +33,7 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 
 ## Estilo
 - Interfaz y textos en español rioplatense. Nombres de dominio en español (`materia`, `correlativas`, `cuatrimestre`).
-- Mobile-first, responsive y con modo oscuro (`prefers-color-scheme`, con variables CSS en `styles.css`).
+- Mobile-first, responsive y con modo oscuro: variables CSS en `styles.css`, `prefers-color-scheme` + override con `data-tema` en `<html>`. Panel de detalle lateral en escritorio y hoja inferior bajo 900px.
+- Colores por año: clases `.a1`…`.a5` definen `--y`.
 - Sin dependencias pesadas de UI: CSS propio.
 - Commits: uno por etapa, mensaje en español.

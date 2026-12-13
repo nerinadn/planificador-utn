@@ -8,8 +8,8 @@ export type EstadoMateria =
   | { estado: 'pendiente' }
   | { estado: 'cursando'; periodo?: string }
   | { estado: 'regular'; fechaFirma?: string }
-  | { estado: 'aprobada'; nota: number; fecha: string }
-  | { estado: 'aprobacionDirecta'; nota: number; fecha: string };
+  | { estado: 'aprobada'; nota: number | null; fecha: string }
+  | { estado: 'aprobacionDirecta'; nota: number | null; fecha: string };
 
 export type TipoEstado = EstadoMateria['estado'];
 
@@ -19,6 +19,10 @@ export interface EstadoUsuario {
   materias: Record<string, EstadoMateria>;
   /** espacioElectivo.id → electiva.id */
   electivasAsignadas: Record<string, string>;
+  /** Cuatrimestre fijado a mano para materias/espacios cuatrimestrales (si falta, se ubica automáticamente). */
+  cuatrimestres?: Record<string, '1C' | '2C'>;
+  /** Modalidad elegida para materias con más de una (básicas: 'C' o 'anual'). */
+  modalidades?: Record<string, 'C' | 'anual'>;
 }
 
 export const estadoVacio = (): EstadoUsuario => ({ version: 1, materias: {}, electivasAsignadas: {} });
@@ -60,7 +64,9 @@ export function validarEstado(plan: Plan, u: unknown): string[] {
     if (!ids.has(id)) errores.push(`materia desconocida: ${id}`);
     if (!(e?.estado in NIVEL)) errores.push(`${id}: estado inválido`);
     if (e?.estado === 'aprobada' || e?.estado === 'aprobacionDirecta') {
-      if (!(Number.isFinite(e.nota) && e.nota >= 1 && e.nota <= 10)) errores.push(`${id}: nota fuera de rango (1–10)`);
+      if (e.nota != null && !(Number.isFinite(e.nota) && e.nota >= 1 && e.nota <= 10)) {
+        errores.push(`${id}: nota fuera de rango (1–10)`);
+      }
       if (!e.fecha) errores.push(`${id}: falta la fecha`);
     }
   }
@@ -75,6 +81,15 @@ export function validarEstado(plan: Plan, u: unknown): string[] {
     if (s && e && s.categoria !== e.categoria) errores.push(`${el} no es de la categoría de ${esp}`);
     if (usadas.has(el)) errores.push(`${el} asignada a más de un espacio`);
     usadas.add(el);
+  }
+  for (const [id, c] of Object.entries(x.cuatrimestres ?? {})) {
+    if (!ids.has(id) && !espacios.has(id)) errores.push(`cuatrimestre para id desconocido: ${id}`);
+    if (c !== '1C' && c !== '2C') errores.push(`${id}: cuatrimestre inválido`);
+  }
+  for (const [id, mod] of Object.entries(x.modalidades ?? {})) {
+    const m = plan.materias.find((mm) => mm.id === id);
+    if (!m) errores.push(`modalidad para materia desconocida: ${id}`);
+    else if (!m.modalidades.some((mm) => mm.duracion === mod)) errores.push(`${id}: modalidad ${mod} no disponible`);
   }
   return errores;
 }

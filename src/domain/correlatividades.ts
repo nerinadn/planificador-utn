@@ -176,6 +176,25 @@ export function desbloquea(plan: Plan, id: string): Dependiente[] {
   return res;
 }
 
+/**
+ * Todas las correlativas para cursar `id`, directas e indirectas (independiente del estado).
+ * Sirve para resaltar la "ascendencia" en el mapa.
+ */
+export function correlativasTransitivas(plan: Plan, id: string): string[] {
+  const vistos = new Set<string>();
+  const pila = [id];
+  while (pila.length) {
+    const c = correlativasDe(plan, pila.pop()!).cursar;
+    for (const r of [...c.cursadas, ...c.aprobadas]) {
+      if (!vistos.has(r)) {
+        vistos.add(r);
+        pila.push(r);
+      }
+    }
+  }
+  return [...vistos];
+}
+
 /** Cierre transitivo de desbloquea (ids), útil para resaltar toda la "descendencia" en el mapa. */
 export function desbloqueaTransitivo(plan: Plan, id: string): string[] {
   const vistos = new Set<string>();

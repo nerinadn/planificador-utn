@@ -48,6 +48,8 @@ export interface Materia {
   /** Número de orden de la Ordenanza 1877 / PDF de correlativas. null para PPS. */
   numero: number | null;
   nombre: string;
+  /** Nombre abreviado para el mapa y vistas compactas. */
+  nombreCorto: string;
   /** Año en que la ubica la página de FRBA (se usa para las vistas). */
   anioFRBA: AnioFRBA;
   /** Nivel de la ordenanza (PDF de correlativas). */
@@ -79,6 +81,7 @@ export interface Electiva {
 export interface EspacioElectivo {
   id: string;
   nombre: string;
+  nombreCorto: string;
   anioFRBA: AnioFRBA;
   categoria: CategoriaElectiva;
   /** Horas cátedra semanales equivalentes anuales (como las publica FRBA). */

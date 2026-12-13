@@ -1,194 +1,130 @@
+import { useEffect, useRef, useState } from 'react';
 import { plan } from './domain/plan';
-import { desbloquea } from './domain/correlatividades';
-import type { Correlativas, Materia, Modalidad, Requisitos } from './domain/types';
+import { estadoVacio } from './domain/estado';
+import { AppProvider, useApp } from './ui/AppContext';
+import { PlanView } from './ui/PlanView';
+import { MapaView } from './ui/MapaView';
+import { QueSigue } from './ui/QueSigue';
+import { Detalle } from './ui/Detalle';
+import { RevisionPlan } from './ui/RevisionPlan';
+import { aplicarTema, cargarTema, descargarJSON, interpretarImportacion, type Tema } from './lib/storage';
 
-// Etapa 1: vista de revisión del JSON del plan contra las fuentes.
+const PESTANAS = [
+  { id: 'plan', nombre: 'Plan' },
+  { id: 'mapa', nombre: 'Mapa' },
+  { id: 'sigue', nombre: 'Qué sigue' },
+  { id: 'datos', nombre: 'Datos' },
+] as const;
+type Pestana = (typeof PESTANAS)[number]['id'];
 
-const porId = new Map(plan.materias.map((m) => [m.id, m]));
-const nombreCorto = (id: string) =>
-  porId.get(id)?.numero?.toString() ?? plan.espaciosElectivos.find((s) => s.id === id)?.nombre ?? id;
+function Menu() {
+  const { estado, reemplazarEstado } = useApp();
+  const [tema, setTema] = useState<Tema>(cargarTema);
+  const archivo = useRef<HTMLInputElement>(null);
 
-function Desbloquea({ id }: { id: string }) {
-  const d = desbloquea(plan, id);
-  if (d.length === 0) return <span className="muted">—</span>;
+  useEffect(() => aplicarTema(tema), [tema]);
+
+  const importar = async (f: File) => {
+    const r = interpretarImportacion(plan, await f.text());
+    if (!r.ok) {
+      alert(`No se pudo importar:\n- ${r.errores.join('\n- ')}`);
+      return;
+    }
+    if (confirm('Esto reemplaza todo tu estado actual por el del archivo. ¿Seguir?')) reemplazarEstado(r.estado);
+  };
+
   return (
-    <>
-      {d.map((x) => (
-        <span
-          key={x.id}
-          className="chip"
-          title={`${porId.get(x.id)?.nombre ?? x.id}: la necesita ${x.requerido} para ${x.para}`}
+    <details className="menu">
+      <summary aria-label="Menú">☰</summary>
+      <div className="menu-panel">
+        <label>
+          Tema
+          <select value={tema} onChange={(e) => setTema(e.target.value as Tema)}>
+            <option value="auto">Automático</option>
+            <option value="claro">Claro</option>
+            <option value="oscuro">Oscuro</option>
+          </select>
+        </label>
+        <button type="button" onClick={() => descargarJSON(estado)}>
+          Exportar JSON
+        </button>
+        <button type="button" onClick={() => archivo.current?.click()}>
+          Importar JSON
+        </button>
+        <input
+          ref={archivo}
+          type="file"
+          accept="application/json,.json"
+          hidden
+          onChange={(e) => {
+            const f = e.target.files?.[0];
+            if (f) importar(f);
+            e.target.value = '';
+          }}
+        />
+        <button
+          type="button"
+          className="peligro"
+          onClick={() => confirm('¿Borrar todo tu estado? Exportalo antes si lo querés guardar.') && reemplazarEstado(estadoVacio())}
         >
-          {nombreCorto(x.id)}
-          {x.requerido === 'aprobada' ? ' (A)' : ''}
-          {x.para === 'rendir' ? ' rendir' : ''}
-        </span>
-      ))}
-    </>
+          Borrar todo
+        </button>
+      </div>
+    </details>
   );
 }
 
-const DURACION: Record<Modalidad['duracion'], string> = {
-  anual: 'Anual',
-  '1C': '1° cuat.',
-  '2C': '2° cuat.',
-  C: 'Cuatrimestral',
-};
+function Layout() {
+  const { progreso, seleccion } = useApp();
+  // URL: #pestana o #pestana/idSeleccionado (permite links directos a una materia)
+  const [pestana, setPestana] = useState<Pestana>(() => {
+    const h = location.hash.slice(1).split('/')[0];
+    return (PESTANAS.find((p) => p.id === h)?.id ?? 'plan') as Pestana;
+  });
 
-const ROMANO = ['', 'I', 'II', 'III', 'IV', 'V'];
+  useEffect(() => {
+    history.replaceState(null, '', `#${pestana}${seleccion ? `/${seleccion}` : ''}`);
+  }, [pestana, seleccion]);
 
-function modalidadesTexto(mods: Modalidad[]) {
-  return mods
-    .map((m) => `${DURACION[m.duracion]}${m.horasSemanales != null ? ` · ${m.horasSemanales} h` : ''}`)
-    .join(' / ');
-}
-
-function Reqs({ r }: { r: Requisitos }) {
-  if (r.todasLasPrevias) return <span className="tag">todas las previas aprobadas</span>;
-  const lista = (ids: string[]) =>
-    ids.length === 0 ? (
-      <span className="muted">—</span>
-    ) : (
-      ids.map((id) => (
-        <span key={id} className="chip" title={porId.get(id)?.nombre}>
-          {porId.get(id)?.numero} {porId.get(id)?.nombre}
-        </span>
-      ))
-    );
   return (
-    <div className="reqs">
-      <div>
-        <b>C:</b> {lista(r.cursadas)}
-      </div>
-      <div>
-        <b>A:</b> {lista(r.aprobadas)}
+    <div className={`app ${seleccion ? 'con-detalle' : ''}`}>
+      <header className="top">
+        <div className="titulo">
+          <h1>ISI 2023 · FRBA</h1>
+          <span className="muted">{progreso.porcentaje.toFixed(0)}% aprobado</span>
+        </div>
+        <nav className="tabs" aria-label="Secciones">
+          {PESTANAS.map((p) => (
+            <button
+              key={p.id}
+              type="button"
+              className={pestana === p.id ? 'activa' : ''}
+              aria-current={pestana === p.id ? 'page' : undefined}
+              onClick={() => setPestana(p.id)}
+            >
+              {p.nombre}
+            </button>
+          ))}
+        </nav>
+        <Menu />
+      </header>
+      <div className="cuerpo">
+        <main>
+          {pestana === 'plan' && <PlanView />}
+          {pestana === 'mapa' && <MapaView />}
+          {pestana === 'sigue' && <QueSigue />}
+          {pestana === 'datos' && <RevisionPlan />}
+        </main>
+        <Detalle />
       </div>
     </div>
   );
 }
 
-const mismaRendir = (c: Correlativas) => JSON.stringify(c.cursar) === JSON.stringify(c.rendir);
-
-function FilaMateria({ m }: { m: Materia }) {
-  return (
-    <tr>
-      <td className="num">{m.numero ?? '—'}</td>
-      <td>
-        <a href={m.programaUrl} target="_blank" rel="noreferrer">
-          {m.nombre}
-        </a>
-        {m.tipo === 'integradora' && <span className="tag">integradora</span>}
-        {m.aConfirmar?.map((t) => (
-          <div key={t} className="warn">
-            a confirmar: {t}
-          </div>
-        ))}
-        {m.condicionesEspeciales.map((t) => (
-          <div key={t} className="nota">
-            {t}
-          </div>
-        ))}
-      </td>
-      <td className="num">{m.anioFRBA}°</td>
-      <td className="num">{m.nivelOrdenanza ? ROMANO[m.nivelOrdenanza] : '—'}</td>
-      <td>
-        {modalidadesTexto(m.modalidades)}
-        {m.horasRelojTotales && <div className="muted">{m.horasRelojTotales} h reloj totales</div>}
-      </td>
-      <td>
-        <Reqs r={m.correlativas.cursar} />
-        {!mismaRendir(m.correlativas) && (
-          <div className="rendir">
-            <b>Para rendir:</b> <Reqs r={m.correlativas.rendir} />
-          </div>
-        )}
-      </td>
-      <td>
-        <Desbloquea id={m.id} />
-      </td>
-    </tr>
-  );
-}
-
 export default function App() {
-  const anios = [1, 2, 3, 4, 5] as const;
   return (
-    <main>
-      <header>
-        <h1>Plan ISI 2023 · UTN FRBA</h1>
-        <p className="muted">
-          Revisión de <code>src/data/plan-2023.json</code> · Ordenanza {plan.meta.ordenanza} · revisado{' '}
-          {plan.meta.revisado}. Correlativas: <b>C</b> = cursadas (regularizadas), <b>A</b> = aprobadas. Horas = horas
-          cátedra semanales mientras se cursa. Desbloquea: (A) = la pide aprobada. Para rendir se exigen
-          aprobadas todas las correlativas (salvo PPS).
-        </p>
-      </header>
-
-      {anios.map((a) => (
-        <section key={a}>
-          <h2>{a}° año</h2>
-          <div className="scroll">
-            <table>
-              <thead>
-                <tr>
-                  <th>N°</th>
-                  <th>Materia</th>
-                  <th>Año FRBA</th>
-                  <th>Nivel</th>
-                  <th>Duración</th>
-                  <th>Correlativas (cursar y rendir)</th>
-                  <th>Desbloquea</th>
-                </tr>
-              </thead>
-              <tbody>
-                {plan.materias
-                  .filter((m) => m.anioFRBA === a)
-                  .map((m) => (
-                    <FilaMateria key={m.id} m={m} />
-                  ))}
-                {plan.espaciosElectivos
-                  .filter((e) => e.anioFRBA === a)
-                  .map((e) => (
-                    <tr key={e.id} className="electiva">
-                      <td className="num">—</td>
-                      <td>{e.nombre}</td>
-                      <td className="num">{e.anioFRBA}°</td>
-                      <td className="num">—</td>
-                      <td>Cuatrimestral · 6 h</td>
-                      <td>
-                        <Reqs r={plan.categoriasElectivas[e.categoria].correlativas.cursar} />
-                      </td>
-                      <td>
-                        <span className="muted">—</span>
-                      </td>
-                    </tr>
-                  ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      ))}
-
-      {(['3-4', '5'] as const).map((cat) => (
-        <section key={cat}>
-          <h2>{plan.categoriasElectivas[cat].nombre}</h2>
-          <p className="muted">
-            Todas cuatrimestrales, 6 h semanales (96 h cátedra). Correlativas comunes:
-          </p>
-          <Reqs r={plan.categoriasElectivas[cat].correlativas.cursar} />
-          <ul className="electivas">
-            {plan.electivas
-              .filter((e) => e.categoria === cat)
-              .map((e) => (
-                <li key={e.id}>
-                  <a href={e.programaUrl} target="_blank" rel="noreferrer">
-                    {e.nombre}
-                  </a>
-                </li>
-              ))}
-          </ul>
-        </section>
-      ))}
-    </main>
+    <AppProvider>
+      <Layout />
+    </AppProvider>
   );
 }
