@@ -54,6 +54,15 @@ npm test         # tests (Vitest)
 npm run build    # build de producción en dist/
 ```
 
+## Deploy
+Se publica en GitHub Pages: **https://nerinadn.github.io/planificador-utn/**
+
+Cada push a `main` corre el workflow `.github/workflows/deploy.yml`: instala, corre los tests, hace el build y publica `dist/`. Si un test falla, no se publica. También se puede lanzar a mano desde la pestaña Actions ("Run workflow").
+
+Configuración inicial (una sola vez): en el repo, Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+
+El sitio usa `base: '/planificador-utn/'` (en `vite.config.ts`) y rutas con `#`, así que no necesita configuración extra de rutas. Tu estado queda en el `localStorage` del navegador de cada dispositivo: para pasarlo del compu al celular, exportá el JSON en uno e importalo en el otro.
+
 ## Datos del plan
 Todo el plan está en [`src/data/plan-2023.json`](src/data/plan-2023.json). Fuentes:
 - Plan por año: <https://frba.utn.edu.ar/sistemas/plan-de-estudios-2023/>
