@@ -1,0 +1,5912 @@
+{
+ "fuentes": [
+  "1C/Anual 2026: HORARIOS SISTEMAS 2026 FMT.pdf",
+  "1C/Anual 2026: UDB MATEMATICA 2026 FMT.pdf",
+  "1C/Anual 2026: UDB LyE 2026 FMT.pdf",
+  "1C 2026: INGLES 2026 FMT.pdf"
+ ],
+ "nota": "Horarios FRBA de referencia (sede, turno y días). dias: módulos marcados por día; el PDF no dice la hora de cada módulo. En los PDF sin números de módulo en la cabecera (Matemática, Legislación y Economía) el número se infiere por la posición del casillero (0 = el primero del día). plan2008: la sección del PDF es del plan 2008 (mismo nombre).",
+ "materias": {
+  "ac": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      4,
+      5,
+      6
+     ],
+     "vi": [
+      0
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1004",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      4,
+      5,
+      6
+     ],
+     "sa": [
+      0
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1005",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      4,
+      5,
+      6
+     ],
+     "ju": [
+      0
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1031",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1032",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1033",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      4,
+      5,
+      6
+     ],
+     "ju": [
+      0
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1034",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "ARQ DE COMPUTADORES"
+   }
+  ],
+  "adsi": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Administración de Sistemas de Informacion"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Administración de Sistemas de Informacion"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Administración de Sistemas de Informacion"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Administración de Sistemas de Informacion"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4054",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Administración de Sistemas de Informacion"
+   }
+  ],
+  "aed": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1003",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1031",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGOR Y ESTR DE DATOS"
+   }
+  ],
+  "aga": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1002",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1004",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1005",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1012",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1018",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1013",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1014",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1031",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1032",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1041",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1042",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1056",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1057",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1053",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1054",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1055",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1059",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1062",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1064",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1066",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ALGEBRA Y GEOM.ANALITICA"
+   }
+  ],
+  "am1": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1001",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1003",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1004",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1016",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1012",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1014",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1031",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1032",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1033",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1034",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1041",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1042",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1052",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1056",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1054",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1055",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1057",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1061",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1062",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1063",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z1064",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO I"
+   }
+  ],
+  "am2": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2002",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2003",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2004",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2005",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2012",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2013",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2014",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2015",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2031",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2032",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2033",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2034",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2041",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2044",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2043",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2054",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2056",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2055",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2057",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2058",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2061",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2062",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2068",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2064",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2069",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2065",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS MATEMATICO II"
+   }
+  ],
+  "an": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS NUMERICO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3012",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS NUMERICO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS NUMERICO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS NUMERICO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS NUMERICO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ANALISIS NUMERICO"
+   }
+  ],
+  "asi": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS DE INFORMACIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS DE INFORMACIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS DE INFORMACIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2004",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ANALISIS DE SISTEMAS DE INFORMACIÓN"
+   }
+  ],
+  "bd": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3012",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ],
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "BASES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3013",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ],
+     "mi": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "BASES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3014",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "SABADOS DE 7,45 A 14,15",
+    "nombrePdf": "BASES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "BASES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "BASES DE DATOS"
+   }
+  ],
+  "cdatos": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIENCIA DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIENCIA DE DATOS"
+   }
+  ],
+  "cdd": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "COMUNICACION DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mi": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "COMUNICACION DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "COMUNICACION DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "COMUNICACION DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3054",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "COMUNICACION DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3055",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "COMUNICACION DE DATOS"
+   }
+  ],
+  "ds": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DESARROLLO DE SOFTWARE"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "DESARROLLO DE SOFTWARE"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "DESARROLLO DE SOFTWARE"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "DESARROLLO DE SOFTWARE"
+   }
+  ],
+  "dsi": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS DE INFORMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS DE INFORMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS DE INFORMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS DE INFORMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS DE INFORMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "DISEÑO DE SISTEMAS DE INFORMACION"
+   }
+  ],
+  "eco": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3003",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3004",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3005",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3031",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3032",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3051",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z3056",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "ECONOMIA"
+   }
+  ],
+  "el-administracion-estrategica-del-capital-humano": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ADMINISTRACIÓN ESTRATÉGICA DEL CAPITAL HUMANO(K08 - 4TO NIVEL)"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "ADMINISTRACIÓN ESTRATÉGICA DEL CAPITAL HUMANO(K08 - 4TO NIVEL)"
+   }
+  ],
+  "el-arquitecturas-de-software-concurrente": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "ARQUITECTURA DE SOFTWARE CONCURRENTE"
+   }
+  ],
+  "el-bases-de-datos-nosql": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "BASES DE DATOS NO SQL"
+   }
+  ],
+  "el-bioinformatica": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "BIOINFORMATICA"
+   }
+  ],
+  "el-ciberseguridad": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CIBERSEGURIDAD"
+   }
+  ],
+  "el-ciberseguridad-industrial": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "CIBERSEGURIDAD INDUSTRIAL"
+   }
+  ],
+  "el-ciudades-digitales-y-gobierno-electronico": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "CIUDADES DIGITALES Y GOBIERNO ELECTRÓNICO"
+   }
+  ],
+  "el-criptografia": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "CRIPTOGRAFIA (K08 - 4TO NIVEL)"
+   }
+  ],
+  "el-desarrollo-de-aplicaciones-para-dispositivos-moviles": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "DESARROLLO DE APLICACIONES PARA DISPOSITIVOS MÓVILES"
+   }
+  ],
+  "el-desarrollo-de-modelos-analiticos": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "DESARROLLO DE MODELOS ANALÍTICOS (MACHINE LEARNING)"
+   }
+  ],
+  "el-direccion-estrategica": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "DIRECCIÓN ESTRATÉGICA"
+   }
+  ],
+  "el-economia-del-conocimiento": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5062",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "ECONOMÍA DEL CONOCIMIENTO"
+   }
+  ],
+  "el-experiencia-de-usuario-y-accesibilidad": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3062",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "EXPERIENCIA DE USUARIO Y ACCESIBILIDAD"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "EXPERIENCIA DE USUARIO Y ACCESIBILIDAD"
+   }
+  ],
+  "el-gestion-comercial-de-soluciones-de-tecnologias-de-la-informacion": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "GESTIÓN COMERCIAL"
+   }
+  ],
+  "el-gestion-de-empresas-digitales": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "GESTIÓN DE EMPRESAS DIGITALES"
+   }
+  ],
+  "el-gestion-de-la-transformacion-organizacional": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "GESTIÓN DE LA TRANSFORMACIÒN ORGANIZACIONAL"
+   }
+  ],
+  "el-gestion-del-talento-humano": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GESTION DEL TALENTO HUMANO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "GESTION DEL TALENTO HUMANO"
+   }
+  ],
+  "el-ingenieria-de-requisitos": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INGENIERÍA DE REQUISITOS"
+   }
+  ],
+  "el-inteligencia-artificial-avanzada": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL AVANZADA"
+   }
+  ],
+  "el-inteligencia-de-negocios": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "INTELIGENCIA DE NEGOCIOS"
+   }
+  ],
+  "el-metodologia-de-la-conduccion-de-equipos-de-trabajo": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "METODOLOGÍA DE LA CONDUCCIÓN DE EQUIPOS DE TRABAJO"
+   }
+  ],
+  "el-neurociencia-aplicada": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "NEUROCIENCIA APLICADA"
+   }
+  ],
+  "el-pericias-informaticas": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "PERICIAS INFORMATICAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5062",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "PERICIAS INFORMATICAS"
+   }
+  ],
+  "el-plataformas-de-virtualizacion": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "PLATAFORMAS DE VIRTUALIZACIÓN"
+   }
+  ],
+  "el-procesamiento-de-imagenes-y-senales": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "PROCESAMIENTO DE IMÁGENES Y SEÑALES"
+   }
+  ],
+  "el-seguridad-en-aplicaciones-web": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "SEGURIDAD EN APLICACIONES WEB"
+   }
+  ],
+  "el-sistemas-de-costos-y-presupuestos": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "SISTEMAS DE COSTOS Y PRESUPUESTOS"
+   }
+  ],
+  "el-tecnicas-avanzadas-de-programacion": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TÉCNICAS AVANZADAS DE PROGRAMACIÒN"
+   }
+  ],
+  "el-tecnicas-de-graficos-por-computadora": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TECNICAS GRAFICAS POR COMPUTADORA"
+   }
+  ],
+  "el-tecnologias-aplicadas-a-soluciones-de-datos": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "TECNOLOGÍAS APLIC.A SOLUCIONES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5062",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "TECNOLOGÍAS APLIC.A SOLUCIONES DE DATOS"
+   }
+  ],
+  "el-tecnologias-avanzadas-en-la-construccion-de-software": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "TECNOLOGÍAS AVANZADAS EN LA CONSTRUCCIÓN DE SOFTWARE (K08 - 4TO NIVEL)"
+   }
+  ],
+  "el-tecnologias-avanzadas-en-redes": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "TECNOLOGIAS AVANZADAS EN REDES"
+   }
+  ],
+  "el-tendencias-y-escenarios-tecnologicos": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TENDENCIAS Y ESCENARIOS TECNOLOGICOS"
+   }
+  ],
+  "el-transformacion-digital": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3061",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "TRANSFORMACIÓN DIGITAL"
+   }
+  ],
+  "ia": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "INTELIGENCIA ARTIFICIAL"
+   }
+  ],
+  "ics": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Ingeniería y Calidad de Software"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Ingeniería y Calidad de Software"
+   }
+  ],
+  "ing1": [
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2021",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2022",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "V2022",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2023",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2024",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2025",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2026",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "V2001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "V2032",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2031",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2032",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2033",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2034",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2035",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2036",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2037",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2038",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2040",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2041",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2042",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z2043",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS I"
+   }
+  ],
+  "ing2": [
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3026",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3031",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3032",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3033",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3034",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3035",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3036",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3037",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3038",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3040",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3041",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3042",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   },
+   {
+    "periodo": "1C 2026",
+    "comision": "Z3043",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "INGLÉS II"
+   }
+  ],
+  "io": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS TARDE 0-1 (*)",
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS TARDE 0-1 (*)",
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nota": "SABADOS TARDE 0-1 (*)",
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nota": "SABADOS TARDE 0-1 (*)",
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nota": "SABADOS TARDE 0-1 (*)",
+    "nombrePdf": "INVESTIGACION OPERATIVA"
+   }
+  ],
+  "led": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1003",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1004",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1005",
+    "turno": "mañana",
+    "sede": "Medrano/Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1006",
+    "turno": "mañana",
+    "sede": "Medrano/Campus",
+    "dias": {
+     "ma": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1007",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1031",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1032",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1033",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Medrano/Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1052",
+    "turno": "noche",
+    "sede": "Medrano/Campus",
+    "dias": {
+     "vi": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1053",
+    "turno": "noche",
+    "sede": "Medrano/Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1055",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1056",
+    "turno": "noche",
+    "sede": "Medrano/Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1057",
+    "turno": "noche",
+    "sede": "Medrano/Campus",
+    "dias": {
+     "ma": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LOGICA Y ESTRUCTURAS DISCRETAS"
+   }
+  ],
+  "leg": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4055",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z4034",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "LEGISLACION"
+   }
+  ],
+  "pdp": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2004",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2005",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2006",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2031",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2032",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2033",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2055",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "PARADIGMAS DE PROGRAMACION"
+   }
+  ],
+  "pye": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2012",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2013",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2014",
+    "turno": "mañana",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2015",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2016",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2041",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2042",
+    "turno": "tarde",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2046",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2043",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2044",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2045",
+    "turno": "tarde",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2064",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2068",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2065",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2069",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2066",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2067",
+    "turno": "noche",
+    "sede": "Virtual",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "Z2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "PROBABILIDAD Y ESTADISTICA"
+   }
+  ],
+  "rd": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      3,
+      4,
+      5
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "REDES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "REDES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "REDES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "vi": [
+      1,
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "REDES DE DATOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4054",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "REDES DE DATOS"
+   }
+  ],
+  "sg": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "ju": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "SISTEMAS DE GESTIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K5052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "vi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "plan2008": true,
+    "nombrePdf": "SISTEMAS DE GESTIÓN"
+   }
+  ],
+  "sim": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SIMULACIÓN"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4031",
+    "turno": "tarde",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SIMULACION"
+   }
+  ],
+  "so": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3011",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3013",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "SABADOS MAÑANA DE 7,45HS A 14,00HS",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3014",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "vi": [
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS MAÑANA",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      0,
+      1
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nota": "SABADOS TARDE",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3055",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nota": "SABADOS 12,45 a 18,15 HS",
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K3056",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "sa": [
+      2,
+      3
+     ]
+    },
+    "nombrePdf": "SISTEMAS OPERATIVOS"
+   }
+  ],
+  "spn": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1001",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1002",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1003",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1004",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K1054",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2
+     ]
+    },
+    "nombrePdf": "SISTEMAS Y PROCESOS DE NEGOCIO"
+   }
+  ],
+  "ssl": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2001",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2002",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2003",
+    "turno": "mañana",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2051",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "lu": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2052",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "ma": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K2053",
+    "turno": "noche",
+    "sede": "Campus",
+    "dias": {
+     "mi": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "nombrePdf": "SINT Y SEM. DE LOS LENGUAJES"
+   }
+  ],
+  "tpa": [
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4011",
+    "turno": "mañana",
+    "sede": "Medrano",
+    "dias": {
+     "sa": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "nombrePdf": "Tecnologías para la Automatización"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4051",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Tecnologías para la Automatización"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4052",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "lu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Tecnologías para la Automatización"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4053",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "ju": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Tecnologías para la Automatización"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4054",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "mi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Tecnologías para la Automatización"
+   },
+   {
+    "periodo": "1C/Anual 2026",
+    "comision": "K4055",
+    "turno": "noche",
+    "sede": "Medrano",
+    "dias": {
+     "vi": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nombrePdf": "Tecnologías para la Automatización"
+   }
+  ]
+ }
+}

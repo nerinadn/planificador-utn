@@ -16,7 +16,7 @@ import {
 } from '../domain/horarios';
 import { info } from './catalogo';
 import { EditorComision } from './EditorComision';
-import { Referencia2023, resumenSedes, referencia2023 } from './Referencia2023';
+import { ReferenciaHorarios, resumenSedes, referencia } from './ReferenciaHorarios';
 import { GrillaBloqueos, GrillaSemanal } from './GrillaSemanal';
 
 const COLORES = 8;
@@ -153,7 +153,7 @@ export function HorariosView() {
               <h3>
                 <span className={`punto m${colorDe(id)}`} /> {info(id).nombre}
               </h3>
-              <Referencia2023 id={id} />
+              <ReferenciaHorarios id={id} />
               {coms.length === 0 && <p className="muted">Sin comisiones cargadas.</p>}
               <ul className="lista-comisiones">
                 {coms.map((c) =>
@@ -374,8 +374,8 @@ export function HorariosView() {
 }
 
 function ChipMateria({ id, activa, color, n, onClick }: { id: string; activa: boolean; color: number; n: number; onClick: () => void }) {
-  // Sedes donde se dictó en 2023 (referencia), para elegir sabiendo si es Medrano o Campus.
-  const sedes = resumenSedes(referencia2023(id))
+  // Sedes donde se dicta (horarios 2026, o 2023 si no figura), para elegir sabiendo si es Medrano o Campus.
+  const sedes = resumenSedes(referencia(id).filas)
     .map((s) => s.sede)
     .join(' · ');
   return (

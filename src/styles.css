@@ -569,6 +569,7 @@ tr.electiva td { font-style: italic; }
 .pill.sede-medrano { color: var(--y2); border-color: var(--y2); }
 .pill.sede-campus { color: var(--y3); border-color: var(--y3); }
 .pill.sede-virtual { color: var(--muted); }
+.pill.sede-medrano-campus { color: var(--y4, var(--accent)); border-color: var(--y4, var(--accent)); }
 .tabla-scroll { overflow-x: auto; }
 .ref-tabla { border-collapse: collapse; font-size: 0.8rem; width: 100%; }
 .ref-tabla th, .ref-tabla td { text-align: left; padding: 0.25rem 0.4rem; border-bottom: 1px solid var(--line); vertical-align: top; }

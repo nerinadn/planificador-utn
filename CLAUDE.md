@@ -13,10 +13,10 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 - `src/ui/`: componentes React. `AppContext.tsx` tiene el estado del usuario, la selección y los derivados (memo). La UI llama a `domain/`, nunca al revés.
 - `src/lib/storage.ts`: `localStorage`, exportar/importar JSON (valida con `validarEstado`) y tema.
 - URL: `#pestana/idSeleccionado`.
-- `src/data/horarios-2023.json`: referencia de sedes/turnos/días 2023, generado por `scripts/horarios_2023.py` (no editar a mano). Solo se asignan materias con el mismo nombre (o abreviatura evidente); no inventar equivalencias plan 2008 → 2023.
+- `src/data/horarios-2026.json`: referencia de sedes/turnos/días 2026, generado por `scripts/horarios_frba.py` a partir de los PDF de `docs/horarios 2026/` (lee los casilleros pintados de la grilla). `src/data/horarios-2023.json` (de `scripts/horarios_2023.py`) se muestra solo para materias que no figuran en 2026. No editar a mano ninguno de los dos. Solo se asignan materias con el mismo nombre (o abreviatura evidente); no inventar equivalencias plan 2008 → 2023.
 - Combinador (`domain/horarios.ts`): horas en minutos desde 00:00, días `lu…sa`. Lo que carga el usuario (materias, comisiones, bloqueos, opciones, favoritas) va en `EstadoUsuario.horarios` y se valida con `validarHorarios`; así entra en el export/import. Sedes: `Medrano | Campus | Virtual`.
 - Planificador (`domain/planificador.ts`): línea de tiempo con `orden = año × 5 + k` (k: 0 feb, 1 1C, 2 jul, 3 2C, 4 dic). Escenarios en `EstadoUsuario.planificador`, validados con `planificador-validacion.ts` (separado para evitar el ciclo con `estado.ts`). `proyectar` aplica cursadas y finales en orden cronológico; un final sin regularidad previa no aprueba nada. Las anuales empiezan en 1C. La PPS no suma carga ni final. `aprobacionDirecta` (en `plan-2023.json`) guarda la cita del programa que prevé promoción; si falta, la materia lleva final. Solo esas se pueden planificar con `promocion`. `ubicacionCursada`/`ubicacionFinal` deciden dónde se puede soltar algo en la UI.
-- `docs/materias/`: PDFs fuente locales. **No se versionan** (están en `.gitignore`).
+- `docs/`: PDFs fuente locales (programas, horarios). **No se versionan** (están en `.gitignore`).
 
 ## Convenciones de datos
 - Ids de materias: slugs cortos en minúscula (`am1`, `dsi`, `pf`); electivas `el-<slug>`; espacios electivos `electiva-<año>-<n>`.

@@ -11,7 +11,7 @@ import {
 import type { Requisitos } from '../domain/types';
 import { useApp } from './AppContext';
 import { DURACION, ETIQUETA_ESTADO, ROMANO, electiva, espacio, hoy, info, materia } from './catalogo';
-import { Referencia2023 } from './Referencia2023';
+import { ReferenciaHorarios } from './ReferenciaHorarios';
 
 function Chip({ id, extra }: { id: string; extra?: string }) {
   const { seleccionar, nivel } = useApp();
@@ -212,7 +212,7 @@ export function Detalle() {
             : 'Cuatrimestral: el cuatrimestre se elige al planificar.'}
       </p>
 
-      {idEstado && <Referencia2023 id={idEstado} />}
+      {idEstado && <ReferenciaHorarios id={idEstado} />}
 
       {m?.aConfirmar?.map((t) => (
         <p key={t} className="warn">

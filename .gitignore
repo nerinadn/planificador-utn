@@ -1,5 +1,5 @@
-# Material fuente local (programas en PDF): no se versiona
-docs/materias/
+# Material fuente local (programas y horarios en PDF): no se versiona
+docs/
 
 # Dependencias y build
 node_modules/
@@ -16,3 +16,6 @@ Thumbs.db
 !.vscode/extensions.json
 .idea/
 *.log
+
+# Python
+__pycache__/

@@ -63,3 +63,39 @@ describe('horarios 2023 (referencia)', () => {
     }
   });
 });
+
+describe('horarios 2026 (referencia)', () => {
+  it('usan ids del plan, sedes y días válidos', async () => {
+    const ref = (await import('../data/horarios-2026.json')).default as unknown as {
+      materias: Record<string, { comision: string; sede: string | null; turno: string | null; dias: Record<string, number[]> }[]>;
+    };
+    const ids = new Set([...plan.materias.map((m) => m.id), ...plan.electivas.map((e) => e.id)]);
+    expect(Object.keys(ref.materias).length).toBeGreaterThan(50);
+    for (const [id, filas] of Object.entries(ref.materias)) {
+      expect(ids.has(id), id).toBe(true);
+      for (const f of filas) {
+        expect(f.comision).toMatch(/^[KZV]\d{4}$/);
+        expect(['Medrano', 'Campus', 'Medrano/Campus', 'Virtual']).toContain(f.sede);
+        expect(['mañana', 'tarde', 'noche']).toContain(f.turno);
+        expect(Object.keys(f.dias).length, `${id} ${f.comision}`).toBeGreaterThan(0);
+        for (const [d, ms] of Object.entries(f.dias)) {
+          expect(['lu', 'ma', 'mi', 'ju', 'vi', 'sa']).toContain(d);
+          expect(ms.every((m) => m >= 0 && m <= 6)).toBe(true);
+        }
+      }
+    }
+  });
+
+  it('coincide con la grilla del PDF en comisiones revisadas a mano', async () => {
+    const ref = (await import('../data/horarios-2026.json')).default as unknown as { materias: Record<string, { comision: string; sede: string; dias: Record<string, number[]> }[]> };
+    const c = (id: string, com: string) => ref.materias[id].find((x) => x.comision === com)!;
+    expect(c('led', 'K1001')).toMatchObject({ sede: 'Campus', dias: { lu: [0, 1, 2] } });
+    expect(c('led', 'K1005').dias).toEqual({ ma: [0, 1, 2] });
+    expect(c('so', 'K3013').dias).toEqual({ sa: [0, 1, 2, 3, 4, 5, 6] });
+    expect(c('aga', 'Z1001')).toMatchObject({ sede: 'Virtual', dias: { vi: [1, 2, 3, 4, 5] } });
+    expect(c('ing1', 'V2022')).toMatchObject({ sede: 'Medrano', dias: { mi: [5, 6] } });
+    // "BASES DE DATOS" es la obligatoria, no la electiva "Bases de Datos NoSQL"
+    expect(ref.materias['bd'].length).toBeGreaterThan(0);
+    expect(ref.materias['el-bases-de-datos-nosql'].every((x) => x.comision.startsWith('K5'))).toBe(true);
+  });
+});

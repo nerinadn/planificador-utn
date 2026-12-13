@@ -15,7 +15,7 @@ Organizador de horarios y planificador de cursada para **Ingeniería en Sistemas
   4. Opciones: sin superposición, hasta N minutos o sin límite; un día libre de lunes a viernes; turno preferido.
   5. Recorré las combinaciones, ordenadas por menos días, menos huecos y menos cambios de sede en el mismo día. Podés fijar una comisión (📌), descartar combinaciones y guardar favoritas.
 
-  **Horarios 2023 (referencia):** cada materia muestra en qué sede (Medrano, Campus o virtual), turno y días se dictó en 2023, que son los últimos horarios que publicó FRBA para Sistemas. Está en la pestaña Horarios y en el detalle de cada materia. Los días salen de la grilla de módulos del PDF; el PDF no dice a qué hora corresponde cada módulo, así que no se muestran horas. Las materias del plan 2008 con otro nombre (Gestión de Datos, Redes de Información, etc.) no se asignan a materias del plan 2023.
+  **Horarios de referencia:** cada materia muestra en qué sede (Medrano, Campus, Medrano/Campus o virtual), turno y días se dicta según los horarios 2026 de FRBA (1C/Anual; Inglés, 1° cuatrimestre). Las que no figuran en 2026 (Física I y II, Ingeniería y Sociedad) muestran los de 2023. Está en la pestaña Horarios y en el detalle de cada materia. Los días salen de la grilla de módulos del PDF, que no dice a qué hora corresponde cada módulo. Materias del plan 2008 con otro nombre no se asignan; las electivas de 5° nivel figuran en una sección del plan 2008 con el mismo nombre y quedan marcadas «plan 2008».
 
   No hay importador de PDF: el PDF de horarios de FRBA marca los módulos con letras en columnas por día que no se pueden leer de forma confiable (al extraer el texto se corren de columna) y no dice a qué hora corresponde cada módulo.
 - **Planificar**: línea de tiempo hasta recibirte, año por año: turno de febrero, 1° cuatrimestre, turno de julio, 2° cuatrimestre, turno de diciembre.
@@ -70,7 +70,19 @@ Todo el plan está en [`src/data/plan-2023.json`](src/data/plan-2023.json). Fuen
 - Ordenanza 1877 (cargas horarias): <https://frba.utn.edu.ar/wp-content/uploads/2022/12/Ordenanza-1877-Plan-ISI2023.pdf>
 - Programas analíticos de cada materia (links en la página de FRBA).
 
-### Horarios 2023 de referencia
+### Horarios de referencia
+`src/data/horarios-2026.json` se genera con `scripts/horarios_frba.py` (necesita `pip install pdfplumber`) a partir de los PDF de horarios 2026 de FRBA guardados en `docs/horarios 2026/` (no se versionan):
+
+```bash
+python scripts/horarios_frba.py src/data/plan-2023.json src/data/horarios-2026.json \
+  "1C/Anual 2026=docs/horarios 2026/HORARIOS SISTEMAS 2026 FMT.pdf" \
+  "1C/Anual 2026=docs/horarios 2026/UDB MATEMATICA 2026 FMT.pdf" \
+  "1C/Anual 2026=docs/horarios 2026/UDB LyE 2026 FMT.pdf" \
+  "1C 2026=docs/horarios 2026/INGLES 2026 FMT.pdf"
+```
+
+Lee los casilleros pintados de la grilla de cada día (las letras n/N que traen debajo no siempre están). En los PDF sin números de módulo en la cabecera (Matemática, Legislación y Economía) el módulo se infiere por la posición del casillero. Para un año nuevo, guardá los PDF y corré el mismo comando con otro nombre de salida.
+
 `src/data/horarios-2023.json` se genera con `scripts/horarios_2023.py` (necesita `pip install pdfplumber`) a partir de los PDF [horarios_sistemas_2023.pdf](https://www.frba.utn.edu.ar/static/horarios_sistemas_2023.pdf) y [HORARIOS2C2023.pdf](https://www.frba.utn.edu.ar/static/HORARIOS2C2023.pdf). Lee las coordenadas de cada carácter porque, como texto, las letras de los módulos se corren de columna. Las equivalencias de nombres están al principio de la sección `EQUIVALENCIAS` del script.
 
 ### Cómo actualizar el JSON
