@@ -683,3 +683,12 @@ tr.electiva td { font-style: italic; }
 .pill.origen { margin-left: 0.4rem; font-size: 0.72rem; padding: 0 0.4rem; }
 .filtros { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: center; }
 .filtros legend { float: left; margin-right: 0.6rem; font-weight: 600; padding: 0; }
+
+/* Selección de varias comisiones */
+.barra-seleccion { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.8rem; margin: 0.2rem 0 0.1rem; font-size: 0.88rem; }
+.barra-seleccion button.peligro { color: var(--falta); border-color: var(--falta); }
+.lista-comisiones > li .sel-comision { flex: none; width: 1.1rem; height: 1.1rem; margin: 0; }
+.lista-comisiones > li .info-comision { flex: 1; min-width: 0; }
+.lista-comisiones > li.seleccionada { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.barra-seleccion label { display: inline-flex; flex-direction: row; align-items: center; gap: 0.45rem; margin: 0; font-weight: 600; cursor: pointer; }
+.barra-seleccion input[type='checkbox'] { flex: none; width: 1.1rem; height: 1.1rem; margin: 0; padding: 0; }

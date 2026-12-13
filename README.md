@@ -10,7 +10,7 @@ Organizador de horarios y planificador de cursada para **Ingeniería en Sistemas
 - **Qué sigue**: qué podés cursar el próximo cuatrimestre y qué finales podés rendir.
 - **Horarios**: combinador de comisiones para el próximo cuatrimestre.
   1. Elegí materias (solo aparecen las que habilitan tus correlativas; las electivas, aparte).
-  2. Comisiones: al elegir una materia se cargan solas las que publicó FRBA para 2026, con las horas de la tabla de módulos (ver abajo). Podés quitarlas, editarlas o cargar otras a mano: código de curso, días y horarios, turno, sede (Medrano, Campus, Medrano/Campus o Virtual) y docente opcional.
+  2. Comisiones: al elegir una materia se cargan solas las que publicó FRBA para 2026, con las horas de la tabla de módulos (ver abajo). Podés quitarlas (de a una o marcando varias; shift+clic marca un rango), editarlas o cargar otras a mano: código de curso, días y horarios, turno, sede (Medrano, Campus, Medrano/Campus o Virtual) y docente opcional.
   3. Marcá en la grilla cuándo no podés cursar (tocá celdas; con mouse, arrastrá).
   4. Opciones: sin superposición, hasta N minutos o sin límite; un día libre de lunes a viernes; no cursar los sábados; no cambiar de sede (Medrano ↔ Campus) en el mismo día; qué turnos y qué sedes aceptás (sin marcar = todos).
   5. Recorré las combinaciones, ordenadas por menos días, menos huecos y menos cambios de sede en el mismo día. Podés fijar una comisión (📌), descartar combinaciones y guardar favoritas.

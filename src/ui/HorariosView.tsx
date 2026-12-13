@@ -121,6 +121,32 @@ export function HorariosView() {
       return { ...h, comisiones: h.comisiones.filter((x) => x.id !== c.id), opciones: { ...h.opciones, fijadas } };
     });
   };
+  // Selección de varias comisiones para quitarlas juntas (shift+clic selecciona un rango).
+  const [seleccion, setSeleccion] = useState<Set<string>>(new Set());
+  const ultimoClic = useRef<string | null>(null);
+  const toggleSeleccion = (c: Comision, rango: boolean, lista: Comision[]) => {
+    // El rango se calcula acá (no dentro de setSeleccion, que corre después de actualizar ultimoClic).
+    const marcar = !seleccion.has(c.id);
+    const i = lista.findIndex((x) => x.id === c.id);
+    const j = rango && ultimoClic.current ? lista.findIndex((x) => x.id === ultimoClic.current) : -1;
+    const ids = j >= 0 ? lista.slice(Math.min(i, j), Math.max(i, j) + 1).map((x) => x.id) : [c.id];
+    ultimoClic.current = c.id;
+    setSeleccion((s) => {
+      const n = new Set(s);
+      for (const id of ids) (marcar ? n.add(id) : n.delete(id));
+      return n;
+    });
+  };
+  const quitarSeleccionadas = (materia: string) => {
+    const ids = new Set(horarios.comisiones.filter((c) => c.materiaId === materia && seleccion.has(c.id)).map((c) => c.id));
+    if (!ids.size || !confirm(`¿Quitar ${ids.size} comisi${ids.size === 1 ? 'ón' : 'ones'} de ${info(materia).nombre}?`)) return;
+    setHorarios((h) => {
+      const fijadas = { ...h.opciones.fijadas };
+      if (ids.has(fijadas[materia])) delete fijadas[materia];
+      return { ...h, comisiones: h.comisiones.filter((c) => !ids.has(c.id)), opciones: { ...h.opciones, fijadas } };
+    });
+    setSeleccion((s) => new Set([...s].filter((id) => !ids.has(id))));
+  };
   const toggleFijar = (c: Comision) => {
     const fijadas = { ...horarios.opciones.fijadas };
     if (fijadas[c.materiaId] === c.id) delete fijadas[c.materiaId];
@@ -208,6 +234,41 @@ export function HorariosView() {
                   )}
                 </p>
               )}
+              {coms.length > 1 && (
+                <div className="barra-seleccion">
+                  {(() => {
+                    const n = coms.filter((c) => seleccion.has(c.id)).length;
+                    const todas = n === coms.length;
+                    return (
+                      <>
+                        <label>
+                          <input
+                            type="checkbox"
+                            checked={todas}
+                            ref={(el) => {
+                              if (el) el.indeterminate = n > 0 && !todas;
+                            }}
+                            onChange={() =>
+                              setSeleccion((s) => {
+                                const x = new Set(s);
+                                for (const c of coms) (todas ? x.delete(c.id) : x.add(c.id));
+                                return x;
+                              })
+                            }
+                          />{' '}
+                          {n ? `${n} seleccionada${n > 1 ? 's' : ''}` : 'Seleccionar'}
+                        </label>
+                        {n > 0 && (
+                          <button type="button" className="peligro" onClick={() => quitarSeleccionadas(id)}>
+                            Quitar {n}
+                          </button>
+                        )}
+                        {n === 0 && <span className="muted chico">Marcá las que no querés (shift+clic para un rango) y quitalas juntas.</span>}
+                      </>
+                    );
+                  })()}
+                </div>
+              )}
               <ul className="lista-comisiones">
                 {coms.map((c) =>
                   editando?.comision?.id === c.id ? (
@@ -215,8 +276,19 @@ export function HorariosView() {
                       <EditorComision materiaId={id} inicial={c} onGuardar={guardarComision} onCancelar={() => setEditando(null)} />
                     </li>
                   ) : (
-                    <li key={c.id} className={horarios.opciones.fijadas[id] === c.id ? 'fijada' : ''}>
-                      <div>
+                    <li key={c.id} className={`${horarios.opciones.fijadas[id] === c.id ? 'fijada' : ''} ${seleccion.has(c.id) ? 'seleccionada' : ''}`}>
+                      <input
+                        type="checkbox"
+                        className="sel-comision"
+                        checked={seleccion.has(c.id)}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          toggleSeleccion(c, e.shiftKey, coms);
+                        }}
+                        onChange={() => {}}
+                        aria-label={`Seleccionar ${c.codigo}`}
+                      />
+                      <div className="info-comision">
                         <strong>{c.codigo}</strong> <span className="muted">· {resumenBloques(c)}</span>
                         <div className="muted chico">
                           {c.sede} · {c.turno}
