@@ -48,7 +48,7 @@ describe('plan-2023.json', () => {
 
 describe('horarios 2023 (referencia)', () => {
   it('usan ids del plan, sedes y días válidos', async () => {
-    const ref = (await import('../data/horarios-2023.json')).default as { materias: Record<string, { comision: string; sede: string | null; dias: Record<string, number[]> | null }[]> };
+    const ref = (await import('../data/horarios-2023.json')).default as unknown as { materias: Record<string, { comision: string; sede: string | null; dias: Record<string, number[]> | null }[]> };
     const ids = new Set([...plan.materias.map((m) => m.id), ...plan.electivas.map((e) => e.id)]);
     for (const [id, filas] of Object.entries(ref.materias)) {
       expect(ids.has(id), id).toBe(true);
