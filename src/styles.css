@@ -677,3 +677,9 @@ tr.electiva td { font-style: italic; }
 .bloqueadas summary { cursor: pointer; margin-bottom: 0.35rem; }
 .planificador .chips-bandeja .chip-plan { flex-direction: column; }
 .planificador label.check { flex-direction: row; align-items: center; gap: 0.4rem; }
+
+/* Comisiones precargadas de FRBA y filtros de turno/sede */
+.acciones-frba { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin: 0.2rem 0 0.4rem; }
+.pill.origen { margin-left: 0.4rem; font-size: 0.72rem; padding: 0 0.4rem; }
+.filtros { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: center; }
+.filtros legend { float: left; margin-right: 0.6rem; font-weight: 600; padding: 0; }

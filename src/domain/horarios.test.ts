@@ -135,7 +135,7 @@ describe('generarCombinaciones', () => {
   });
 
   it('turno preferido filtra comisiones y avisa si una materia se queda sin opciones', () => {
-    const r = generarCombinaciones(['bd', 'eco'], todas, [], { ...opcionesPorDefecto(), turnoPreferido: 'noche' });
+    const r = generarCombinaciones(['bd', 'eco'], todas, [], { ...opcionesPorDefecto(), turnos: ['noche'] });
     expect(r.combinaciones).toHaveLength(0);
     expect(r.sinOpciones).toEqual(['eco']);
   });

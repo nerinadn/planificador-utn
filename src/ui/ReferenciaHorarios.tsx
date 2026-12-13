@@ -1,5 +1,7 @@
 import datos2023 from '../data/horarios-2023.json';
 import datos2026 from '../data/horarios-2026.json';
+import { comisionesDeFRBA } from '../domain/comisionesFRBA';
+import type { Comision } from '../domain/horarios';
 import { DIAS, type Dia } from '../domain/horarios';
 import { info } from './catalogo';
 
@@ -24,6 +26,10 @@ interface Fila {
 
 const m2026 = datos2026.materias as unknown as Record<string, Fila[]>;
 const m2023 = datos2023.materias as unknown as Record<string, Fila[]>;
+
+export const ORIGEN_FRBA = 'FRBA 2026';
+/** Comisiones 2026 de FRBA de una materia, listas para el combinador (horas según la tabla de módulos). */
+export const precargadas = (id: string): Comision[] => comisionesDeFRBA(id, m2026[id] ?? [], ORIGEN_FRBA);
 
 /** Horarios de referencia de una materia: los de 2026 o, si no figura, los de 2023. */
 export function referencia(id: string): { anio: 2026 | 2023 | null; filas: Fila[] } {

@@ -9,7 +9,8 @@ export type Dia = (typeof DIAS)[number];
 export const NOMBRE_DIA: Record<Dia, string> = { lu: 'Lunes', ma: 'Martes', mi: 'Miércoles', ju: 'Jueves', vi: 'Viernes', sa: 'Sábado' };
 
 export type Turno = 'mañana' | 'tarde' | 'noche';
-export type Sede = 'Medrano' | 'Campus' | 'Virtual';
+/** Medrano/Campus: la sede de los encuentros presenciales la define el docente. */
+export type Sede = 'Medrano' | 'Campus' | 'Medrano/Campus' | 'Virtual';
 
 /** Franja horaria en minutos desde las 00:00. */
 export interface Bloque {
@@ -28,6 +29,10 @@ export interface Comision {
   turno: Turno;
   sede: Sede;
   docente?: string;
+  /** De dónde salió si no la cargaste a mano (ej. "FRBA 2026"). */
+  origen?: string;
+  /** Aclaración (ej. "plan 2008" o el horario de los sábados que da el PDF). */
+  nota?: string;
 }
 
 export type Superposicion = { tipo: 'ninguna' } | { tipo: 'hasta'; minutos: number } | { tipo: 'sinLimite' };
@@ -36,8 +41,10 @@ export interface OpcionesCombinador {
   superposicion: Superposicion;
   /** Al menos un día de lunes a viernes sin clases. */
   diaLibre: boolean;
-  /** Si está, solo se usan comisiones de ese turno. */
-  turnoPreferido: Turno | null;
+  /** Turnos permitidos; vacío = todos. */
+  turnos: Turno[];
+  /** Sedes permitidas; vacío = todas. */
+  sedes: Sede[];
   /** materiaId → comisionId fijada. */
   fijadas: Record<string, string>;
   /** Claves de combinaciones descartadas. */
@@ -47,7 +54,8 @@ export interface OpcionesCombinador {
 export const opcionesPorDefecto = (): OpcionesCombinador => ({
   superposicion: { tipo: 'ninguna' },
   diaLibre: false,
-  turnoPreferido: null,
+  turnos: [],
+  sedes: [],
   fijadas: {},
   descartadas: [],
 });
@@ -76,7 +84,7 @@ export interface ResultadoCombinador {
   truncado: boolean;
   /** Materias elegidas sin ninguna comisión cargada. */
   sinComisiones: string[];
-  /** Materias que se quedaron sin comisiones por los filtros (turno, bloqueos, fijada). */
+  /** Materias que se quedaron sin comisiones por los filtros (turno, sede, bloqueos, fijada). */
   sinOpciones: string[];
 }
 
@@ -110,14 +118,19 @@ export const horariosVacios = (): EstadoHorarios => ({
 export function normalizarHorarios(h: Partial<EstadoHorarios> | undefined): EstadoHorarios {
   const v = horariosVacios();
   if (!h) return v;
-  return { ...v, ...h, opciones: { ...v.opciones, ...h.opciones } };
+  const opciones = { ...v.opciones, ...h.opciones };
+  // Versiones anteriores guardaban un único turno preferido.
+  const viejo = (h.opciones as { turnoPreferido?: Turno | null } | undefined)?.turnoPreferido;
+  if (viejo && !h.opciones?.turnos) opciones.turnos = [viejo];
+  delete (opciones as { turnoPreferido?: unknown }).turnoPreferido;
+  return { ...v, ...h, opciones };
 }
 
 export const nuevoId = (): string =>
   typeof crypto !== 'undefined' && 'randomUUID' in crypto ? crypto.randomUUID().slice(0, 8) : Math.random().toString(36).slice(2, 10);
 
 export const TURNOS: Turno[] = ['mañana', 'tarde', 'noche'];
-export const SEDES: Sede[] = ['Medrano', 'Campus', 'Virtual'];
+export const SEDES: Sede[] = ['Medrano', 'Campus', 'Medrano/Campus', 'Virtual'];
 
 const esBloque = (b: unknown): b is Bloque => {
   const x = b as Bloque;
@@ -150,6 +163,9 @@ export function validarHorarios(h: unknown, ids: Set<string>): string[] {
   const s = x.opciones?.superposicion;
   if (s && !['ninguna', 'hasta', 'sinLimite'].includes(s.tipo)) e.push('horarios: opción de superposición inválida');
   if (s?.tipo === 'hasta' && !(Number.isFinite(s.minutos) && s.minutos >= 0)) e.push('horarios: minutos de superposición inválidos');
+  const o = x.opciones as Partial<OpcionesCombinador> | undefined;
+  if (o?.turnos !== undefined && !(Array.isArray(o.turnos) && o.turnos.every((t) => TURNOS.includes(t)))) e.push('horarios: turnos inválidos');
+  if (o?.sedes !== undefined && !(Array.isArray(o.sedes) && o.sedes.every((t) => SEDES.includes(t)))) e.push('horarios: sedes inválidas');
   for (const f of x.favoritas ?? []) if (!Array.isArray(f?.comisiones)) e.push('horarios: favorita inválida');
   return e;
 }
@@ -216,7 +232,8 @@ export function calcularMetricas(comisiones: Comision[]): Metricas {
       if (l[i].b.inicio > finMax) huecos += l[i].b.inicio - finMax;
       finMax = Math.max(finMax, l[i].b.fin);
     }
-    const fisicas = l.map((x) => x.sede).filter((s) => s !== 'Virtual');
+    // Solo cuentan las sedes conocidas: Virtual no se traslada y Medrano/Campus no se sabe.
+    const fisicas = l.map((x) => x.sede).filter((s) => s === 'Medrano' || s === 'Campus');
     for (let i = 1; i < fisicas.length; i++) if (fisicas[i] !== fisicas[i - 1]) cambiosSede++;
   }
   let sup = 0;
@@ -274,7 +291,8 @@ export function generarCombinaciones(
     const ok = todas.filter(
       (c) =>
         (!fijada || c.id === fijada) &&
-        (!opciones.turnoPreferido || c.turno === opciones.turnoPreferido) &&
+        (!opciones.turnos.length || opciones.turnos.includes(c.turno)) &&
+        (!opciones.sedes.length || opciones.sedes.includes(c.sede)) &&
         !pisaBloqueo(c, bloqueos),
     );
     if (ok.length === 0) sinOpciones.push(m);

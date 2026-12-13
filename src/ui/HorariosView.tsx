@@ -11,12 +11,15 @@ import {
   nuevoId,
   type Comision,
   type EstadoHorarios,
+  SEDES,
+  TURNOS,
   type Metricas,
+  type Sede,
   type Turno,
 } from '../domain/horarios';
 import { info } from './catalogo';
 import { EditorComision } from './EditorComision';
-import { ReferenciaHorarios, resumenSedes, referencia } from './ReferenciaHorarios';
+import { ORIGEN_FRBA, ReferenciaHorarios, precargadas, resumenSedes, referencia } from './ReferenciaHorarios';
 import { GrillaBloqueos, GrillaSemanal } from './GrillaSemanal';
 
 const COLORES = 8;
@@ -56,8 +59,30 @@ export function HorariosView() {
   const fuera = horarios.materias.filter((id) => !ofrecidas.has(id));
   const colorDe = (id: string) => Math.max(0, horarios.materias.indexOf(id)) % COLORES;
 
+  // Al elegir una materia sin comisiones se cargan las que publicó FRBA para 2026 (si hay).
   const toggleMateria = (id: string) =>
-    setHorarios((h) => ({ ...h, materias: h.materias.includes(id) ? h.materias.filter((x) => x !== id) : [...h.materias, id] }));
+    setHorarios((h) => {
+      if (h.materias.includes(id)) return { ...h, materias: h.materias.filter((x) => x !== id) };
+      const nuevas = h.comisiones.some((c) => c.materiaId === id) ? [] : precargadas(id);
+      return { ...h, materias: [...h.materias, id], comisiones: [...h.comisiones, ...nuevas] };
+    });
+  const cargarFRBA = (ids: string[]) =>
+    setHorarios((h) => {
+      const ya = new Set(h.comisiones.map((c) => c.id));
+      return { ...h, comisiones: [...h.comisiones, ...ids.flatMap((id) => precargadas(id)).filter((c) => !ya.has(c.id))] };
+    });
+  const quitarFRBA = (id: string) =>
+    setHorarios((h) => {
+      const fijadas = { ...h.opciones.fijadas };
+      const quitadas = new Set(h.comisiones.filter((c) => c.materiaId === id && c.origen === ORIGEN_FRBA).map((c) => c.id));
+      if (quitadas.has(fijadas[id])) delete fijadas[id];
+      return { ...h, comisiones: h.comisiones.filter((c) => !quitadas.has(c.id)), opciones: { ...h.opciones, fijadas } };
+    });
+  const faltanFRBA = (id: string) => {
+    const ya = new Set(horarios.comisiones.map((c) => c.id));
+    return precargadas(id).filter((c) => !ya.has(c.id)).length;
+  };
+  const toggleEn = <T,>(lista: T[], x: T) => (lista.includes(x) ? lista.filter((y) => y !== x) : [...lista, x]);
 
   const resultado = useMemo(
     () => generarCombinaciones(elegidas, horarios.comisiones, horarios.bloqueos, horarios.opciones),
@@ -110,8 +135,9 @@ export function HorariosView() {
   return (
     <div className="horarios">
       <p className="muted intro">
-        Elegí las materias del próximo cuatrimestre, cargá sus comisiones y marcá cuándo no podés cursar. El combinador arma todas las combinaciones posibles y
-        las ordena por menos días, menos huecos y sin cambiar de sede el mismo día.
+        Elegí las materias del próximo cuatrimestre y marcá cuándo no podés cursar. Al elegir una materia se cargan las comisiones que publicó FRBA para 2026
+        (podés quitarlas, editarlas o agregar las tuyas). El combinador arma todas las combinaciones posibles y las ordena por menos días, menos huecos y sin
+        cambiar de sede el mismo día.
       </p>
 
       <section className="paso">
@@ -146,15 +172,42 @@ export function HorariosView() {
       <section className="paso">
         <h2>2. Comisiones</h2>
         {elegidas.length === 0 && <p className="muted">Elegí al menos una materia.</p>}
+        {elegidas.length > 0 && (
+          <p className="muted chico">
+            Las de FRBA 2026 tienen las horas de la tabla de módulos de FRBA (módulo 0: 7:45, 13:30 o 18:15 según el turno; 45 min cada uno). Confirmalas en el
+            SIU Guaraní al inscribirte.{' '}
+            {elegidas.some((id) => faltanFRBA(id) > 0) && (
+              <button type="button" className="link" onClick={() => cargarFRBA(elegidas)}>
+                Cargar las de FRBA 2026 que falten
+              </button>
+            )}
+          </p>
+        )}
         {elegidas.map((id) => {
           const coms = horarios.comisiones.filter((c) => c.materiaId === id);
+          const nFRBA = coms.filter((c) => c.origen === ORIGEN_FRBA).length;
+          const faltan = faltanFRBA(id);
           return (
             <div key={id} className="materia-comisiones">
               <h3>
                 <span className={`punto m${colorDe(id)}`} /> {info(id).nombre}
               </h3>
               <ReferenciaHorarios id={id} />
-              {coms.length === 0 && <p className="muted">Sin comisiones cargadas.</p>}
+              {coms.length === 0 && <p className="muted">Sin comisiones cargadas{precargadas(id).length === 0 ? ' (FRBA no publicó comisiones 2026 de esta materia).' : '.'}</p>}
+              {(faltan > 0 || nFRBA > 0) && (
+                <p className="acciones-frba">
+                  {faltan > 0 && (
+                    <button type="button" className="link" onClick={() => cargarFRBA([id])}>
+                      + Cargar {faltan === precargadas(id).length ? `las ${faltan}` : `${faltan} más`} de FRBA 2026
+                    </button>
+                  )}
+                  {nFRBA > 0 && (
+                    <button type="button" className="link" onClick={() => quitarFRBA(id)}>
+                      Quitar las {nFRBA} de FRBA 2026
+                    </button>
+                  )}
+                </p>
+              )}
               <ul className="lista-comisiones">
                 {coms.map((c) =>
                   editando?.comision?.id === c.id ? (
@@ -168,6 +221,8 @@ export function HorariosView() {
                         <div className="muted chico">
                           {c.sede} · {c.turno}
                           {c.docente ? ` · ${c.docente}` : ''}
+                          {c.origen && <span className="pill origen">{c.origen}</span>}
+                          {c.nota ? ` · ${c.nota}` : ''}
                         </div>
                       </div>
                       <div className="acciones-fila">
@@ -236,15 +291,22 @@ export function HorariosView() {
           <label>
             <input type="checkbox" checked={horarios.opciones.diaLibre} onChange={(e) => setOpciones({ diaLibre: e.target.checked })} /> Quiero un día libre (de lunes a viernes)
           </label>
-          <label>
-            Turno preferido{' '}
-            <select value={horarios.opciones.turnoPreferido ?? ''} onChange={(e) => setOpciones({ turnoPreferido: (e.target.value || null) as Turno | null })}>
-              <option value="">Cualquiera</option>
-              <option value="mañana">Mañana</option>
-              <option value="tarde">Tarde</option>
-              <option value="noche">Noche</option>
-            </select>
-          </label>
+          <fieldset className="filtros">
+            <legend>Turnos {horarios.opciones.turnos.length === 0 && <span className="muted">(todos)</span>}</legend>
+            {TURNOS.map((t) => (
+              <label key={t}>
+                <input type="checkbox" checked={horarios.opciones.turnos.includes(t)} onChange={() => setOpciones({ turnos: toggleEn<Turno>(horarios.opciones.turnos, t) })} /> {t[0].toUpperCase() + t.slice(1)}
+              </label>
+            ))}
+          </fieldset>
+          <fieldset className="filtros">
+            <legend>Sedes {horarios.opciones.sedes.length === 0 && <span className="muted">(todas)</span>}</legend>
+            {SEDES.map((s) => (
+              <label key={s}>
+                <input type="checkbox" checked={horarios.opciones.sedes.includes(s)} onChange={() => setOpciones({ sedes: toggleEn<Sede>(horarios.opciones.sedes, s) })} /> {s}
+              </label>
+            ))}
+          </fieldset>
           {horarios.opciones.descartadas.length > 0 && (
             <button type="button" className="link" onClick={() => setOpciones({ descartadas: [] })}>
               Restaurar {horarios.opciones.descartadas.length} descartada{horarios.opciones.descartadas.length > 1 ? 's' : ''}
@@ -394,7 +456,7 @@ function EstadoResultado({ elegidas, resultado }: { elegidas: string[]; resultad
   if (resultado.sinOpciones.length)
     return (
       <p className="warn">
-        Con las franjas bloqueadas, el turno preferido o la comisión fijada, no queda ninguna comisión posible de:{' '}
+        Con las franjas bloqueadas, los turnos y sedes elegidos o la comisión fijada, no queda ninguna comisión posible de:{' '}
         {resultado.sinOpciones.map((id) => info(id).nombre).join(', ')}.
       </p>
     );

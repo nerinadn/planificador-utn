@@ -51,7 +51,7 @@ export function EditorComision({
     const datos = { materiaId, codigo: codigo.trim().toUpperCase(), bloques, turno, sede, docente: docente.trim() || undefined };
     const e = validarComision(datos);
     setErrores(e);
-    if (e.length === 0) onGuardar({ ...datos, id: inicial?.id ?? nuevoId() });
+    if (e.length === 0) onGuardar({ ...inicial, ...datos, id: inicial?.id ?? nuevoId() });
   };
 
   return (
