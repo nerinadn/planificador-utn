@@ -291,6 +291,13 @@ export function HorariosView() {
           <label>
             <input type="checkbox" checked={horarios.opciones.diaLibre} onChange={(e) => setOpciones({ diaLibre: e.target.checked })} /> Quiero un día libre (de lunes a viernes)
           </label>
+          <label>
+            <input type="checkbox" checked={horarios.opciones.sinSabados} onChange={(e) => setOpciones({ sinSabados: e.target.checked })} /> No cursar los sábados
+          </label>
+          <label>
+            <input type="checkbox" checked={horarios.opciones.sinCambioSede} onChange={(e) => setOpciones({ sinCambioSede: e.target.checked })} /> No cambiar de sede en el mismo día
+            <span className="muted chico"> (Medrano ↔ Campus; virtual y Medrano/Campus no cuentan)</span>
+          </label>
           <fieldset className="filtros">
             <legend>Turnos {horarios.opciones.turnos.length === 0 && <span className="muted">(todos)</span>}</legend>
             {TURNOS.map((t) => (
@@ -456,12 +463,12 @@ function EstadoResultado({ elegidas, resultado }: { elegidas: string[]; resultad
   if (resultado.sinOpciones.length)
     return (
       <p className="warn">
-        Con las franjas bloqueadas, los turnos y sedes elegidos o la comisión fijada, no queda ninguna comisión posible de:{' '}
+        Con las franjas bloqueadas, los turnos y sedes elegidos, sin sábados o la comisión fijada, no queda ninguna comisión posible de:{' '}
         {resultado.sinOpciones.map((id) => info(id).nombre).join(', ')}.
       </p>
     );
   if (resultado.combinaciones.length === 0)
-    return <p className="warn">No hay combinaciones válidas con estas opciones. Probá permitir superposición, sacar el día libre o liberar franjas.</p>;
+    return <p className="warn">No hay combinaciones válidas con estas opciones. Probá permitir superposición, sacar el día libre, permitir cambiar de sede en el día o liberar franjas.</p>;
   return (
     <p className="muted">
       {resultado.truncado

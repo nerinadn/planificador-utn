@@ -199,3 +199,27 @@ describe('bloqueos', () => {
     ]);
   });
 });
+
+describe('sin sábados y sin cambio de sede', () => {
+  const a1 = com('bd', 'K1', [['lu', '19:00', '20:30']], 'Medrano');
+  const a2 = com('bd', 'K2', [['sa', '08:00', '12:00']], 'Medrano');
+  const b1 = com('eco', 'K3', [['lu', '21:00', '22:30']], 'Campus');
+  const b2 = com('eco', 'K4', [['lu', '21:00', '22:30']], 'Medrano');
+  const b3 = com('eco', 'K5', [['lu', '21:00', '22:30']], 'Virtual');
+  const todas = [a1, a2, b1, b2, b3];
+
+  it('sin sábados descarta las comisiones con clases el sábado', () => {
+    const r = generarCombinaciones(['bd', 'eco'], todas, [], { ...opcionesPorDefecto(), sinSabados: true });
+    expect(r.combinaciones.every((c) => c.comisiones.every((x) => x.bloques.every((b) => b.dia !== 'sa')))).toBe(true);
+    expect(r.combinaciones).toHaveLength(3);
+    const solo = generarCombinaciones(['bd'], [a2], [], { ...opcionesPorDefecto(), sinSabados: true });
+    expect(solo.sinOpciones).toEqual(['bd']);
+  });
+
+  it('sin cambio de sede descarta Medrano y Campus el mismo día (virtual no cuenta)', () => {
+    const r = generarCombinaciones(['bd', 'eco'], todas, [], { ...opcionesPorDefecto(), sinSabados: true, sinCambioSede: true });
+    expect(r.combinaciones.map((c) => c.comisiones.map((x) => x.codigo).sort().join('+')).sort()).toEqual(['K1+K4', 'K1+K5']);
+    const sinFiltro = generarCombinaciones(['bd', 'eco'], todas, [], { ...opcionesPorDefecto(), sinSabados: true });
+    expect(sinFiltro.combinaciones.some((c) => c.metricas.cambiosSede > 0)).toBe(true);
+  });
+});

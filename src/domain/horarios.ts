@@ -41,6 +41,10 @@ export interface OpcionesCombinador {
   superposicion: Superposicion;
   /** Al menos un día de lunes a viernes sin clases. */
   diaLibre: boolean;
+  /** Descartar comisiones con clases los sábados. */
+  sinSabados: boolean;
+  /** Descartar combinaciones con cambio de sede (Medrano ↔ Campus) en el mismo día. */
+  sinCambioSede: boolean;
   /** Turnos permitidos; vacío = todos. */
   turnos: Turno[];
   /** Sedes permitidas; vacío = todas. */
@@ -54,6 +58,8 @@ export interface OpcionesCombinador {
 export const opcionesPorDefecto = (): OpcionesCombinador => ({
   superposicion: { tipo: 'ninguna' },
   diaLibre: false,
+  sinSabados: false,
+  sinCambioSede: false,
   turnos: [],
   sedes: [],
   fijadas: {},
@@ -84,7 +90,7 @@ export interface ResultadoCombinador {
   truncado: boolean;
   /** Materias elegidas sin ninguna comisión cargada. */
   sinComisiones: string[];
-  /** Materias que se quedaron sin comisiones por los filtros (turno, sede, bloqueos, fijada). */
+  /** Materias que se quedaron sin comisiones por los filtros (turno, sede, sábados, bloqueos, fijada). */
   sinOpciones: string[];
 }
 
@@ -164,6 +170,8 @@ export function validarHorarios(h: unknown, ids: Set<string>): string[] {
   if (s && !['ninguna', 'hasta', 'sinLimite'].includes(s.tipo)) e.push('horarios: opción de superposición inválida');
   if (s?.tipo === 'hasta' && !(Number.isFinite(s.minutos) && s.minutos >= 0)) e.push('horarios: minutos de superposición inválidos');
   const o = x.opciones as Partial<OpcionesCombinador> | undefined;
+  for (const k of ['diaLibre', 'sinSabados', 'sinCambioSede'] as const)
+    if (o?.[k] !== undefined && typeof o[k] !== 'boolean') e.push(`horarios: opción ${k} inválida`);
   if (o?.turnos !== undefined && !(Array.isArray(o.turnos) && o.turnos.every((t) => TURNOS.includes(t)))) e.push('horarios: turnos inválidos');
   if (o?.sedes !== undefined && !(Array.isArray(o.sedes) && o.sedes.every((t) => SEDES.includes(t)))) e.push('horarios: sedes inválidas');
   for (const f of x.favoritas ?? []) if (!Array.isArray(f?.comisiones)) e.push('horarios: favorita inválida');
@@ -293,6 +301,7 @@ export function generarCombinaciones(
         (!fijada || c.id === fijada) &&
         (!opciones.turnos.length || opciones.turnos.includes(c.turno)) &&
         (!opciones.sedes.length || opciones.sedes.includes(c.sede)) &&
+        !(opciones.sinSabados && c.bloques.some((b) => b.dia === 'sa')) &&
         !pisaBloqueo(c, bloqueos),
     );
     if (ok.length === 0) sinOpciones.push(m);
@@ -318,7 +327,9 @@ export function generarCombinaciones(
       }
       const clave = claveDe(elegidas);
       if (descartadas.has(clave)) return;
-      out.push({ clave, comisiones: [...elegidas], metricas: calcularMetricas(elegidas) });
+      const metricas = calcularMetricas(elegidas);
+      if (opciones.sinCambioSede && metricas.cambiosSede > 0) return;
+      out.push({ clave, comisiones: [...elegidas], metricas });
       if (out.length >= limite) truncado = true;
       return;
     }
