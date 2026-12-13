@@ -1,4 +1,5 @@
 import type { CategoriaElectiva, Correlativas, Plan } from './types';
+import { validarHorarios, type EstadoHorarios } from './horarios';
 
 /**
  * Estado de una materia (obligatoria o electiva concreta) para el usuario.
@@ -19,6 +20,8 @@ export interface EstadoUsuario {
   materias: Record<string, EstadoMateria>;
   /** espacioElectivo.id → electiva.id */
   electivasAsignadas: Record<string, string>;
+  /** Combinador de horarios: materias elegidas, comisiones, bloqueos, opciones y favoritas. */
+  horarios?: EstadoHorarios;
 }
 
 export const estadoVacio = (): EstadoUsuario => ({ version: 1, materias: {}, electivasAsignadas: {} });
@@ -78,6 +81,7 @@ export function validarEstado(plan: Plan, u: unknown): string[] {
     if (usadas.has(el)) errores.push(`${el} asignada a más de un espacio`);
     usadas.add(el);
   }
+  if (x.horarios !== undefined) errores.push(...validarHorarios(x.horarios, ids));
   return errores;
 }
 

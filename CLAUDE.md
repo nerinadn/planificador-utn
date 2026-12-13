@@ -13,6 +13,7 @@ App web personal (sin backend) para planificar la carrera Ingeniería en Sistema
 - `src/ui/`: componentes React. `AppContext.tsx` tiene el estado del usuario, la selección y los derivados (memo). La UI llama a `domain/`, nunca al revés.
 - `src/lib/storage.ts`: `localStorage`, exportar/importar JSON (valida con `validarEstado`) y tema.
 - URL: `#pestana/idSeleccionado`.
+- Combinador (`domain/horarios.ts`): horas en minutos desde 00:00, días `lu…sa`. Lo que carga el usuario (materias, comisiones, bloqueos, opciones, favoritas) va en `EstadoUsuario.horarios` y se valida con `validarHorarios`; así entra en el export/import. Sedes: `Medrano | Campus | Virtual`.
 - `docs/materias/`: PDFs fuente locales. **No se versionan** (están en `.gitignore`).
 
 ## Convenciones de datos

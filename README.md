@@ -2,12 +2,20 @@
 
 Organizador de horarios y planificador de cursada para **Ingeniería en Sistemas de Información, plan 2023 (Ordenanza 1877), UTN FRBA**. Uso personal, corre íntegramente en el navegador (sin backend).
 
-> Estado: en desarrollo por etapas. Listas: datos del plan, lógica de correlatividades, UI del plan y mapa de correlativas.
+> Estado: en desarrollo por etapas. Listas: datos del plan, lógica de correlatividades, UI del plan, mapa de correlativas y combinador de horarios.
 
 ## Cómo se usa
 - **Plan**: materias por año, cada una marcada como anual, cuatrimestral o "cuatrimestral o anual". Tocá una materia para cargar su estado (pendiente, cursando, regular con fecha de firma, aprobada o aprobación directa con nota y fecha) o elegir la electiva de cada espacio. La modalidad y el cuatrimestre se eligen al planificar.
 - **Mapa**: una fila por año, al estilo de [correlativas-itba](https://github.com/Secreto31126/correlativas-itba). Al pasar el mouse o tocar una materia se rellena toda su cadena de correlativas, se resaltan las que desbloquea y se dibujan flechas (punteada = cursada, sólida = aprobada).
 - **Qué sigue**: qué podés cursar el próximo cuatrimestre y qué finales podés rendir.
+- **Horarios**: combinador de comisiones para el próximo cuatrimestre.
+  1. Elegí materias (solo aparecen las que habilitan tus correlativas; las electivas, aparte).
+  2. Cargá sus comisiones a mano: código de curso, días y horarios, turno, sede (Medrano, Campus o Virtual) y docente opcional.
+  3. Marcá en la grilla cuándo no podés cursar (tocá celdas; con mouse, arrastrá).
+  4. Opciones: sin superposición, hasta N minutos o sin límite; un día libre de lunes a viernes; turno preferido.
+  5. Recorré las combinaciones, ordenadas por menos días, menos huecos y menos cambios de sede en el mismo día. Podés fijar una comisión (📌), descartar combinaciones y guardar favoritas.
+
+  No hay importador de PDF: el PDF de horarios de FRBA marca los módulos con letras en columnas por día que no se pueden leer de forma confiable (al extraer el texto se corren de columna) y no dice a qué hora corresponde cada módulo.
 - **Datos**: la tabla del JSON del plan, para revisarla contra las fuentes.
 - Menú ☰: tema claro/oscuro, exportar e importar tu estado en JSON, borrar todo. El estado se guarda solo en `localStorage`.
 - Links directos: `#mapa/bd` abre el mapa con Bases de Datos seleccionada.

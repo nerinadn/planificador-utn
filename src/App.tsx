@@ -7,12 +7,14 @@ import { MapaView } from './ui/MapaView';
 import { QueSigue } from './ui/QueSigue';
 import { Detalle } from './ui/Detalle';
 import { RevisionPlan } from './ui/RevisionPlan';
+import { HorariosView } from './ui/HorariosView';
 import { aplicarTema, cargarTema, descargarJSON, interpretarImportacion, type Tema } from './lib/storage';
 
 const PESTANAS = [
   { id: 'plan', nombre: 'Plan' },
   { id: 'mapa', nombre: 'Mapa' },
   { id: 'sigue', nombre: 'Qué sigue' },
+  { id: 'horarios', nombre: 'Horarios' },
   { id: 'datos', nombre: 'Datos' },
 ] as const;
 type Pestana = (typeof PESTANAS)[number]['id'];
@@ -86,6 +88,11 @@ function Layout() {
     history.replaceState(null, '', `#${pestana}${seleccion ? `/${seleccion}` : ''}`);
   }, [pestana, seleccion]);
 
+  // En pantallas angostas la barra de pestañas se desplaza: mantener visible la activa.
+  useEffect(() => {
+    document.querySelector('.tabs .activa')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, [pestana]);
+
   return (
     <div className={`app ${seleccion ? 'con-detalle' : ''}`}>
       <header className="top">
@@ -113,6 +120,7 @@ function Layout() {
           {pestana === 'plan' && <PlanView />}
           {pestana === 'mapa' && <MapaView />}
           {pestana === 'sigue' && <QueSigue />}
+          {pestana === 'horarios' && <HorariosView />}
           {pestana === 'datos' && <RevisionPlan />}
         </main>
         <Detalle />
